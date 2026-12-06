@@ -104,9 +104,9 @@ export function SequenceModal({ sequence, onClose }: SequenceModalProps) {
         </div>
 
         {/* Scrollable Body */}
-        <div className="flex-1 space-y-6 overflow-y-auto p-5 sm:p-6">
+        <div className="flex-1 space-y-5 overflow-y-auto p-4 sm:space-y-6 sm:p-6">
           {/* Quick Meta */}
-          <div className="grid grid-cols-3 gap-3 rounded-xl border border-border bg-surface p-3.5 text-xs">
+          <div className="grid grid-cols-1 gap-3 rounded-xl border border-border bg-surface p-3.5 text-xs sm:grid-cols-3">
             <div>
               <span className="text-muted-foreground">
                 {isPt ? "Região corporal" : "Körperregion"}
@@ -207,19 +207,19 @@ export function SequenceModal({ sequence, onClose }: SequenceModalProps) {
         </div>
 
         {/* Footer Actions */}
-        <div className="flex flex-wrap items-center justify-between gap-2 border-t border-border bg-surface px-5 py-3.5 sm:px-6">
-          <div className="flex flex-wrap items-center gap-2">
+        <div className="flex flex-col gap-2 border-t border-border bg-surface px-4 py-3 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:px-6 sm:py-3.5">
+          <div className="grid grid-cols-3 gap-2 sm:flex sm:flex-wrap sm:items-center">
             <button
               type="button"
               onClick={() => toggleFavorite(sequence.id)}
-              className={`inline-flex h-10 cursor-pointer items-center gap-2 rounded-xl border px-3.5 text-xs font-semibold transition-colors ${
+              className={`inline-flex h-10 cursor-pointer items-center justify-center gap-1.5 rounded-xl border px-2.5 text-xs font-semibold transition-colors sm:px-3.5 ${
                 fav
                   ? "border-gold bg-gold/15 text-gold"
                   : "border-border bg-card text-foreground hover:border-gold"
               }`}
             >
-              <Heart className={`size-4 ${fav ? "fill-gold" : ""}`} />
-              <span>
+              <Heart className={`size-4 shrink-0 ${fav ? "fill-gold" : ""}`} />
+              <span className="truncate">
                 {fav
                   ? isPt
                     ? "Salvo"
@@ -232,24 +232,24 @@ export function SequenceModal({ sequence, onClose }: SequenceModalProps) {
             <button
               type="button"
               onClick={handleCopy}
-              className="inline-flex h-10 cursor-pointer items-center gap-2 rounded-xl border border-border bg-card px-3.5 text-xs font-semibold text-foreground hover:border-gold"
+              className="inline-flex h-10 cursor-pointer items-center justify-center gap-1.5 rounded-xl border border-border bg-card px-2.5 text-xs font-semibold text-foreground hover:border-gold sm:px-3.5"
             >
-              <Copy className="size-4" />
-              <span>{isPt ? "Copiar" : "Kopieren"}</span>
+              <Copy className="size-4 shrink-0" />
+              <span className="truncate">{isPt ? "Copiar" : "Kopieren"}</span>
             </button>
             <button
               type="button"
               onClick={() => printProtocolSheet(translated, isPt)}
-              className="inline-flex h-10 cursor-pointer items-center gap-2 rounded-xl border border-border bg-card px-3.5 text-xs font-semibold text-foreground hover:border-gold"
+              className="inline-flex h-10 cursor-pointer items-center justify-center gap-1.5 rounded-xl border border-border bg-card px-2.5 text-xs font-semibold text-foreground hover:border-gold sm:px-3.5"
             >
-              <Printer className="size-4" />
-              <span>{isPt ? "Imprimir" : "Drucken"}</span>
+              <Printer className="size-4 shrink-0" />
+              <span className="truncate">{isPt ? "Imprimir" : "Drucken"}</span>
             </button>
           </div>
           <button
             type="button"
             onClick={onClose}
-            className="h-10 cursor-pointer rounded-xl bg-gold px-4 font-display text-xs font-bold text-gold-foreground hover:opacity-90"
+            className="h-10 w-full cursor-pointer rounded-xl bg-gold px-4 font-display text-xs font-bold text-gold-foreground hover:opacity-90 sm:w-auto"
           >
             {isPt ? "Fechar" : "Schließen"}
           </button>

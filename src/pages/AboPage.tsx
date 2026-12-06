@@ -42,20 +42,20 @@ export function AboPage() {
         </p>
       </header>
 
-      <div className="space-y-5 rounded-2xl border border-border bg-card p-6">
-        <div className="flex items-center justify-between gap-4 border-b border-border pb-4">
-          <div className="flex items-center gap-3">
-            <span className="grid size-11 place-items-center rounded-xl bg-gold/15 text-gold">
+      <div className="space-y-5 rounded-2xl border border-border bg-card p-4 sm:p-6">
+        <div className="flex flex-col gap-3 border-b border-border pb-4 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex min-w-0 items-center gap-3">
+            <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-gold/15 text-gold">
               <CreditCard className="size-5" />
             </span>
-            <div>
+            <div className="min-w-0">
               <h2 className="text-base font-bold">
                 {isPt ? "MassoPro Acesso Completo" : "MassoPro Vollzugang"}
               </h2>
-              <p className="text-xs text-muted-foreground">{session?.user.email}</p>
+              <p className="truncate text-xs text-muted-foreground">{session?.user.email}</p>
             </div>
           </div>
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-therapy/20 px-3 py-1 text-xs font-bold text-therapy">
+          <span className="inline-flex w-fit items-center gap-1.5 rounded-full bg-therapy/20 px-3 py-1 text-xs font-bold text-therapy">
             <CheckCircle2 className="size-3.5" />
             {admin && !abo
               ? isPt

@@ -39,47 +39,76 @@ export function BonusPage() {
         </p>
       </header>
 
-      <div className="flex flex-wrap gap-2 rounded-2xl border border-border bg-surface p-2">
+      {/* Visual Bonus Cards Switcher (swipeable on mobile, 4-col grid on desktop) */}
+      <div className="-mx-4 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-2 no-scrollbar md:mx-0 md:grid md:grid-cols-4 md:overflow-visible md:px-0 md:pb-0">
         {(
           [
-            [
-              "anamnese",
-              isPt ? "Checklist de Anamnese" : "Anamnese-Checkliste",
-              ClipboardCheck,
-            ],
-            [
-              "planer",
-              isPt ? "Planejador de Sessões" : "Behandlungsplaner",
-              Calendar,
-            ],
-            [
-              "sequenzen",
-              isPt
+            {
+              id: "anamnese" as BonusTab,
+              label: isPt ? "Checklist de Anamnese" : "Anamnese-Checkliste",
+              sub: isPt ? "Fichas na nuvem + Imprimir" : "Cloud-Bögen + Drucken",
+              img: "/img/bonus-anamnesis-640.webp",
+              Icon: ClipboardCheck,
+            },
+            {
+              id: "planer" as BonusTab,
+              label: isPt ? "Planejador de Sessões" : "Behandlungsplaner",
+              sub: isPt ? "Histórico por cliente" : "Termine & Verlauf",
+              img: "/img/bonus-organizador-640.webp",
+              Icon: Calendar,
+            },
+            {
+              id: "sequenzen" as BonusTab,
+              label: isPt
                 ? `Sequências Bônus (${bonusSequences.length})`
                 : `Bonus-Abläufe (${bonusSequences.length})`,
-              Crown,
-            ],
-            [
-              "preise",
-              isPt ? "Pacotes & Calculadora de Preços" : "Pakete & Preis-Rechner",
-              Calculator,
-            ],
-          ] as const
-        ).map(([id, label, Icon]) => (
-          <button
-            key={id}
-            type="button"
-            onClick={() => setTab(id)}
-            className={`inline-flex h-10 cursor-pointer items-center gap-2 rounded-xl px-4 text-xs font-bold transition-colors ${
-              tab === id
-                ? "bg-gold text-gold-foreground"
-                : "text-muted-foreground hover:bg-card hover:text-foreground"
-            }`}
-          >
-            <Icon className="size-4" />
-            <span>{label}</span>
-          </button>
-        ))}
+              sub: isPt ? "Protocolos extras" : "Spezialprotokolle",
+              img: "/img/bonus-bono-640.webp",
+              Icon: Crown,
+            },
+            {
+              id: "preise" as BonusTab,
+              label: isPt ? "Pacotes & Preços" : "Pakete & Preis-Rechner",
+              sub: isPt ? "Calculadora DACH" : "Kalkulator & Pakete",
+              img: "/img/bonus-guia-640.webp",
+              Icon: Calculator,
+            },
+          ]
+        ).map(({ id, label, sub, img, Icon }) => {
+          const active = tab === id;
+          return (
+            <button
+              key={id}
+              type="button"
+              onClick={() => setTab(id)}
+              className={`group relative w-[205px] shrink-0 snap-start cursor-pointer overflow-hidden rounded-2xl border text-left transition-all md:w-auto ${
+                active
+                  ? "border-gold ring-2 ring-gold/30 shadow-lg"
+                  : "border-border bg-card hover:border-gold/50"
+              }`}
+            >
+              <div className="relative aspect-[16/10] w-full overflow-hidden bg-surface">
+                <img
+                  src={img}
+                  alt={label}
+                  loading="lazy"
+                  className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />
+                <span className="absolute top-2.5 right-2.5 grid size-7 place-items-center rounded-lg bg-black/65 text-gold backdrop-blur-xs">
+                  <Icon className="size-3.5" />
+                </span>
+                <div className="absolute inset-x-3 bottom-2.5">
+                  <p className="font-display text-sm font-bold leading-tight text-white">
+                    {label}
+                  </p>
+                  <p className="mt-0.5 text-[11px] text-white/80">{sub}</p>
+                </div>
+              </div>
+              <div className={`h-1 w-full ${active ? "bg-gold" : "bg-transparent"}`} />
+            </button>
+          );
+        })}
       </div>
 
       {tab === "anamnese" ? <AnamneseTool /> : null}
@@ -195,9 +224,9 @@ function AnamneseTool() {
     <div className="grid gap-6 lg:grid-cols-[1.15fr_0.85fr]">
       <form
         onSubmit={handleSubmit}
-        className="space-y-4 rounded-2xl border border-border bg-card p-6"
+        className="space-y-4 rounded-2xl border border-border bg-card p-4 sm:p-6"
       >
-        <div className="flex items-center justify-between gap-3">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <h2 className="text-lg font-bold text-gold">
               {isPt ? "Nova Ficha de Anamnese" : "Neuer Anamnesebogen"}
