@@ -29,6 +29,7 @@ interface MassoProContextValue {
   theme: "dark" | "light";
   toggleTheme: () => void;
   lang: "de" | "pt";
+  isPt: boolean;
   toggleLang: () => void;
   recoveryMode: boolean;
   clearRecoveryMode: () => void;
@@ -122,6 +123,7 @@ export function MassoProProvider({ children }: { children: ReactNode }) {
         ? favorites.filter((id) => id !== sequenceId)
         : [...favorites, sequenceId];
       qc.setQueryData(["favorites", userId], next);
+      const isPtNow = Boolean(accessQuery.data?.admin) && adminLang === "pt";
       if (exists) {
         const { error } = await supabase
           .from("favorites")
@@ -130,7 +132,11 @@ export function MassoProProvider({ children }: { children: ReactNode }) {
           .eq("sequence_id", sequenceId);
         if (error) {
           qc.invalidateQueries({ queryKey: ["favorites", userId] });
-          toast.error("Favorit konnte nicht entfernt werden.");
+          toast.error(
+            isPtNow
+              ? "Não foi possível remover dos favoritos."
+              : "Favorit konnte nicht entfernt werden.",
+          );
         }
       } else {
         const { error } = await supabase
@@ -138,13 +144,21 @@ export function MassoProProvider({ children }: { children: ReactNode }) {
           .insert({ user_id: userId, sequence_id: sequenceId });
         if (error) {
           qc.invalidateQueries({ queryKey: ["favorites", userId] });
-          toast.error("Favorit konnte nicht gespeichert werden.");
+          toast.error(
+            isPtNow
+              ? "Não foi possível salvar nos favoritos."
+              : "Favorit konnte nicht gespeichert werden.",
+          );
         } else {
-          toast.success("Zu deinen Favoriten gespeichert.");
+          toast.success(
+            isPtNow
+              ? "Salvo nos seus favoritos."
+              : "Zu deinen Favoriten gespeichert.",
+          );
         }
       }
     },
-    [userId, favorites, qc],
+    [userId, favorites, qc, accessQuery.data?.admin, adminLang],
   );
 
   const value = useMemo<MassoProContextValue>(
@@ -167,6 +181,7 @@ export function MassoProProvider({ children }: { children: ReactNode }) {
       theme,
       toggleTheme: () => setTheme((t) => (t === "dark" ? "light" : "dark")),
       lang: accessQuery.data?.admin ? adminLang : "de",
+      isPt: Boolean(accessQuery.data?.admin) && adminLang === "pt",
       toggleLang: () =>
         setAdminLang((prev) => {
           const next = prev === "de" ? "pt" : "de";

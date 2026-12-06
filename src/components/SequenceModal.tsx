@@ -1,10 +1,22 @@
-import { AlertCircle, CheckCircle2, Clock, Copy, Heart, MapPin, Printer, Users, X } from "lucide-react";
+import {
+  AlertCircle,
+  CheckCircle2,
+  Clock,
+  Copy,
+  Heart,
+  Languages,
+  MapPin,
+  Printer,
+  Users,
+  X,
+} from "lucide-react";
 import { toast } from "sonner";
 import {
   formatSequencePlainText,
   getCoverForSequence,
   type Sequencia,
 } from "../lib/types";
+import { useAdminTranslatedSequence } from "../lib/adminI18n";
 import { useMassoPro } from "../hooks/useMassoPro";
 
 interface SequenceModalProps {
@@ -13,18 +25,23 @@ interface SequenceModalProps {
 }
 
 export function SequenceModal({ sequence, onClose }: SequenceModalProps) {
-  const { isFavorite, toggleFavorite } = useMassoPro();
+  const { isFavorite, toggleFavorite, isPt } = useMassoPro();
+  const { translated, translating } = useAdminTranslatedSequence(sequence, isPt);
 
-  if (!sequence) return null;
+  if (!sequence || !translated) return null;
   const fav = isFavorite(sequence.id);
 
   async function handleCopy() {
-    if (!sequence) return;
+    if (!translated) return;
     try {
-      await navigator.clipboard.writeText(formatSequencePlainText(sequence));
-      toast.success("Protokoll in die Zwischenablage kopiert.");
+      await navigator.clipboard.writeText(formatSequencePlainText(translated, isPt));
+      toast.success(
+        isPt
+          ? "Protocolo copiado para a área de transferência."
+          : "Protokoll in die Zwischenablage kopiert.",
+      );
     } catch {
-      toast.error("Kopieren fehlgeschlagen.");
+      toast.error(isPt ? "Falha ao copiar." : "Kopieren fehlgeschlagen.");
     }
   }
 
@@ -32,7 +49,7 @@ export function SequenceModal({ sequence, onClose }: SequenceModalProps) {
     <div
       role="dialog"
       aria-modal="true"
-      aria-label={sequence.titulo}
+      aria-label={translated.titulo}
       onClick={onClose}
       className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-3 backdrop-blur-xs sm:p-6"
     >
@@ -44,14 +61,14 @@ export function SequenceModal({ sequence, onClose }: SequenceModalProps) {
         <div className="relative h-44 shrink-0 overflow-hidden bg-surface sm:h-52">
           <img
             src={getCoverForSequence(sequence)}
-            alt={sequence.categoria}
+            alt={translated.categoria}
             className="h-full w-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-card via-card/55 to-black/30" />
           <button
             type="button"
             onClick={onClose}
-            aria-label="Schließen"
+            aria-label={isPt ? "Fechar" : "Schließen"}
             className="absolute top-3 right-3 grid size-10 cursor-pointer place-items-center rounded-full bg-black/65 text-white hover:bg-black/85"
           >
             <X className="size-5" />
@@ -60,21 +77,27 @@ export function SequenceModal({ sequence, onClose }: SequenceModalProps) {
           <div className="absolute inset-x-5 bottom-4">
             <div className="flex flex-wrap items-center gap-2">
               <span className="rounded-full bg-gold px-3 py-0.5 text-xs font-bold text-gold-foreground">
-                {sequence.categoria}
+                {translated.categoria}
               </span>
-              {sequence.dificuldade ? (
+              {translated.dificuldade ? (
                 <span className="rounded-full bg-black/60 px-3 py-0.5 text-xs font-medium text-white">
-                  {sequence.dificuldade}
+                  {translated.dificuldade}
                 </span>
               ) : null}
               {sequence.bonus ? (
                 <span className="rounded-full bg-therapy px-3 py-0.5 text-xs font-bold text-therapy-foreground">
-                  Bonus-Ablauf
+                  {isPt ? "Sequência Bônus" : "Bonus-Ablauf"}
+                </span>
+              ) : null}
+              {translating ? (
+                <span className="inline-flex items-center gap-1 rounded-full bg-black/70 px-2.5 py-0.5 text-[11px] font-medium text-gold">
+                  <Languages className="size-3 animate-pulse" />
+                  Traduzindo para PT...
                 </span>
               ) : null}
             </div>
             <h2 className="mt-2 text-xl font-bold text-foreground sm:text-2xl">
-              {sequence.titulo}
+              {translated.titulo}
             </h2>
           </div>
         </div>
@@ -84,24 +107,30 @@ export function SequenceModal({ sequence, onClose }: SequenceModalProps) {
           {/* Quick Meta */}
           <div className="grid grid-cols-3 gap-3 rounded-xl border border-border bg-surface p-3.5 text-xs">
             <div>
-              <span className="text-muted-foreground">Körperregion</span>
+              <span className="text-muted-foreground">
+                {isPt ? "Região corporal" : "Körperregion"}
+              </span>
               <p className="mt-0.5 flex items-center gap-1.5 font-semibold text-foreground">
                 <MapPin className="size-3.5 text-gold" />
-                {sequence.regiao}
+                {translated.regiao}
               </p>
             </div>
             <div>
-              <span className="text-muted-foreground">Zielgruppe</span>
+              <span className="text-muted-foreground">
+                {isPt ? "Público-alvo" : "Zielgruppe"}
+              </span>
               <p className="mt-0.5 flex items-center gap-1.5 font-semibold text-therapy">
                 <Users className="size-3.5" />
-                {sequence.publico}
+                {translated.publico}
               </p>
             </div>
             <div>
-              <span className="text-muted-foreground">Dauer</span>
+              <span className="text-muted-foreground">
+                {isPt ? "Duração" : "Dauer"}
+              </span>
               <p className="mt-0.5 flex items-center gap-1.5 font-semibold text-foreground">
                 <Clock className="size-3.5 text-gold" />
-                {sequence.duracao} Min.
+                {translated.duracao} {isPt ? "min" : "Min."}
               </p>
             </div>
           </div>
@@ -109,22 +138,22 @@ export function SequenceModal({ sequence, onClose }: SequenceModalProps) {
           {/* Goal */}
           <div>
             <h3 className="text-sm font-bold tracking-wide text-gold uppercase">
-              Behandlungsziel
+              {isPt ? "Objetivo do tratamento" : "Behandlungsziel"}
             </h3>
             <p className="mt-1.5 text-sm leading-relaxed text-foreground">
-              {sequence.objetivo}
+              {translated.objetivo}
             </p>
           </div>
 
           {/* Materials */}
           <div>
             <h3 className="text-sm font-bold tracking-wide text-gold uppercase">
-              Benötigte Hilfsmittel & Öle
+              {isPt ? "Materiais e óleos necessários" : "Benötigte Hilfsmittel & Öle"}
             </h3>
             <div className="mt-2 flex flex-wrap gap-2">
-              {sequence.materiais.map((mat) => (
+              {translated.materiais.map((mat, idx) => (
                 <span
-                  key={mat}
+                  key={`${mat}-${idx}`}
                   className="rounded-lg border border-border bg-surface px-3 py-1.5 text-xs font-medium text-foreground"
                 >
                   {mat}
@@ -136,10 +165,10 @@ export function SequenceModal({ sequence, onClose }: SequenceModalProps) {
           {/* Step-by-Step */}
           <div>
             <h3 className="text-sm font-bold tracking-wide text-gold uppercase">
-              Schritt-für-Schritt-Ablauf
+              {isPt ? "Passo a passo" : "Schritt-für-Schritt-Ablauf"}
             </h3>
             <ol className="mt-3 space-y-2.5">
-              {sequence.passos.map((passo, idx) => (
+              {translated.passos.map((passo, idx) => (
                 <li
                   key={idx}
                   className="flex items-start gap-3 rounded-xl border border-border bg-surface p-3.5 text-sm leading-relaxed"
@@ -158,19 +187,19 @@ export function SequenceModal({ sequence, onClose }: SequenceModalProps) {
             <div className="rounded-xl border border-therapy/30 bg-therapy/10 p-4">
               <h4 className="flex items-center gap-1.5 text-xs font-bold tracking-wide text-therapy uppercase">
                 <CheckCircle2 className="size-4" />
-                Indikationen
+                {isPt ? "Indicações" : "Indikationen"}
               </h4>
               <p className="mt-1.5 text-xs leading-relaxed text-foreground">
-                {sequence.indicacoes}
+                {translated.indicacoes}
               </p>
             </div>
             <div className="rounded-xl border border-danger/35 bg-danger/10 p-4">
               <h4 className="flex items-center gap-1.5 text-xs font-bold tracking-wide text-danger uppercase">
                 <AlertCircle className="size-4" />
-                Kontraindikationen
+                {isPt ? "Contraindicações" : "Kontraindikationen"}
               </h4>
               <p className="mt-1.5 text-xs leading-relaxed text-foreground">
-                {sequence.contraindicacoes}
+                {translated.contraindicacoes}
               </p>
             </div>
           </div>
@@ -189,7 +218,15 @@ export function SequenceModal({ sequence, onClose }: SequenceModalProps) {
               }`}
             >
               <Heart className={`size-4 ${fav ? "fill-gold" : ""}`} />
-              <span>{fav ? "Gespeichert" : "Merken"}</span>
+              <span>
+                {fav
+                  ? isPt
+                    ? "Salvo"
+                    : "Gespeichert"
+                  : isPt
+                    ? "Favoritar"
+                    : "Merken"}
+              </span>
             </button>
             <button
               type="button"
@@ -197,7 +234,7 @@ export function SequenceModal({ sequence, onClose }: SequenceModalProps) {
               className="inline-flex h-10 cursor-pointer items-center gap-2 rounded-xl border border-border bg-card px-3.5 text-xs font-semibold text-foreground hover:border-gold"
             >
               <Copy className="size-4" />
-              <span>Kopieren</span>
+              <span>{isPt ? "Copiar" : "Kopieren"}</span>
             </button>
             <button
               type="button"
@@ -205,7 +242,7 @@ export function SequenceModal({ sequence, onClose }: SequenceModalProps) {
               className="inline-flex h-10 cursor-pointer items-center gap-2 rounded-xl border border-border bg-card px-3.5 text-xs font-semibold text-foreground hover:border-gold"
             >
               <Printer className="size-4" />
-              <span>Drucken</span>
+              <span>{isPt ? "Imprimir" : "Drucken"}</span>
             </button>
           </div>
           <button
@@ -213,7 +250,7 @@ export function SequenceModal({ sequence, onClose }: SequenceModalProps) {
             onClick={onClose}
             className="h-10 cursor-pointer rounded-xl bg-gold px-4 font-display text-xs font-bold text-gold-foreground hover:opacity-90"
           >
-            Schließen
+            {isPt ? "Fechar" : "Schließen"}
           </button>
         </div>
       </div>

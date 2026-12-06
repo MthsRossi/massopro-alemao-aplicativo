@@ -105,7 +105,30 @@ export const FAIXAS_DURACAO = [
   { label: "Über 60 Min.", min: 61, max: 999 },
 ];
 
-export function formatSequencePlainText(s: Sequencia): string {
+export function formatSequencePlainText(s: Sequencia, isPt = false): string {
+  if (isPt) {
+    return [
+      s.titulo,
+      "",
+      `Categoria: ${s.categoria}`,
+      `Região corporal: ${s.regiao}`,
+      `Público-alvo: ${s.publico}`,
+      `Duração: ${s.duracao} minutos`,
+      "",
+      `Objetivo do tratamento: ${s.objetivo}`,
+      "",
+      "Materiais e óleos:",
+      ...s.materiais.map((m) => `- ${m}`),
+      "",
+      "Passo a passo:",
+      ...s.passos.map((p, i) => `${i + 1}. ${p}`),
+      "",
+      `Indicações: ${s.indicacoes}`,
+      `Contraindicações: ${s.contraindicacoes}`,
+      "",
+      "MassoPro",
+    ].join("\n");
+  }
   return [
     s.titulo,
     "",

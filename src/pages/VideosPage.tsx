@@ -1,9 +1,11 @@
 import { useMemo, useState } from "react";
 import { Clock3, Play, Search, X } from "lucide-react";
-import { useVideos } from "../hooks/useMassoPro";
+import { useMassoPro, useVideos } from "../hooks/useMassoPro";
+import { translateCategory, translateVideoTitle } from "../lib/adminI18n";
 import type { Video } from "../lib/types";
 
 export function VideosPage() {
+  const { isPt } = useMassoPro();
   const { data: videos = [], isLoading } = useVideos();
   const [query, setQuery] = useState("");
   const [categoria, setCategoria] = useState("");
@@ -11,14 +13,24 @@ export function VideosPage() {
   const [selected, setSelected] = useState<Video | null>(null);
 
   const categorias = useMemo(
-    () => [...new Set(videos.map((v) => v.categoria))].sort((a, b) => a.localeCompare(b, "de")),
-    [videos],
+    () =>
+      [...new Set(videos.map((v) => v.categoria))].sort((a, b) =>
+        translateCategory(a, isPt).localeCompare(
+          translateCategory(b, isPt),
+          isPt ? "pt-BR" : "de",
+        ),
+      ),
+    [videos, isPt],
   );
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return videos.filter((v) => {
-      if (q && !v.titulo.toLowerCase().includes(q)) return false;
+      if (q) {
+        const hay =
+          `${v.titulo} ${translateVideoTitle(v, true)} ${v.categoria} ${translateCategory(v.categoria, true)}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
       if (categoria && v.categoria !== categoria) return false;
       if (duracao === "kurz" && v.duracao > 15) return false;
       if (duracao === "mittel" && (v.duracao < 16 || v.duracao > 30)) return false;
@@ -30,9 +42,13 @@ export function VideosPage() {
   return (
     <div className="space-y-6">
       <header className="space-y-1.5">
-        <h1 className="text-2xl font-bold sm:text-3xl">Technik-Videokurse</h1>
+        <h1 className="text-2xl font-bold sm:text-3xl">
+          {isPt ? "Videoaulas Técnicas (Alemão)" : "Technik-Videokurse"}
+        </h1>
         <p className="text-sm text-muted-foreground">
-          Alle praxisnahen Videolektionen zur Verfeinerung deiner Grifftechnik.
+          {isPt
+            ? "Todas as videoaulas práticas em alemão para aprimorar sua técnica de manobras."
+            : "Alle praxisnahen Videolektionen zur Verfeinerung deiner Grifftechnik."}
         </p>
       </header>
 
@@ -42,7 +58,7 @@ export function VideosPage() {
           <input
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Nach Kurstitel suchen"
+            placeholder={isPt ? "Buscar por título da aula" : "Nach Kurstitel suchen"}
             className="h-10 w-full rounded-xl border border-border bg-card pr-3 pl-9 text-xs text-foreground outline-none focus:border-gold"
           />
         </div>
@@ -52,10 +68,10 @@ export function VideosPage() {
           onChange={(e) => setCategoria(e.target.value)}
           className="h-10 rounded-xl border border-border bg-card px-3 text-xs text-foreground outline-none focus:border-gold"
         >
-          <option value="">Alle Kategorien</option>
+          <option value="">{isPt ? "Todas as categorias" : "Alle Kategorien"}</option>
           {categorias.map((c) => (
             <option key={c} value={c}>
-              {c}
+              {translateCategory(c, isPt)}
             </option>
           ))}
         </select>
@@ -65,66 +81,72 @@ export function VideosPage() {
           onChange={(e) => setDuracao(e.target.value)}
           className="h-10 rounded-xl border border-border bg-card px-3 text-xs text-foreground outline-none focus:border-gold"
         >
-          <option value="">Alle Längen</option>
-          <option value="kurz">Bis 15 Minuten</option>
-          <option value="mittel">16 bis 30 Minuten</option>
-          <option value="lang">Über 30 Minuten</option>
+          <option value="">{isPt ? "Todas as durações" : "Alle Längen"}</option>
+          <option value="kurz">{isPt ? "Até 15 minutos" : "Bis 15 Minuten"}</option>
+          <option value="mittel">{isPt ? "16 a 30 minutos" : "16 bis 30 Minuten"}</option>
+          <option value="lang">{isPt ? "Mais de 30 minutos" : "Über 30 Minuten"}</option>
         </select>
       </div>
 
       <p className="text-xs text-muted-foreground">
         {isLoading
-          ? "Videokurse werden geladen..."
-          : `${filtered.length} ${filtered.length === 1 ? "Kurs gefunden" : "Kurse gefunden"}`}
+          ? isPt
+            ? "Carregando videoaulas..."
+            : "Videokurse werden geladen..."
+          : isPt
+            ? `${filtered.length} ${filtered.length === 1 ? "aula encontrada" : "aulas encontradas"}`
+            : `${filtered.length} ${filtered.length === 1 ? "Kurs gefunden" : "Kurse gefunden"}`}
       </p>
 
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        {filtered.map((video) => (
-          <article
-            key={video.id}
-            onClick={() => setSelected(video)}
-            role="button"
-            tabIndex={0}
-            onKeyDown={(e) => {
-              if (e.key === "Enter" || e.key === " ") {
-                e.preventDefault();
-                setSelected(video);
-              }
-            }}
-            className="card-lift group cursor-pointer overflow-hidden rounded-2xl border border-border bg-card"
-          >
-            <div className="relative aspect-video w-full overflow-hidden bg-surface">
-              <img
-                src={`https://img.youtube.com/vi/${video.id}/hqdefault.jpg`}
-                alt={video.titulo}
-                loading="lazy"
-                className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
-              />
-              <div className="absolute inset-0 flex items-center justify-center bg-black/35 transition-colors group-hover:bg-black/45">
-                <span className="grid size-12 place-items-center rounded-full bg-gold text-gold-foreground shadow-lg">
-                  <Play className="ml-0.5 size-5 fill-current" />
+        {filtered.map((video) => {
+          const title = translateVideoTitle(video, isPt);
+          const cat = translateCategory(video.categoria, isPt);
+          return (
+            <article
+              key={video.id}
+              onClick={() => setSelected(video)}
+              role="button"
+              tabIndex={0}
+              onKeyDown={(e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                  e.preventDefault();
+                  setSelected(video);
+                }
+              }}
+              className="card-lift group cursor-pointer overflow-hidden rounded-2xl border border-border bg-card"
+            >
+              <div className="relative aspect-video w-full overflow-hidden bg-surface">
+                <img
+                  src={`https://img.youtube.com/vi/${video.id}/hqdefault.jpg`}
+                  alt={title}
+                  loading="lazy"
+                  className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 flex items-center justify-center bg-black/35 transition-colors group-hover:bg-black/45">
+                  <span className="grid size-12 place-items-center rounded-full bg-gold text-gold-foreground shadow-lg">
+                    <Play className="ml-0.5 size-5 fill-current" />
+                  </span>
+                </div>
+                {video.novo ? (
+                  <span className="absolute top-3 left-3 rounded-full bg-therapy px-2.5 py-0.5 text-[10px] font-bold text-therapy-foreground uppercase">
+                    {isPt ? "Novo" : "Neu"}
+                  </span>
+                ) : null}
+                <span className="absolute right-3 bottom-3 inline-flex items-center gap-1 rounded-md bg-black/75 px-2 py-0.5 text-xs font-medium text-white">
+                  <Clock3 className="size-3" />
+                  {video.duracao} {isPt ? "min" : "Min."}
                 </span>
               </div>
-              {video.novo ? (
-                <span className="absolute top-3 left-3 rounded-full bg-therapy px-2.5 py-0.5 text-[10px] font-bold text-therapy-foreground uppercase">
-                  Neu
-                </span>
-              ) : null}
-              <span className="absolute right-3 bottom-3 inline-flex items-center gap-1 rounded-md bg-black/75 px-2 py-0.5 text-xs font-medium text-white">
-                <Clock3 className="size-3" />
-                {video.duracao} Min.
-              </span>
-            </div>
-            <div className="p-4">
-              <span className="text-xs font-semibold text-therapy">
-                {video.categoria}
-              </span>
-              <h3 className="mt-1 line-clamp-2 text-sm font-bold leading-snug text-foreground">
-                {video.titulo}
-              </h3>
-            </div>
-          </article>
-        ))}
+              <div className="p-4">
+                <span className="text-xs font-semibold text-therapy">{cat}</span>
+                <h3 className="mt-1 line-clamp-2 text-sm font-bold leading-snug text-foreground">
+                  {title}
+                </h3>
+              </div>
+            </article>
+          );
+        })}
       </div>
 
       {selected ? (
@@ -141,7 +163,7 @@ export function VideosPage() {
             <div className="aspect-video w-full bg-black">
               <iframe
                 src={`https://www.youtube.com/embed/${selected.id}?autoplay=1&rel=0`}
-                title={selected.titulo}
+                title={translateVideoTitle(selected, isPt)}
                 className="h-full w-full"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
@@ -150,10 +172,11 @@ export function VideosPage() {
             <div className="flex items-center justify-between gap-4 p-5">
               <div>
                 <p className="text-xs font-semibold text-therapy">
-                  {selected.categoria} · {selected.duracao} Min.
+                  {translateCategory(selected.categoria, isPt)} · {selected.duracao}{" "}
+                  {isPt ? "min" : "Min."}
                 </p>
                 <h2 className="mt-1 text-lg font-bold text-foreground">
-                  {selected.titulo}
+                  {translateVideoTitle(selected, isPt)}
                 </h2>
               </div>
               <button
@@ -162,7 +185,7 @@ export function VideosPage() {
                 className="inline-flex h-10 cursor-pointer items-center gap-1.5 rounded-xl border border-border bg-surface px-4 text-xs font-semibold text-foreground hover:border-gold"
               >
                 <X className="size-4" />
-                Schließen
+                {isPt ? "Fechar" : "Schließen"}
               </button>
             </div>
           </div>

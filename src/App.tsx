@@ -28,6 +28,7 @@ import { BonusPage } from "./pages/BonusPage";
 import { AboPage } from "./pages/AboPage";
 import { AdminPage } from "./pages/AdminPage";
 import { getCoverForSequence, type Sequencia } from "./lib/types";
+import { translateCategory } from "./lib/adminI18n";
 
 type NavKey =
   | "start"
@@ -52,12 +53,11 @@ export function App() {
     setSearch,
     theme,
     toggleTheme,
-    lang,
+    isPt,
     toggleLang,
     recoveryMode,
     clearRecoveryMode,
   } = useMassoPro();
-  const isPt = admin && lang === "pt";
 
   const [nav, setNav] = useState<NavKey>("start");
   const [selectedCategory, setSelectedCategory] = useState("");
@@ -97,7 +97,7 @@ export function App() {
   if (!ready || accessLoading) {
     return (
       <div className="flex min-h-screen items-center justify-center bg-background text-sm text-muted-foreground">
-        MassoPro wird geladen...
+        {isPt ? "Carregando MassoPro..." : "MassoPro wird geladen..."}
       </div>
     );
   }
@@ -156,7 +156,7 @@ export function App() {
               Masso<span className="text-gold">Pro</span>
             </p>
             <p className="mt-0.5 text-[11px] text-muted-foreground">
-              Praxis-Bibliothek
+              {isPt ? "Biblioteca Prática" : "Praxis-Bibliothek"}
             </p>
           </div>
         </div>
@@ -234,7 +234,7 @@ export function App() {
             <button
               type="button"
               onClick={() => setMobileMenuOpen(true)}
-              aria-label="Menü öffnen"
+              aria-label={isPt ? "Abrir menu" : "Menü öffnen"}
               className="grid size-10 shrink-0 place-items-center rounded-xl border border-border bg-surface md:hidden"
             >
               <Menu className="size-5" />
@@ -261,18 +261,22 @@ export function App() {
               <button
                 type="button"
                 onClick={toggleLang}
-                title="Traduzir interface (somente Admin)"
+                title={
+                  isPt
+                    ? "Voltar para Alemão (visão do cliente)"
+                    : "Traduzir todo o aplicativo para Português (somente Admin)"
+                }
                 className="inline-flex h-10 shrink-0 cursor-pointer items-center gap-1.5 rounded-xl border border-gold/50 bg-gold/15 px-3 text-xs font-bold text-gold hover:bg-gold/25"
               >
                 <Languages className="size-4" />
-                <span>{isPt ? "PT" : "DE"}</span>
+                <span>{isPt ? "PT (Admin)" : "DE → PT"}</span>
               </button>
             ) : null}
 
             <button
               type="button"
               onClick={toggleTheme}
-              aria-label="Design wechseln"
+              aria-label={isPt ? "Alternar tema claro/escuro" : "Design wechseln"}
               className="grid size-10 shrink-0 cursor-pointer place-items-center rounded-xl border border-border bg-surface text-foreground hover:border-gold"
             >
               {theme === "dark" ? <Sun className="size-4" /> : <Moon className="size-4" />}
@@ -362,13 +366,15 @@ export function App() {
               {/* Category quick tiles */}
               <section className="space-y-4">
                 <div className="flex items-center justify-between">
-                  <h2 className="text-xl font-bold">Kategorien entdecken</h2>
+                  <h2 className="text-xl font-bold">
+                    {isPt ? "Explorar categorias" : "Kategorien entdecken"}
+                  </h2>
                   <button
                     type="button"
                     onClick={() => go("sitzungen")}
                     className="cursor-pointer text-xs font-semibold text-gold hover:underline"
                   >
-                    Alle Abläufe anzeigen
+                    {isPt ? "Ver todas as sequências" : "Alle Abläufe anzeigen"}
                   </button>
                 </div>
                 <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
@@ -382,17 +388,17 @@ export function App() {
                       <div className="relative aspect-square w-full overflow-hidden">
                         <img
                           src={getCoverForSequence(cat.sample)}
-                          alt={cat.name}
+                          alt={translateCategory(cat.name, isPt)}
                           loading="lazy"
                           className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
                         <div className="absolute inset-x-3 bottom-3">
                           <p className="font-display text-sm font-bold text-white">
-                            {cat.name}
+                            {translateCategory(cat.name, isPt)}
                           </p>
                           <p className="text-[11px] text-white/75">
-                            {cat.count} Protokolle
+                            {cat.count} {isPt ? "protocolos" : "Protokolle"}
                           </p>
                         </div>
                       </div>
@@ -404,7 +410,9 @@ export function App() {
               {/* Featured / First 4 Sequences */}
               {allSequences.length > 0 ? (
                 <section className="space-y-4">
-                  <h2 className="text-xl font-bold">Beliebte Behandlungsabläufe</h2>
+                  <h2 className="text-xl font-bold">
+                    {isPt ? "Sequências populares" : "Beliebte Behandlungsabläufe"}
+                  </h2>
                   <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
                     {allSequences.slice(0, 4).map((seq) => (
                       <SequenceCard
@@ -424,8 +432,12 @@ export function App() {
               key={selectedCategory || "all"}
               items={coreSequences.length ? coreSequences : allSequences}
               loading={seqLoading}
-              title="Alle Massageabläufe"
-              description="Wähle eine Sitzung für vollständige Schritt-für-Schritt-Griffe, Hilfsmittel und Kontraindikationen."
+              title={isPt ? "Todas as Sequências" : "Alle Massageabläufe"}
+              description={
+                isPt
+                  ? "Escolha uma sessão para ver o passo a passo completo das manobras, materiais e contraindicações."
+                  : "Wähle eine Sitzung für vollständige Schritt-für-Schritt-Griffe, Hilfsmittel und Kontraindikationen."
+              }
               initialCategory={selectedCategory}
             />
           ) : null}
@@ -433,9 +445,13 @@ export function App() {
           {nav === "kategorien" ? (
             <div className="space-y-6">
               <header className="space-y-1.5">
-                <h1 className="text-2xl font-bold sm:text-3xl">Fachkategorien</h1>
+                <h1 className="text-2xl font-bold sm:text-3xl">
+                  {isPt ? "Categorias" : "Fachkategorien"}
+                </h1>
                 <p className="text-sm text-muted-foreground">
-                  Klicke auf eine Kategorie, um alle dazugehörigen Protokolle direkt zu filtern.
+                  {isPt
+                    ? "Clique em uma categoria para filtrar diretamente todos os protocolos correspondentes."
+                    : "Klicke auf eine Kategorie, um alle dazugehörigen Protokolle direkt zu filtern."}
                 </p>
               </header>
               <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -448,15 +464,18 @@ export function App() {
                   >
                     <img
                       src={getCoverForSequence(cat.sample)}
-                      alt={cat.name}
+                      alt={translateCategory(cat.name, isPt)}
                       className="size-20 shrink-0 rounded-xl object-cover"
                     />
                     <div>
                       <h2 className="text-base font-bold text-foreground">
-                        {cat.name}
+                        {translateCategory(cat.name, isPt)}
                       </h2>
                       <p className="mt-1 text-xs text-gold">
-                        {cat.count} sofort einsetzbare Protokolle
+                        {cat.count}{" "}
+                        {isPt
+                          ? "protocolos prontos para uso"
+                          : "sofort einsetzbare Protokolle"}
                       </p>
                     </div>
                   </button>
@@ -469,8 +488,12 @@ export function App() {
             <CatalogView
               items={favoriteSequences}
               loading={seqLoading}
-              title="Meine Favoriten"
-              description="Deine gespeicherten Lieblingsabläufe, automatisch mit deinem Konto synchronisiert."
+              title={isPt ? "Meus Favoritos" : "Meine Favoriten"}
+              description={
+                isPt
+                  ? "Suas sequências favoritas salvas e sincronizadas automaticamente com sua conta."
+                  : "Deine gespeicherten Lieblingsabläufe, automatisch mit deinem Konto synchronisiert."
+              }
             />
           ) : null}
 
@@ -481,7 +504,9 @@ export function App() {
         </main>
 
         <footer className="border-t border-border py-6 text-center text-xs text-muted-foreground">
-          MassoPro · Digitale Praxis-Bibliothek für professionelle Massagefachkräfte
+          {isPt
+            ? "MassoPro · Biblioteca Digital Prática para Profissionais de Massoterapia (Visualização Admin em PT)"
+            : "MassoPro · Digitale Praxis-Bibliothek für professionelle Massagefachkräfte"}
         </footer>
       </div>
 

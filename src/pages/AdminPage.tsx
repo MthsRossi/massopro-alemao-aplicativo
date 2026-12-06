@@ -1,8 +1,11 @@
 import { useQuery } from "@tanstack/react-query";
 import { Activity, ExternalLink, Languages, Shield, Users } from "lucide-react";
 import { SALES_PAGE_URL, supabase } from "../lib/supabase";
+import { useMassoPro } from "../hooks/useMassoPro";
 
 export function AdminPage() {
+  const { isPt } = useMassoPro();
+
   const { data: subs = [] } = useQuery({
     queryKey: ["admin_subs"],
     queryFn: async () => {
@@ -35,9 +38,11 @@ export function AdminPage() {
         <div className="space-y-1.5">
           <div className="inline-flex items-center gap-1.5 text-xs font-bold text-gold uppercase">
             <Shield className="size-4" />
-            Administration
+            {isPt ? "Administração" : "Administration"}
           </div>
-          <h1 className="text-2xl font-bold sm:text-3xl">Cakto & Mitglieder-Übersicht</h1>
+          <h1 className="text-2xl font-bold sm:text-3xl">
+            {isPt ? "Painel Cakto & Membros" : "Cakto & Mitglieder-Übersicht"}
+          </h1>
         </div>
         <a
           href={`${SALES_PAGE_URL}?admin=pt`}
@@ -55,11 +60,15 @@ export function AdminPage() {
         <section className="rounded-2xl border border-border bg-card p-5">
           <h2 className="flex items-center gap-2 text-base font-bold">
             <Users className="size-4 text-gold" />
-            Abonnements ({subs.length})
+            {isPt ? `Acessos / Compradores (${subs.length})` : `Abonnements (${subs.length})`}
           </h2>
           <div className="mt-4 space-y-2.5 text-xs">
             {subs.length === 0 ? (
-              <p className="text-muted-foreground">Noch keine Abonnements vorhanden.</p>
+              <p className="text-muted-foreground">
+                {isPt
+                  ? "Nenhum acesso registrado ainda."
+                  : "Noch keine Abonnements vorhanden."}
+              </p>
             ) : (
               subs.map((s) => (
                 <div
@@ -69,10 +78,16 @@ export function AdminPage() {
                   <div className="min-w-0">
                     <p className="truncate font-bold text-foreground">{s.buyer_email}</p>
                     <p className="text-muted-foreground">
-                      Gültig bis:{" "}
-                      {s.access_until
-                        ? new Date(s.access_until).toLocaleDateString("de-DE")
-                        : "—"}
+                      {isPt ? "Válido até: " : "Gültig bis: "}
+                      {s.access_until && String(s.access_until).startsWith("2099")
+                        ? isPt
+                          ? "Vitalício"
+                          : "Lebenslang"
+                        : s.access_until
+                          ? new Date(s.access_until).toLocaleDateString(
+                              isPt ? "pt-BR" : "de-DE",
+                            )
+                          : "—"}
                     </p>
                   </div>
                   <span className="shrink-0 rounded-full bg-therapy/20 px-2.5 py-0.5 font-semibold text-therapy">
@@ -87,11 +102,17 @@ export function AdminPage() {
         <section className="rounded-2xl border border-border bg-card p-5">
           <h2 className="flex items-center gap-2 text-base font-bold">
             <Activity className="size-4 text-gold" />
-            Letzte Cakto-Webhooks ({events.length})
+            {isPt
+              ? `Últimos Webhooks da Cakto (${events.length})`
+              : `Letzte Cakto-Webhooks (${events.length})`}
           </h2>
           <div className="mt-4 space-y-2.5 text-xs">
             {events.length === 0 ? (
-              <p className="text-muted-foreground">Noch keine Cakto-Events empfangen.</p>
+              <p className="text-muted-foreground">
+                {isPt
+                  ? "Nenhum evento da Cakto recebido ainda."
+                  : "Noch keine Cakto-Events empfangen."}
+              </p>
             ) : (
               events.map((ev) => (
                 <div
@@ -105,8 +126,8 @@ export function AdminPage() {
                     </span>
                   </div>
                   <p className="mt-1 text-muted-foreground">
-                    {ev.buyer_email ?? "ohne E-Mail"} ·{" "}
-                    {new Date(ev.received_at).toLocaleString("de-DE")}
+                    {ev.buyer_email ?? (isPt ? "sem e-mail" : "ohne E-Mail")} ·{" "}
+                    {new Date(ev.received_at).toLocaleString(isPt ? "pt-BR" : "de-DE")}
                   </p>
                   {ev.error ? <p className="mt-1 text-danger">{ev.error}</p> : null}
                 </div>
