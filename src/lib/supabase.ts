@@ -8,7 +8,7 @@ const SUPABASE_KEY =
 
 export const SALES_PAGE_URL =
   import.meta.env.VITE_SALES_PAGE_URL ||
-  "https://massopro-alemao-pagina-vendas.vercel.app";
+  "https://massopro-massageablaeufe.vercel.app";
 
 export const supabase = createClient(SUPABASE_URL, SUPABASE_KEY, {
   auth: {
