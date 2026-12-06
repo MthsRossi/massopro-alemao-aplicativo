@@ -13,6 +13,7 @@ import {
   PlayCircle,
   Search,
   Shield,
+  Sparkles,
   Sun,
   X,
 } from "lucide-react";
@@ -25,6 +26,7 @@ import { SequenceCard } from "./components/SequenceCard";
 import { SequenceModal } from "./components/SequenceModal";
 import { VideosPage } from "./pages/VideosPage";
 import { BonusPage } from "./pages/BonusPage";
+import { ProKitPage } from "./pages/ProKitPage";
 import { AboPage } from "./pages/AboPage";
 import { AdminPage } from "./pages/AdminPage";
 import { getCoverForSequence, type Sequencia } from "./lib/types";
@@ -37,6 +39,7 @@ type NavKey =
   | "favoriten"
   | "videos"
   | "boni"
+  | "prokit"
   | "abo"
   | "admin";
 
@@ -59,7 +62,13 @@ export function App() {
     clearRecoveryMode,
   } = useMassoPro();
 
-  const [nav, setNav] = useState<NavKey>("start");
+  const [nav, setNav] = useState<NavKey>(() => {
+    if (typeof window !== "undefined") {
+      const tab = new URLSearchParams(window.location.search).get("tab");
+      if (tab === "pro-kit" || tab === "prokit") return "prokit";
+    }
+    return "start";
+  });
   const [selectedCategory, setSelectedCategory] = useState("");
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [setPasswordMode, setSetPasswordMode] = useState(() =>
@@ -132,6 +141,7 @@ export function App() {
     },
     { key: "videos", label: isPt ? "Videoaulas" : "Videokurse", icon: PlayCircle },
     { key: "boni", label: isPt ? "Bônus Práticos" : "Praxis-Boni", icon: Gift },
+    { key: "prokit", label: isPt ? "Módulos Pro" : "Pro-Erweiterungen", icon: Sparkles },
     { key: "abo", label: isPt ? "Meu Acesso" : "Mein Abo", icon: CreditCard },
     ...(admin ? [{ key: "admin" as NavKey, label: "Admin", icon: Shield }] : []),
   ];
@@ -499,6 +509,7 @@ export function App() {
 
           {nav === "videos" ? <VideosPage /> : null}
           {nav === "boni" ? <BonusPage /> : null}
+          {nav === "prokit" ? <ProKitPage /> : null}
           {nav === "abo" ? <AboPage /> : null}
           {nav === "admin" && admin ? <AdminPage /> : null}
         </main>

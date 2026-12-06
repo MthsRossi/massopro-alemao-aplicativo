@@ -1,0 +1,62 @@
+[
+  {
+    "id": "01",
+    "title": "Kundenstammblatt",
+    "subtitle": "Kontaktdaten, Notfallkontakt & Kommunikationswunsch",
+    "pages": 1
+  },
+  {
+    "id": "02",
+    "title": "Anamnesebogen & Gesundheitsverlauf",
+    "subtitle": "Vorerkrankungen, Medikamente, Allergien & Beschwerdebild",
+    "pages": 1
+  },
+  {
+    "id": "03",
+    "title": "Sicherheits- & Red-Flag-Screening",
+    "subtitle": "Kontraindikations-Check unmittelbar vor dem Termin",
+    "pages": 1
+  },
+  {
+    "id": "04",
+    "title": "Befund- & Behandlungsplan",
+    "subtitle": "Ziele, Fokusregionen, Druckwunsch & Lagerungsplan",
+    "pages": 1
+  },
+  {
+    "id": "05",
+    "title": "Einwilligungserklärung & Aufklärung",
+    "subtitle": "Informierte Zustimmung, Grenzen & Abbruchrecht",
+    "pages": 1
+  },
+  {
+    "id": "06",
+    "title": "EU-DSGVO Datenschutzerklärung (Art. 6 & Art. 9)",
+    "subtitle": "Rechtskonforme Einwilligung für Gesundheitsdaten & Kommunikation",
+    "pages": 1
+  },
+  {
+    "id": "07",
+    "title": "Stornierungs- & Ausfallhonorar-Vereinbarung",
+    "subtitle": "Klare 24h-Absageregelung zum Schutz vor No-Shows (§ 615 BGB)",
+    "pages": 1
+  },
+  {
+    "id": "08",
+    "title": "Wellness- & Leistungsabgrenzung (HPG-konform)",
+    "subtitle": "Klare Abgrenzung zwischen Prävention/Wellness und Heilkunde",
+    "pages": 1
+  },
+  {
+    "id": "09",
+    "title": "Sitzungs- & Verlaufsdokumentation",
+    "subtitle": "Fortschritt, Techniken, Reaktion & Empfehlung pro Termin",
+    "pages": 1
+  },
+  {
+    "id": "10",
+    "title": "5er-/10er-Karten- & Paket-Übersicht",
+    "subtitle": "Termine, Zahlungen, Gültigkeit & Unterschriften-Nachweis",
+    "pages": 1
+  }
+]

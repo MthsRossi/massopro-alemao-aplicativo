@@ -1,0 +1,674 @@
+[
+  {
+    "id": "01",
+    "name": "Erstkontakt & herzliche Begrüßung",
+    "items": [
+      {
+        "n": 1,
+        "sie": "Hallo [Name], vielen Dank für Ihre Nachricht! Ich bin [Ihr Name] von [Praxisname]. Wie darf ich Ihnen heute weiterhelfen?",
+        "du": "Hallo [Name], wie schön, von dir zu hören! Ich bin [Dein Name] von [Praxisname]. Wie kann ich dir heute weiterhelfen?"
+      },
+      {
+        "n": 2,
+        "sie": "Guten Tag [Name], herzlichen Dank für Ihre Anfrage. Suchen Sie eher eine wohltuende Entspannungsmassage, gezielte Muskelentlastung oder etwas anderes?",
+        "du": "Hi [Name], danke für deine Nachricht! Suchst du eher pure Entspannung, gezielte Lockerung für Nacken/Rücken oder etwas anderes?"
+      },
+      {
+        "n": 3,
+        "sie": "Herzlich willkommen! Meine Praxis befindet sich in [Ort/Stadtteil] und ich biete [Leistungen] an. Möchten Sie meine nächsten freien Termine sehen?",
+        "du": "Herzlich willkommen! Ich bin in [Ort/Stadtteil] für dich da und biete [Leistungen] an. Soll ich dir meine nächsten freien Termine schicken?"
+      },
+      {
+        "n": 4,
+        "sie": "Guten Tag [Name], ich habe Ihre Nachricht erhalten und melde mich gleich in Ruhe bei Ihnen. Möchten Sie mir vorab kurz schreiben, was Sie sich wünschen?",
+        "du": "Hi [Name], deine Nachricht ist angekommen — ich melde mich gleich in Ruhe bei dir. Schreib mir gern schon kurz, was du dir wünschst!"
+      },
+      {
+        "n": 5,
+        "sie": "Hallo [Name], jede Sitzung bei mir beginnt mit einem kurzen Vorgespräch, damit Druck und Regionen perfekt auf Sie abgestimmt sind. Darf ich Ihnen meine Angebote senden?",
+        "du": "Hallo [Name], jeder Termin startet bei mir mit einem kurzen Gespräch, damit Druck und Fokus genau zu dir passen. Darf ich dir meine Optionen schicken?"
+      },
+      {
+        "n": 6,
+        "sie": "Vielen Dank für Ihr Interesse, [Name]! Wünschen Sie einen Termin in meiner Praxis in [Ort] oder einen mobilen Hausbesuch in [Gebiet]?",
+        "du": "Danke für dein Interesse, [Name]! Möchtest du lieber in meine Praxis in [Ort] kommen oder einen mobilen Termin in [Gebiet] buchen?"
+      },
+      {
+        "n": 7,
+        "sie": "Guten Tag! Um Ihnen die ideale Dauer (30, 45 oder 60 Minuten) zu empfehlen: Welche Körperregion steht für Sie aktuell im Vordergrund?",
+        "du": "Hallo! Damit ich dir die beste Dauer (30, 45 oder 60 Min.) empfehlen kann: Welche Region wünscht sich bei dir gerade am meisten Entlastung?"
+      },
+      {
+        "n": 8,
+        "sie": "Hallo [Name], ich habe gesehen, dass Sie Infos zu meinen Massagen angefragt haben. Soll ich Ihnen kurz Ablauf und Preise zusenden?",
+        "du": "Hi [Name], ich habe gesehen, dass du nach meinen Massagen gefragt hast. Soll ich dir kurz Ablauf und Preise schicken?"
+      },
+      {
+        "n": 9,
+        "sie": "Guten Tag [Name], ich freue mich sehr auf Ihre Anfrage! Passt es Ihnen grundsätzlich besser vormittags, nachmittags oder am frühen Abend?",
+        "du": "Hallo [Name], ich freue mich riesig über deine Nachricht! Wann passt es dir zeitlich meistens am besten: vormittags, nachmittags oder abends?"
+      },
+      {
+        "n": 10,
+        "sie": "Hallo [Name], bei mir stehen Ruhe, Professionalität und Ihr persönliches Wohlbefinden an erster Stelle. Sollen wir direkt einen passenden Termin finden?",
+        "du": "Hi [Name], bei mir stehen Ruhe, Achtsamkeit und dein Wohlbefinden an erster Stelle. Wollen wir direkt einen passenden Termin für dich suchen?"
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "name": "Terminbuchung & schnelle Zusage",
+    "items": [
+      {
+        "n": 11,
+        "sie": "Ich habe am [Datum] um [Uhrzeit 1] oder um [Uhrzeit 2] noch freie Plätze. Welche Uhrzeit passt besser in Ihren Kalender?",
+        "du": "Ich habe am [Datum] um [Uhrzeit 1] oder [Uhrzeit 2] noch frei. Was passt besser in deinen Tag?"
+      },
+      {
+        "n": 12,
+        "sie": "Ich habe den [Datum] um [Uhrzeit] in [Praxis/Ort] für Sie vorgemerkt. Darf ich den Termin verbindlich auf Ihren Namen eintragen?",
+        "du": "Ich habe den [Datum] um [Uhrzeit] in [Praxis/Ort] für dich geblockt. Soll ich ihn fest auf deinen Namen eintragen?"
+      },
+      {
+        "n": 13,
+        "sie": "Für die verbindliche Buchung benötige ich noch Ihren vollständigen Namen sowie eine kurze Bestätigung Ihrer Mobilnummer. Vielen Dank!",
+        "du": "Um deinen Termin fest einzutragen, schick mir bitte noch kurz deinen vollständigen Namen. Danke dir!"
+      },
+      {
+        "n": 14,
+        "sie": "Die Anwendung [Leistung] dauert ca. [Dauer] (zzgl. kurzem Vorgespräch). Am [Datum] ist noch ein Platz frei — soll ich ihn für Sie reservieren?",
+        "du": "Die [Leistung] dauert ca. [Dauer] (plus kurzes Vorgespräch). Am [Datum] ist noch ein Platz frei — soll ich ihn für dich sichern?"
+      },
+      {
+        "n": 15,
+        "sie": "Es ist kurzfristig ein begehrter Termin am [Wochentag] um [Uhrzeit] frei geworden. Ich halte ihn gern bis [Uhrzeit/Frist] für Sie frei.",
+        "du": "Mir ist gerade spontan ein Termin am [Wochentag] um [Uhrzeit] frei geworden! Ich halte ihn dir gern bis [Uhrzeit/Frist] frei."
+      },
+      {
+        "n": 16,
+        "sie": "Guten Tag [Name], welche dieser drei Optionen passt Ihnen am besten: [Option 1], [Option 2] oder [Option 3]?",
+        "du": "Hi [Name], welcher dieser drei Termine passt dir am besten: [Option 1], [Option 2] oder [Option 3]?"
+      },
+      {
+        "n": 17,
+        "sie": "Ich arbeite ausschließlich als Bestellpraxis ohne Wartezeiten, damit Sie maximale Ruhe genießen. Welcher Wochentag ist für Sie ideal?",
+        "du": "Ich arbeite nur mit festen Terminen ohne Wartezeit, damit du direkt abschalten kannst. Welcher Wochentag passt dir am besten?"
+      },
+      {
+        "n": 18,
+        "sie": "Der Preis für [Leistung] ([Dauer]) beträgt [Preis] €. Der Termin findet in [Adresse] statt. Soll ich den [Datum & Uhrzeit] fest bestätigen?",
+        "du": "Die [Leistung] ([Dauer]) liegt bei [Preis] € in [Adresse]. Soll ich den [Datum & Uhrzeit] fest für dich eintragen?"
+      },
+      {
+        "n": 19,
+        "sie": "Für Ihren ersten Termin empfehle ich, etwa 10 Minuten früher da zu sein, damit wir in Ruhe Ihren kurzen Anamnesebogen ausfüllen können.",
+        "du": "Komm zu deinem ersten Termin gern ca. 10 Minuten früher, damit wir in aller Ruhe kurz dein Anliegen besprechen können."
+      },
+      {
+        "n": 20,
+        "sie": "Ihr Termin ist fest gebucht! Ich sende Ihnen gleich noch Adresse, Parkhinweise und alle kurzen Infos für eine entspannte Anreise.",
+        "du": "Dein Termin steht! Ich schicke dir gleich noch Adresse, Parktipp und alle kurzen Infos für deinen Besuch."
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "name": "Terminbestätigung & Erinnerungen (Anti-No-Show)",
+    "items": [
+      {
+        "n": 21,
+        "sie": "Guten Tag [Name], ich erinnere Sie freundlich an Ihren Massagetermin morgen, [Datum], um [Uhrzeit]. Bleibt es bei unserem Termin?",
+        "du": "Hi [Name], kleine Erinnerung an deine Auszeit morgen, [Datum], um [Uhrzeit]! Bleibt alles dabei?"
+      },
+      {
+        "n": 22,
+        "sie": "Guten Morgen [Name], Ihr Termin heute um [Uhrzeit] in [Adresse] ist fest für Sie vorbereitet. Ich freue mich auf Sie!",
+        "du": "Guten Morgen [Name], dein Termin heute um [Uhrzeit] in [Adresse] ist bereit für dich. Ich freue mich auf dich!"
+      },
+      {
+        "n": 23,
+        "sie": "Kurze Erinnerung: Am [Datum] um [Uhrzeit] ist Ihre persönliche Auszeit reserviert. Sollte etwas dazwischenkommen, geben Sie bitte mind. 24 Std. vorher Bescheid.",
+        "du": "Kleine Erinnerung: Am [Datum] um [Uhrzeit] wartet deine Auszeit auf dich. Falls etwas dazwischenkommt, melde dich bitte mind. 24 Std. vorher."
+      },
+      {
+        "n": 24,
+        "sie": "Hallo [Name], alles ist für Ihren Termin morgen um [Uhrzeit] vorbereitet. Bitte antworten Sie kurz mit „Bestätigt“, damit der Platz fest bleibt.",
+        "du": "Hi [Name], alles ist für morgen um [Uhrzeit] vorbereitet! Antworte mir bitte kurz mit „Passt“, damit dein Platz sicher bleibt."
+      },
+      {
+        "n": 25,
+        "sie": "In [X] Stunden beginnt Ihre Sitzung! Sie finden mich hier: [Adresse + Parkhinweis]. Bei Fragen zur Anfahrt melden Sie sich jederzeit gern.",
+        "du": "In [X] Stunden startet deine Massage! Hier findest du mich: [Adresse + Parkhinweis]. Schreib mir gern, falls du Fragen zur Anfahrt hast."
+      },
+      {
+        "n": 26,
+        "sie": "Ihre [Leistung] am [Datum & Uhrzeit] ist bestätigt. Tragen Sie gern bequeme Kleidung — frische Handtücher und Öl sind selbstverständlich vor Ort.",
+        "du": "Deine [Leistung] am [Datum & Uhrzeit] ist bestätigt! Komm einfach in bequemer Kleidung — Handtücher und Öl sind natürlich da."
+      },
+      {
+        "n": 27,
+        "sie": "Hallo [Name], eine kurze Bitte vor morgen: Informieren Sie mich gern vorab, falls sich gesundheitlich etwas verändert hat oder Sie erkältet sind.",
+        "du": "Hi [Name], eine kurze Bitte vor morgen: Sag mir gern vorher Bescheid, falls sich gesundheitlich etwas geändert hat oder ein Infekt im Anflug ist."
+      },
+      {
+        "n": 28,
+        "sie": "Hier noch einmal alle Eckdaten auf einen Blick: [Leistung], [Datum], [Uhrzeit], Dauer ca. [Dauer]. Passt alles für Sie?",
+        "du": "Hier nochmal alles auf einen Blick: [Leistung], [Datum], [Uhrzeit], Dauer ca. [Dauer]. Alles klar für dich?"
+      },
+      {
+        "n": 29,
+        "sie": "Guten Tag [Name], ich habe den [Datum] um [Uhrzeit] exklusiv für Sie geblockt. Darf ich fest mit Ihrem Erscheinen rechnen?",
+        "du": "Hi [Name], ich habe den [Datum] um [Uhrzeit] exklusiv für dich freigehalten. Kann ich fest mit dir rechnen?"
+      },
+      {
+        "n": 30,
+        "sie": "Heute ist Ihr Verwöhntag, [Name]! Die Liege ist bereits vorgewärmt — ich erwarte Sie um [Uhrzeit]. Gute Anfahrt!",
+        "du": "Heute ist dein Verwöhntag, [Name]! Die Liege ist schon vorgewärmt — ich freue mich auf dich um [Uhrzeit]. Bis gleich!"
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "name": "Umbuchung, Stornierung & No-Show-Schutz",
+    "items": [
+      {
+        "n": 31,
+        "sie": "Kein Problem, [Name]! Wir können Ihren Termin gern auf [Option 1] oder [Option 2] verlegen. Was passt Ihnen besser?",
+        "du": "Gar kein Problem, [Name]! Wollen wir deinen Termin auf [Option 1] oder [Option 2] schieben? Was passt dir besser?"
+      },
+      {
+        "n": 32,
+        "sie": "Vielen Dank für Ihre rechtzeitige Nachricht. Gemäß unserer 24-Stunden-Regelung können wir den Termin kostenfrei umbuchen. Welcher neue Tag passt Ihnen?",
+        "du": "Danke fürs rechtzeitige Bescheidsagen! Innerhalb unserer 24h-Frist buchen wir komplett kostenfrei um. Welcher neue Tag passt dir?"
+      },
+      {
+        "n": 33,
+        "sie": "Guten Tag [Name], ich habe Sie heute um [Uhrzeit] leider vermisst — ist bei Ihnen alles in Ordnung? Melden Sie sich gern, sobald es passt.",
+        "du": "Hi [Name], ich habe dich heute um [Uhrzeit] vermisst — ist alles okay bei dir? Meld dich einfach kurz, wenn du Zeit hast."
+      },
+      {
+        "n": 34,
+        "sie": "Unvorhergesehenes passiert natürlich einmal. Ich habe nächste Woche noch am [Termine] frei — möchten Sie direkt neu reservieren?",
+        "du": "Klar, es kann immer mal was dazwischenkommen. Nächste Woche habe ich noch am [Termine] frei — soll ich dich direkt eintragen?"
+      },
+      {
+        "n": 35,
+        "sie": "Ihre Absage habe ich erhalten und den Termin wieder freigegeben. Sobald Sie wieder Zeit für sich finden, bin ich sehr gern für Sie da.",
+        "du": "Deine Absage ist angekommen, ich habe den Platz freigegeben. Wenn du wieder eine Pause brauchst, schreib mir jederzeit gern!"
+      },
+      {
+        "n": 36,
+        "sie": "Guten Tag [Name], ich muss meinen Praxisplan am [Datum] kurzfristig anpassen und bitte vielmals um Entschuldigung. Wäre [Alternative 1] oder [Alternative 2] möglich?",
+        "du": "Hi [Name], es tut mir sehr leid, ich muss am [Datum] kurzfristig umplanen. Würde bei dir auch [Alternative 1] oder [Alternative 2] klappen?"
+      },
+      {
+        "n": 37,
+        "sie": "Zur fairen Planung aller nachfolgenden Klienten verkürzt sich die Massagezeit bei einer Verspätung ab [X] Minuten leider entsprechend. Schaffen Sie es pünktlich?",
+        "du": "Damit die nächsten Klienten nicht warten müssen, geht eine Verspätung ab [X] Min. leider von der Massagezeit ab. Schaffst du es pünktlich?"
+      },
+      {
+        "n": 38,
+        "sie": "Hallo [Name], ich habe noch keine Rückmeldung zu Ihrem Termin am [Datum]. Bitte bestätigen Sie kurz bis [Uhrzeit], sonst vergebe ich den Platz weiter.",
+        "du": "Hi [Name], ich habe noch keine Bestätigung für [Datum] erhalten. Gib mir bitte bis [Uhrzeit] kurz Bescheid, sonst gebe ich den Termin frei."
+      },
+      {
+        "n": 39,
+        "sie": "Ihre Umbuchung auf [Neues Datum & Uhrzeit] ist erledigt. Der ursprüngliche Termin wurde storniert. Ich freue mich auf Sie!",
+        "du": "Dein neuer Termin am [Neues Datum & Uhrzeit] steht! Der alte Termin ist raus. Bis dann!"
+      },
+      {
+        "n": 40,
+        "sie": "Da die Absage weniger als 24 Stunden vor Terminbeginn erfolgte und der Platz nicht neu besetzt werden konnte, greift unsere vereinbarte Ausfallregelung von [Betrag] €. Ich danke für Ihr Verständnis.",
+        "du": "Da die Absage unter 24 Stunden vorher kam und ich den Platz nicht neu besetzen konnte, greift unsere vereinbarte Ausfallregelung von [Betrag] €. Danke für dein Verständnis!"
+      }
+    ]
+  },
+  {
+    "id": "05",
+    "name": "Vorbereitung vor der Sitzung",
+    "items": [
+      {
+        "n": 41,
+        "sie": "Kleiner Tipp für maximalen Komfort: Essen Sie vor der Massage am besten nur eine leichte Mahlzeit und trinken Sie ausreichend Wasser.",
+        "du": "Kleiner Tipp vorab: Iss vorher am besten nur etwas Leichtes und trink gern schon ein Glas Wasser."
+      },
+      {
+        "n": 42,
+        "sie": "Kommen Sie gern in bequemer Kleidung und geben Sie mir vorab Bescheid, falls Allergien oder empfindliche Stellen bestehen.",
+        "du": "Komm gern in lockerer Kleidung und sag mir einfach kurz Bescheid, falls du Allergien oder empfindliche Stellen hast."
+      },
+      {
+        "n": 43,
+        "sie": "Vor dem ersten Griff besprechen wir in Ruhe Ihre Wünsche, gewünschte Druckstärke und eventuelle Tabuzonen — ganz ohne Zeitdruck.",
+        "du": "Bevor wir starten, klären wir ganz in Ruhe deine Wünsche, den perfekten Druck und welche Zonen wir auslassen sollen."
+      },
+      {
+        "n": 44,
+        "sie": "Wichtiger Gesundheitshinweis: Bei Fieber, akutem Infekt, offenen Hautstellen oder starkem Unwohlsein verschieben wir den Termin zu Ihrer Sicherheit kostenfrei.",
+        "du": "Wichtig für deine Sicherheit: Falls du Fieber, einen akuten Infekt oder starkes Unwohlsein hast, verschieben wir den Termin natürlich direkt."
+      },
+      {
+        "n": 45,
+        "sie": "Falls eine Schwangerschaft besteht, Sie Blutverdünner einnehmen oder kürzlich operiert wurden, informieren Sie mich bitte kurz vor dem Termin.",
+        "du": "Falls du schwanger bist, Blutverdünner nimmst oder kürzlich operiert wurdest, gib mir bitte kurz vorher Bescheid."
+      },
+      {
+        "n": 46,
+        "sie": "Sie müssen nichts mitbringen — vorgewärmte Handtücher, hochwertige Naturöle und stilles Wasser stehen für Sie bereit.",
+        "du": "Du musst gar nichts mitbringen — warme Handtücher, hochwertige Öle und Wasser warten schon auf dich."
+      },
+      {
+        "n": 47,
+        "sie": "Bitte planen Sie beim Ersttermin 10 Minuten extra ein, damit wir den kurzen DSGVO- und Anamnesebogen entspannt durchgehen können.",
+        "du": "Plan beim ersten Mal gern 10 Minuten extra ein, damit wir kurz und entspannt deinen Anamnesebogen durchgehen können."
+      },
+      {
+        "n": 48,
+        "sie": "Gut zu wissen: Sie können während der gesamten Behandlung jederzeit mehr oder weniger Druck wünschen oder kurz pausieren.",
+        "du": "Gut zu wissen: Du kannst während der Massage jederzeit sagen, ob du mehr oder weniger Druck möchtest — es geht nur um dein Wohlgefühl."
+      },
+      {
+        "n": 49,
+        "sie": "Falls Sie ärztliche Empfehlungen oder relevante Hinweise eines Physiotherapeuten haben, bringen Sie diese gern zur Orientierung mit.",
+        "du": "Wenn du Hinweise von Arzt oder Physio hast, die ich beachten soll, bring sie gern einfach mit."
+      },
+      {
+        "n": 50,
+        "sie": "Ich arbeite ausschließlich nach vorheriger Absprache und mit professioneller Abdeckung — Ihre Privatsphäre ist zu 100 % geschützt.",
+        "du": "Wir behandeln nur die vorher abgesprochenen Bereiche mit sauberer Tuchabdeckung — du bist jederzeit rundum geschützt."
+      }
+    ]
+  },
+  {
+    "id": "06",
+    "name": "Nachsorge & persönliches Follow-up",
+    "items": [
+      {
+        "n": 51,
+        "sie": "Guten Tag [Name], wie fühlen Sie sich heute nach Ihrer gestrigen Sitzung? Ich freue mich sehr über eine kurze Rückmeldung!",
+        "du": "Hi [Name], wie fühlst du dich heute nach deiner Massage gestern? Meld dich gern kurz, wie es dir geht!"
+      },
+      {
+        "n": 52,
+        "sie": "Vielen Dank für Ihr Vertrauen heute, [Name]! Trinken Sie in den nächsten Stunden gern reichlich Wasser und gönnen Sie sich etwas Ruhe.",
+        "du": "Danke für dein Vertrauen heute, [Name]! Trink heute gern viel Wasser und mach dir einen entspannten Abend."
+      },
+      {
+        "n": 53,
+        "sie": "Hallo [Name], ich wollte kurz nachfragen, wie Ihr Körper in den Stunden nach unserer Anwendung reagiert hat.",
+        "du": "Hi [Name], ich wollte nur kurz fragen, wie sich dein Rücken/Nacken nach unserer Sitzung angefühlt hat?"
+      },
+      {
+        "n": 54,
+        "sie": "Es war mir eine Freude, Sie heute zu behandeln! Wie besprochen hier noch Ihre kleinen Nachsorge-Tipps: [Tipps einfügen].",
+        "du": "Es war schön, dich heute da zu haben! Wie besprochen hier noch deine kurzen Tipps für zuhause: [Tipps einfügen]."
+      },
+      {
+        "n": 55,
+        "sie": "Sollten nach der Sitzung ungewohnte Beschwerden oder stärkere Schmerzen auftreten, geben Sie mir bitte Bescheid und lassen Sie diese ggf. ärztlich abklären.",
+        "du": "Falls unerwartet stärkere Beschwerden auftreten sollten, meld dich bitte kurz bei mir und lass es im Zweifel ärztlich abklären."
+      },
+      {
+        "n": 56,
+        "sie": "Ich habe alle heutigen Druck- und Zonenwünsche notiert, damit wir beim nächsten Termin direkt darauf aufbauen können. Möchten Sie schon reservieren?",
+        "du": "Ich habe mir genau notiert, was dir heute am besten getan hat, damit wir beim nächsten Mal direkt anknüpfen können. Sollen wir schon schauen?"
+      },
+      {
+        "n": 57,
+        "sie": "Herzlichen Dank für Ihren Besuch! Wie besprochen wäre der nächste ideale Rhythmus in ca. [2–4 Wochen]. Soll ich Ihnen Termine schicken?",
+        "du": "Danke für deinen Besuch! Wie besprochen wäre in ca. [2–4 Wochen] der perfekte Zeitpunkt zum Nachlegen. Soll ich dir Termine schicken?"
+      },
+      {
+        "n": 58,
+        "sie": "Wie fanden Sie Raumtemperatur, Druck und Ablauf? Ihr ehrliches Feedback hilft mir, Ihren nächsten Termin noch besser abzustimmen.",
+        "du": "Wie haben dir Druck, Wärme und Ablauf gefallen? Dein ehrliches Feedback hilft mir, es nächstes Mal noch besser für dich zu machen!"
+      },
+      {
+        "n": 59,
+        "sie": "Hallo [Name], ich hoffe, die Entspannung wirkt noch wunderbar nach! Haben Sie noch Fragen zu den kurzen Lockerungsübungen?",
+        "du": "Hi [Name], ich hoffe, du merkst die Leichtigkeit noch! Hast du noch Fragen zu den kurzen Tipps von gestern?"
+      },
+      {
+        "n": 60,
+        "sie": "Vielen Dank für die angenehme Sitzung! Sobald Sie sich wieder eine bewusste Auszeit wünschen, schreiben Sie mir jederzeit gern.",
+        "du": "Danke für die schöne Sitzung! Wann immer du wieder eine Auszeit brauchst, schreib mir einfach kurz."
+      }
+    ]
+  },
+  {
+    "id": "07",
+    "name": "Google-Bewertungen & Empfehlungen",
+    "items": [
+      {
+        "n": 61,
+        "sie": "Hallo [Name], wenn Sie sich bei mir rundum wohlgefühlt haben, würde ich mich riesig über eine kurze Google-Bewertung freuen: [Google-Link]. Herzlichen Dank!",
+        "du": "Hi [Name], wenn dir die Massage richtig gutgetan hat, würde ich mich mega über eine kurze Google-Bewertung freuen: [Google-Link]. Danke dir!"
+      },
+      {
+        "n": 62,
+        "sie": "Vielen Dank für Ihr Vertrauen! Eine ehrliche Bewertung von Ihnen hilft anderen Menschen in [Ort], eine seriöse Praxis zu finden: [Link].",
+        "du": "Danke für dein Vertrauen! Deine ehrliche Bewertung hilft anderen hier in [Ort], mich zu finden: [Link]."
+      },
+      {
+        "n": 63,
+        "sie": "Auf einer Skala von 1 bis 5 — wie wohl haben Sie sich heute gefühlt? Schreiben Sie mir auch gern, was ich noch besser machen darf.",
+        "du": "Von 1 bis 5 — wie wohl hast du dich heute gefühlt? Sag mir auch super gern, was ich noch verbessern kann!"
+      },
+      {
+        "n": 64,
+        "sie": "Ihr Feedback bedeutet mir als kleine Praxis sehr viel. Darf ich Ihnen den direkten Link für eine 30-Sekunden-Bewertung schicken?",
+        "du": "Dein Feedback hilft meiner kleinen Praxis enorm! Darf ich dir kurz den Link für eine 30-Sekunden-Bewertung schicken?"
+      },
+      {
+        "n": 65,
+        "sie": "Hallo [Name], es freut mich sehr, dass es Ihnen so gutgetan hat! Falls Freunde oder Kollegen auch mal eine Auszeit brauchen, teilen Sie gern meinen Kontakt.",
+        "du": "Hi [Name], so schön, dass es dir so gutgetan hat! Wenn jemand aus deinem Umfeld auch mal abschalten muss, gib gern meine Nummer weiter."
+      },
+      {
+        "n": 66,
+        "sie": "Empfehlungen zufriedener Klienten sind mein schönstes Kompliment. Als kleines Dankeschön schenke ich Ihnen bei jeder erfolgreichen Empfehlung [Bonus, z. B. 10 Min. extra].",
+        "du": "Deine Weiterempfehlung ist das schönste Kompliment! Als kleines Dankeschön bekommst du bei jeder Empfehlung [Bonus, z. B. 10 Min. extra]."
+      },
+      {
+        "n": 67,
+        "sie": "Vielen Dank für Ihre lieben Worte! Darf ich Ihr Feedback anonymisiert (nur mit Initialen) auf meiner Website oder Instagram teilen?",
+        "du": "Danke für deine lieben Worte! Darf ich dein Feedback anonym (nur mit Vornamen/Initialen) auf Instagram oder meiner Website teilen?"
+      },
+      {
+        "n": 68,
+        "sie": "Danke für Ihre Rückmeldung! Ohne Ihre ausdrückliche Zustimmung veröffentliche ich selbstverständlich nichts — möchten Sie lieber privat bleiben oder mit [Vorname/Initialen]?",
+        "du": "Danke für deine Rückmeldung! Ich teile natürlich nur mit deinem Okay — lieber privat lassen oder mit [Vorname/Initialen]?"
+      },
+      {
+        "n": 69,
+        "sie": "Herzlichen Dank für Ihre offene Rückmeldung und die Bewertung! Ich nehme jeden Hinweis ernst, um die Qualität stetig weiterzuentwickeln.",
+        "du": "Vielen lieben Dank für deine ehrliche Bewertung! Jeder Hinweis hilft mir, noch besser zu werden."
+      },
+      {
+        "n": 70,
+        "sie": "Hallo [Name], ich optimiere gerade mein Praxiserlebnis: Was hat Ihnen bei Ihrem Besuch am besten gefallen und was könnte das Erlebnis noch abrunden?",
+        "du": "Hi [Name], ich feile gerade am Wohlfühl-Erlebnis in der Praxis: Was hat dir am besten gefallen und was wünschst du dir noch?"
+      }
+    ]
+  },
+  {
+    "id": "08",
+    "name": "Reaktivierung inaktiver Klienten",
+    "items": [
+      {
+        "n": 71,
+        "sie": "Guten Tag [Name], es ist schon eine Weile her seit Ihrem letzten Besuch — ich hoffe, es geht Ihnen gut! Falls Sie sich wieder eine Auszeit gönnen möchten, habe ich diese Woche noch Termine frei.",
+        "du": "Hi [Name], es ist schon eine Weile her — ich hoffe, dir geht’s gut! Falls du mal wieder eine Auszeit brauchst, ich habe diese Woche noch freie Plätze."
+      },
+      {
+        "n": 72,
+        "sie": "Hallo [Name], beim Planen meiner kommenden Woche musste ich an Sie denken. Im Zeitraum [Zeitraum] sind noch ruhige Wunschtermine frei — soll ich sie Ihnen senden?",
+        "du": "Hi [Name], ich plane gerade meine nächste Woche und musste an dich denken! In [Zeitraum] habe ich noch schöne Termine frei — Interesse?"
+      },
+      {
+        "n": 73,
+        "sie": "Guten Tag [Name], mein Terminkalender für [Monat] ist jetzt geöffnet. Möchten Sie sich schon Ihren Lieblingsplatz sichern?",
+        "du": "Hi [Name], mein Kalender für [Monat] ist offen! Willst du dir direkt deinen Lieblingstermin sichern?"
+      },
+      {
+        "n": 74,
+        "sie": "Ich wollte mich einfach kurz erkundigen, wie es Ihrem Nacken/Rücken seit unserem letzten Termin geht. Wenn Sie wieder Unterstützung möchten, bin ich gern da.",
+        "du": "Ich wollte nur kurz hören, wie es deinem Nacken/Rücken seit dem letzten Mal geht! Wenn du wieder eine Lockerung brauchst, meld dich jederzeit."
+      },
+      {
+        "n": 75,
+        "sie": "Hallo [Name], am [Datum & Uhrzeit] ist spontan ein Termin frei geworden. Da Sie diesen Zeitraum mögen, wollte ich Ihnen zuerst Bescheid geben.",
+        "du": "Hi [Name], am [Datum & Uhrzeit] ist mir gerade spontan ein Platz frei geworden — da du die Zeit magst, wollte ich dir zuerst Bescheid sagen!"
+      },
+      {
+        "n": 76,
+        "sie": "Guten Tag [Name], ich aktualisiere gerade meine Terminliste (DSGVO-konform). Möchten Sie weiterhin gelegentlich Infos zu freien Terminen erhalten?",
+        "du": "Hi [Name], ich räume gerade meine Kontaktliste auf: Soll ich dir weiterhin ab und zu freie Termine schicken?"
+      },
+      {
+        "n": 77,
+        "sie": "Es ist schon [Zeitraum] seit Ihrer letzten Massage vergangen — Zeit, die Akkus wieder aufzuladen! Darf ich Ihnen meine freien Zeiten für diese Woche schicken?",
+        "du": "Schon [Zeitraum] seit deiner letzten Massage — höchste Zeit zum Akkus aufladen! Soll ich dir meine freien Zeiten diese Woche schicken?"
+      },
+      {
+        "n": 78,
+        "sie": "Hallo [Name], dies ist nur ein kurzer Gruß aus der Praxis. Falls Sie keine Nachrichten mehr wünschen, antworten Sie einfach kurz mit „Stopp“.",
+        "du": "Hi [Name], nur ein kurzer Gruß aus der Praxis! Falls du keine Nachrichten mehr möchtest, schreib mir einfach kurz Bescheid."
+      },
+      {
+        "n": 79,
+        "sie": "Guten Tag [Name], ich habe ab sofort ein neues Wohlfühl-Angebot ([Neues Angebot]) im Programm. Möchten Sie kurz die Details sehen?",
+        "du": "Hi [Name], ich habe ab sofort neu [Neues Angebot] im Programm! Soll ich dir kurz schicken, was dabei ist?"
+      },
+      {
+        "n": 80,
+        "sie": "Ich würde mich sehr freuen, Sie bald wieder begrüßen zu dürfen! Welche Tageszeit lässt sich aktuell am besten in Ihren Alltag einbauen?",
+        "du": "Ich würde mich riesig freuen, dich bald wiederzusehen! Welche Tageszeit passt aktuell am besten in deinen Alltag?"
+      }
+    ]
+  },
+  {
+    "id": "09",
+    "name": "5er-/10er-Karten & Stammkunden-Bindung",
+    "items": [
+      {
+        "n": 81,
+        "sie": "Für regelmäßige Entlastung biete ich meine [5er/10er]-Karte für [Preis] € an (Sie sparen [Ersparnis] € gegenüber Einzelterminen). Möchten Sie die Details sehen?",
+        "du": "Wenn du regelmäßig kommen möchtest, lohnt sich meine [5er/10er]-Karte für [Preis] € (du sparst [Ersparnis] €). Soll ich dir kurz alle Infos schicken?"
+      },
+      {
+        "n": 82,
+        "sie": "Hallo [Name], wie besprochen wirkt regelmäßige Entspannung alle [2–4 Wochen] am nachhaltigsten. Soll ich Ihnen unverbindlich ein kleines Paket zusammenstellen?",
+        "du": "Hi [Name], wie besprochen tut regelmäßige Entlastung alle [2–4 Wochen] am meisten gut. Soll ich dir unverbindlich ein Paket vorschlagen?"
+      },
+      {
+        "n": 83,
+        "sie": "Kurzer Überblick zu Ihrer [5er/10er]-Karte: Sie haben noch [Anzahl] Sitzung(en) offen. Möchten Sie direkt den nächsten Wunschtermin reservieren?",
+        "du": "Kurzes Update zu deiner [5er/10er]-Karte: Du hast noch [Anzahl] Termin(e) offen! Wollen wir direkt den nächsten eintragen?"
+      },
+      {
+        "n": 84,
+        "sie": "Hallo [Name], Ihre aktuelle Karte ist noch bis [Datum] gültig. Möchten Sie rechtzeitig Ihre letzten Termine sichern oder nahtlos verlängern?",
+        "du": "Hi [Name], deine Karte läuft noch bis [Datum]. Sollen wir deine letzten Termine schon blocken oder direkt verlängern?"
+      },
+      {
+        "n": 85,
+        "sie": "Die [Paketname] umfasst [Anzahl] Anwendungen à [Dauer] und ist [Gültigkeit] gültig. Vor dem Kauf sende ich Ihnen alle Konditionen transparent schriftlich zu.",
+        "du": "Die [Paketname] beinhaltet [Anzahl] Massagen à [Dauer] und gilt [Gültigkeit]. Alle Infos schicke ich dir vorab klar und transparent."
+      },
+      {
+        "n": 86,
+        "sie": "Selbstverständlich können Sie jederzeit auch ganz flexibel mit einem Einzeltermin für [Preis] € starten — völlig ohne Bindung.",
+        "du": "Du kannst natürlich auch jederzeit ganz entspannt mit einem Einzeltermin für [Preis] € starten — komplett ohne Verpflichtung."
+      },
+      {
+        "n": 87,
+        "sie": "Guten Tag [Name], ich habe zwei passende Optionen für Ihren Rhythmus vorbereitet: [Option A] oder [Option B]. Welche spricht Sie mehr an?",
+        "du": "Hi [Name], ich habe zwei schöne Optionen für dich: [Option A] oder [Option B]. Welche passt besser zu dir?"
+      },
+      {
+        "n": 88,
+        "sie": "Viele meiner Stammkunden buchen ihren monatlichen Fixtermin direkt im Voraus, damit die persönliche Auszeit im Alltag nicht untergeht. Soll ich das auch für Sie einrichten?",
+        "du": "Viele meiner Stammkunden sichern sich ihren festen Monats-Termin vorab, damit ihre Auszeit im Trubel nicht untergeht. Wollen wir das für dich auch machen?"
+      },
+      {
+        "n": 89,
+        "sie": "Vielen Dank für Ihre Verlängerung, [Name]! Ihre neuen [Anzahl] Sitzungen sind eingetragen und bis [Datum] gültig.",
+        "du": "Danke für deine Verlängerung, [Name]! Deine neuen [Anzahl] Termine sind eingetragen und bis [Datum] gültig."
+      },
+      {
+        "n": 90,
+        "sie": "Vor dem Kauf einer Karte erhalten Sie alle Konditionen (Preis, Laufzeit, 24h-Umbuchungsregel) übersichtlich auf einen Blick. Soll ich Ihnen die Übersicht senden?",
+        "du": "Vorab bekommst du alle Infos (Preis, Gültigkeit, 24h-Regel) ganz transparent auf einen Blick. Soll ich sie dir schicken?"
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "name": "Preise, Bezahlung & professionelle Grenzen",
+    "items": [
+      {
+        "n": 91,
+        "sie": "Der Preis für [Leistung] ([Dauer]) beträgt [Preis] €. Sie können bequem [Bar / per EC-Karte / per Überweisung] bezahlen.",
+        "du": "Die [Leistung] ([Dauer]) kostet [Preis] €. Du kannst ganz bequem [Bar / mit Karte / per Überweisung] zahlen."
+      },
+      {
+        "n": 92,
+        "sie": "Für Ersttermine oder längere Pakete bitte ich um eine kurze Anzahlung von [Betrag] €, die selbstverständlich vollständig angerechnet wird.",
+        "du": "Für den ersten Termin bitte ich um eine kleine Anzahlung von [Betrag] €, die natürlich voll verrechnet wird."
+      },
+      {
+        "n": 93,
+        "sie": "Ihre Zahlung ist eingegangen — herzlichen Dank, [Name]! Ihr Termin am [Datum & Uhrzeit] ist damit fest bestätigt.",
+        "du": "Deine Zahlung ist da — danke dir, [Name]! Dein Termin am [Datum & Uhrzeit] ist fest eingetragen."
+      },
+      {
+        "n": 94,
+        "sie": "Hier Ihre Buchungsübersicht: [Leistung], [Datum & Uhrzeit], Preis [Preis] €, Zahlungsart [Art]. Bei Fragen bin ich gern für Sie da.",
+        "du": "Hier kurz deine Übersicht: [Leistung], [Datum & Uhrzeit], [Preis] €, Zahlung per [Art]. Meld dich gern bei Fragen!"
+      },
+      {
+        "n": 95,
+        "sie": "Ihre ordnungsgemäße Rechnung / Quittung sende ich Ihnen direkt nach dem Termin per E-Mail an [E-Mail] zu.",
+        "du": "Deine Rechnung / Quittung schicke ich dir direkt nach dem Termin an [E-Mail]."
+      },
+      {
+        "n": 96,
+        "sie": "Bitte beachten Sie: Ich biete ausschließlich seriöse, professionelle Massagen innerhalb klarer fachlicher Grenzen an. Unangemessene Anfragen werden nicht beantwortet.",
+        "du": "Kurzer klarer Hinweis: Ich biete ausschließlich seriöse, professionelle Massagen an. Unangemessene Anfragen werden konsequent abgelehnt."
+      },
+      {
+        "n": 97,
+        "sie": "Wichtiger Hinweis: Ich stelle keine medizinischen Diagnosen und gebe keine Heilversprechen. Bei akuten oder unklaren Beschwerden empfehle ich stets vorab ärztlichen Rat.",
+        "du": "Wichtiger Hinweis: Ich stelle keine Diagnosen und ersetze keinen Arzt. Bei akuten oder unklaren Schmerzen lass das bitte zuerst ärztlich abklären."
+      },
+      {
+        "n": 98,
+        "sie": "Ihre Angaben werden streng vertraulich nach EU-DSGVO ausschließlich für Ihre Termin- und Behandlungsdokumentation verwendet.",
+        "du": "Deine Daten behandle ich streng vertraulich nach DSGVO — sie werden nur für deine Termine und sichere Behandlung genutzt."
+      },
+      {
+        "n": 99,
+        "sie": "Zu Ihrer Sicherheit: Bitte nutzen Sie ausschließlich meine offiziellen Zahlungsdaten ([Kanal]). Bei Rückfragen sprechen Sie mich bitte direkt an.",
+        "du": "Zu deiner Sicherheit: Bitte überweise nur über meine offiziellen Kontaktdaten ([Kanal]). Frag im Zweifel immer kurz bei mir nach."
+      },
+      {
+        "n": 100,
+        "sie": "Vielen Dank für Ihre Anfrage. Das von Ihnen gewünschte Anliegen liegt außerhalb meines Tätigkeitsbereichs — ich empfehle Ihnen gern eine/n Arzt/Ärztin oder Physiotherapeut/in.",
+        "du": "Danke für deine Nachricht! Das liegt leider außerhalb meines Bereichs — am besten wendest du dich dafür an eine Arzt- oder Physiopraxis."
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "name": "NEU: Gutschein- & Saison-Kampagnen (Umsatz-Booster)",
+    "items": [
+      {
+        "n": 101,
+        "sie": "Guten Tag [Name], suchen Sie noch ein besonderes Geschenk zu [Anlass: Geburtstag/Weihnachten/Muttertag]? Meine edlen Massage-Gutscheine sind sofort abholbereit oder als PDF verfügbar!",
+        "du": "Hi [Name], suchst du noch ein schönes Geschenk für [Anlass]? Meine Massage-Gutscheine gibt’s liebevoll verpackt oder sofort als PDF zum Ausdrucken!"
+      },
+      {
+        "n": 102,
+        "sie": "Hallo [Name], die kalte Jahreszeit beginnt — perfekt für eine wärmende Rücken- oder Ganzkörpermassage! Für [Monat] sind noch [X] Wunschtermine frei.",
+        "du": "Hi [Name], draußen wird es ungemütlich — perfekte Zeit für eine warme Auszeit auf der vorgewärmten Liege! Für [Monat] habe ich noch [X] freie Plätze."
+      },
+      {
+        "n": 103,
+        "sie": "Liebe/r [Name], herzlichen Glückwunsch zum Geburtstag! Als kleine Aufmerksamkeit schenke ich Ihnen bei Ihrem nächsten Termin innerhalb von 30 Tagen [Bonus, z. B. 10 Min. Kopf-/Fußmassage extra].",
+        "du": "Happy Birthday, [Name]! Alles Liebe zu deinem Ehrentag! Als kleines Geschenk wartet bei deinem nächsten Termin innerhalb von 30 Tagen [Bonus] auf dich."
+      },
+      {
+        "n": 104,
+        "sie": "Hallo [Name], bis zum [Datum] erhalten Sie beim Kauf von [2 Gutscheinen] eine kleine Aufmerksamkeit für sich selbst dazu. Möchten Sie die Details sehen?",
+        "du": "Hi [Name], bis zum [Datum] gibt’s beim Kauf von [2 Gutscheinen] ein kleines Dankeschön für dich selbst obendrauf! Soll ich dir kurz schreiben, was es ist?"
+      },
+      {
+        "n": 105,
+        "sie": "Guten Tag [Name], vor den Feiertagen sind meine Nachmittags- und Abendtermine erfahrungsgemäß rasch vergeben. Soll ich Ihnen jetzt schon Ihren Wunschtermin im [Monat] sichern?",
+        "du": "Hi [Name], vor den Feiertagen sind die Abendtermine immer blitzschnell weg! Soll ich dir jetzt schon deinen Wunschtermin im [Monat] sichern?"
+      },
+      {
+        "n": 106,
+        "sie": "Hallo [Name], verschenken Sie echte Entspannung statt Staubfänger: Wertgutscheine ab [Preis] € oder für eine komplette [60-Min.-Auszeit]. Einfach kurz antworten!",
+        "du": "Hi [Name], Zeit statt Zeug verschenken! Gutscheine gibt’s ab [Preis] € oder direkt für eine komplette [60-Min.-Auszeit]. Schreib mir einfach kurz!"
+      },
+      {
+        "n": 107,
+        "sie": "Guten Tag [Name], starten Sie entspannt ins neue Jahr! Für Januar habe ich ein begrenztes Kontingent an [Neujahrs-Auszeit-Paketen] geöffnet.",
+        "du": "Hi [Name], starte locker ins neue Jahr! Für Januar habe ich wieder ein paar [Neujahrs-Auszeit-Pakete] frei — soll ich dir die Infos schicken?"
+      },
+      {
+        "n": 108,
+        "sie": "Hallo [Name], nach der Sommer- oder Urlaubszeit tut eine regenerierende Sitzung besonders gut. Ich bin ab [Datum] wieder erholt für Sie da!",
+        "du": "Hi [Name], zurück aus dem Urlaub! Ab [Datum] bin ich wieder voll für dich da — wann holen wir deine nächste Auszeit nach?"
+      },
+      {
+        "n": 109,
+        "sie": "Guten Tag [Name], vielen Dank für den Kauf Ihres Gutscheins! Hier ist Ihr druckfertiger Gutschein-Code [Code] (gültig 3 Jahre gemäß gesetzlicher Frist).",
+        "du": "Danke für deinen Gutscheinkauf, [Name]! Hier ist dein druckfertiger Gutschein mit Code [Code] (3 Jahre gültig). Viel Freude beim Verschenken!"
+      },
+      {
+        "n": 110,
+        "sie": "Hallo [Name], ein kurzer Gruß zum Jahresende: Herzlichen Dank für Ihr Vertrauen in diesem Jahr! Ich wünsche Ihnen ruhige Feiertage und beste Gesundheit.",
+        "du": "Hi [Name], danke für dein Vertrauen in diesem Jahr! Ich wünsche dir entspannte Feiertage, viel Ruhe und einen wunderbaren Start ins neue Jahr!"
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "name": "NEU: Preisanpassung & souveräne Kommunikation",
+    "items": [
+      {
+        "n": 111,
+        "sie": "Guten Tag [Name], um weiterhin höchste Qualität, hochwertige Bio-Öle und volle Ruhezeit zu garantieren, passe ich meine Preise ab dem [Datum] leicht an ([Leistung]: neu [Preis] €). Bestehende Karten behalten natürlich ihren alten Preis!",
+        "du": "Hi [Name], kurze transparente Info: Ab dem [Datum] passe ich meine Preise leicht an ([Leistung]: neu [Preis] €), damit ich weiter in bester Qualität und Ruhe für dich da sein kann. Deine aktuelle Karte bleibt natürlich unverändert!"
+      },
+      {
+        "n": 112,
+        "sie": "Als treue/r Stammkunde/in haben Sie bis zum [Datum] noch die Möglichkeit, eine 5er- oder 10er-Karte zum bisherigen Preis zu sichern. Geben Sie mir gern kurz Bescheid!",
+        "du": "Als Dankeschön für deine Treue kannst du dir bis zum [Datum] noch eine 5er- oder 10er-Karte zum alten Preis sichern! Sag einfach kurz Bescheid."
+      },
+      {
+        "n": 113,
+        "sie": "Guten Tag [Name], vielen Dank für Ihre Frage nach einem Rabatt. Meine Preise sind fair und knapp kalkuliert, damit ich mir für jeden Klienten volle Zeit und Qualität nehmen kann — mit meiner 5er-Karte sparen Sie jedoch [Betrag] € pro Sitzung.",
+        "du": "Danke für deine Frage! Meine Einzelpreise sind fest und fair kalkuliert, damit ich mir immer volle Zeit nehmen kann — wenn du sparen möchtest, lohnt sich meine 5er-Karte ([Betrag] € Vorteil pro Termin)!"
+      },
+      {
+        "n": 114,
+        "sie": "Guten Tag [Name], ich bin bis zum [Datum] im Urlaub und nur eingeschränkt erreichbar. Ab dem [Datum] beantworte ich alle Nachrichten der Reihe nach. Herzliche Grüße!",
+        "du": "Hi [Name], ich bin bis [Datum] im Urlaub und tanke selbst kurz auf! Ab [Datum] melde ich mich sofort bei dir zurück. Liebe Grüße!"
+      },
+      {
+        "n": 115,
+        "sie": "Hallo [Name], meine Warteliste für begehrte Abendtermine ist geöffnet! Soll ich Sie eintragen, damit ich mich sofort melde, falls diese Woche etwas frei wird?",
+        "du": "Hi [Name], soll ich dich auf meine kurze Warteliste für Abendtermine setzen? Dann schreib ich dir sofort, falls spontan etwas frei wird!"
+      },
+      {
+        "n": 116,
+        "sie": "Guten Tag [Name], ab sofort erreichen Sie meine Praxis an meiner neuen Adresse: [Neue Adresse]. Alles andere — Ruhe, Parkplätze & Qualität — bleibt wie gewohnt!",
+        "du": "Hi [Name], tolle Neuigkeiten: Du findest mich ab sofort in meinen neuen Räumen in [Neue Adresse]! Ich freue mich schon, sie dir zu zeigen!"
+      },
+      {
+        "n": 117,
+        "sie": "Hallo [Name], vielen Dank für Ihr Verständnis bei der kurzen Terminverschiebung! Als kleine Aufmerksamkeit wartet beim nächsten Mal [Aufmerksamkeit] auf Sie.",
+        "du": "Danke für dein liebes Verständnis beim Verschieben! Als kleines Dankeschön wartet beim nächsten Mal [Aufmerksamkeit] auf dich!"
+      },
+      {
+        "n": 118,
+        "sie": "Guten Tag [Name], eine kurze Frage zur Abrechnung: Wünschen Sie eine Privatrechnung für Ihre Unterlagen? Stellen Sie mir dafür gern noch kurz Ihre Anschrift zur Verfügung.",
+        "du": "Hi [Name], brauchst du eine Quittung/Rechnung für deine Unterlagen? Schick mir dafür einfach kurz deine Adresse."
+      },
+      {
+        "n": 119,
+        "sie": "Hallo [Name], bei einer akuten Erkältung oder Fieber verschieben wir Ihren Termin selbstverständlich völlig unkompliziert — gute Besserung und bis bald!",
+        "du": "Hi [Name], bei Erkältung oder Fieber verschieben wir natürlich ganz unkompliziert — kurier dich gut aus und gute Besserung!"
+      },
+      {
+        "n": 120,
+        "sie": "Guten Tag [Name], vielen Dank für Ihr Vertrauen in meine Praxis! Sollten Sie zwischendurch Fragen zu Terminen oder Gutscheinen haben, schreiben Sie mir jederzeit gern.",
+        "du": "Danke für dein Vertrauen, [Name]! Wann immer du Fragen zu Terminen oder Gutscheinen hast, schreib mir einfach kurz hier."
+      }
+    ]
+  }
+]

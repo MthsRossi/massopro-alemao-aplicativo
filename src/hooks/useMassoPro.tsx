@@ -19,6 +19,8 @@ interface MassoProContextValue {
   accessLoading: boolean;
   premium: boolean;
   admin: boolean;
+  addons: string[];
+  hasAddon: (slug: string) => boolean;
   abo: Abo | null;
   signOut: () => Promise<void>;
   favorites: string[];
@@ -80,8 +82,8 @@ export function MassoProProvider({ children }: { children: ReactNode }) {
     queryKey: ["access", userId],
     enabled: !!userId,
     queryFn: async () => {
-      if (!userId) return { premium: false, admin: false, abo: null };
-      const [p, a, s] = await Promise.all([
+      if (!userId) return { premium: false, admin: false, addons: [] as string[], abo: null };
+      const [p, a, s, ad] = await Promise.all([
         supabase.rpc("has_premium", { _user_id: userId }),
         supabase.rpc("has_role", { _user_id: userId, _role: "admin" }),
         supabase
@@ -91,10 +93,16 @@ export function MassoProProvider({ children }: { children: ReactNode }) {
           .order("access_until", { ascending: false, nullsFirst: false })
           .limit(1)
           .maybeSingle(),
+        supabase
+          .from("user_addons")
+          .select("addon_slug")
+          .eq("status", "active"),
       ]);
+      const activeAddons = (ad.data ?? []).map((r) => String(r.addon_slug));
       return {
         premium: Boolean(p.data),
         admin: Boolean(a.data),
+        addons: activeAddons,
         abo: (s.data as Abo | null) ?? null,
       };
     },
@@ -168,6 +176,10 @@ export function MassoProProvider({ children }: { children: ReactNode }) {
       accessLoading: Boolean(userId) && accessQuery.isLoading,
       premium: accessQuery.data?.premium ?? false,
       admin: accessQuery.data?.admin ?? false,
+      addons: accessQuery.data?.addons ?? [],
+      hasAddon: (slug: string) =>
+        Boolean(accessQuery.data?.admin) ||
+        (accessQuery.data?.addons ?? []).includes(slug),
       abo: accessQuery.data?.abo ?? null,
       signOut: async () => {
         await supabase.auth.signOut();

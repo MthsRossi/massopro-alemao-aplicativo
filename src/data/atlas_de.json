@@ -1,0 +1,1626 @@
+[
+  {
+    "num": 1,
+    "chapter": "01 · Vorbereitung der Behandlung",
+    "title": "Raum- & Arbeitsplatzvorbereitung",
+    "goal": "Einen hygienischen, ruhigen, barrierefreien und geschützten Behandlungsraum schaffen.",
+    "position": "Sitzend",
+    "posKey": "seated",
+    "pressure": "0",
+    "pressureLabel": "Kein Kontakt",
+    "time": "3–5 Min. vorher",
+    "svg": "room",
+    "labels": [
+      "Angenehme Raumtemperatur (22–24 °C)",
+      "Blendfreie, warme Beleuchtung",
+      "Stabile Liege & griffbereite Materialien"
+    ],
+    "pathText": "Ablauf der Vorbereitung: Desinfizieren → Liege richten → Materialien prüfen → Klient begrüßen.",
+    "steps": [
+      "Kontaktflächen desinfizieren",
+      "Frische Liegenauflage & Handtücher auflegen",
+      "Öle, Kissen & Lagerungsrollen bereitstellen",
+      "Licht, Raumtemperatur & Akustik anpassen",
+      "Privatsphäre & Sichtschutz sichern",
+      "Freien Bewegungsraum rund um die Liege prüfen"
+    ],
+    "alert": "Keine Behandlung bei instabiler Liege, unhygienischen Materialien oder fehlender Privatsphäre beginnen. Bei Sicherheitsmängeln Termin verschieben.",
+    "ergo": "Neben der Behandlungszone stehen; Fußstellung wechseln statt den Rumpf zu verdrehen. Breite Hände, lockere Schultern.",
+    "base": "H1 · P1, P2 · S1, S2"
+  },
+  {
+    "num": 2,
+    "chapter": "01 · Vorbereitung der Behandlung",
+    "title": "Vorbereitung der Fachkraft",
+    "goal": "Hände, Arbeitsmaterialien und eigene Körperhaltung auf sicheren Kontakt vorbereiten.",
+    "position": "Sitzend",
+    "posKey": "seated",
+    "pressure": "0",
+    "pressureLabel": "Kein Kontakt",
+    "time": "2–3 Min. vorher",
+    "svg": "hands_prep",
+    "labels": [
+      "Saubere Hände & kurze Nägel",
+      "Neutrale Handgelenke",
+      "Ergonomische Arbeitshaltung"
+    ],
+    "pathText": "Hände hygienisch reinigen → Materialien griffbereit → Liegenhöhe korrekt einstellen. Bei Bedarf erneut desinfizieren.",
+    "steps": [
+      "Hände gründlich waschen & desinfizieren",
+      "Fingernägel kurz und glatt prüfen",
+      "Ringe, Uhren & Armbänder ablegen",
+      "Ölspender & Tücher ergonomisch platzieren",
+      "Liegenhöhe auf eigene Körpergröße justieren",
+      "Bequeme Reichweite ohne Rundrücken testen"
+    ],
+    "alert": "Offene Hautverletzungen an den Händen oder Infektionssymptome erfordern Schutzmaßnahmen bzw. Terminabsage. Niemals mit einschränkenden eigenen Schmerzen arbeiten.",
+    "ergo": "Vor Beginn Schultern senken, Knie minimal entriegeln und Gewicht über die Beine verlagern.",
+    "base": "H1 · P1, P2 · S1, S2"
+  },
+  {
+    "num": 3,
+    "chapter": "01 · Vorbereitung der Behandlung",
+    "title": "Erstgespräch & Aufklärung",
+    "goal": "Dem Klienten aufmerksam zuhören, Risiken abklären und gemeinsam die Freigabe treffen.",
+    "position": "Sitzend",
+    "posKey": "seated",
+    "pressure": "0",
+    "pressureLabel": "Kein Kontakt",
+    "time": "3–6 Min.",
+    "svg": "intake",
+    "labels": [
+      "Genannte Zielregionen",
+      "Hautzustand & Sensibilität",
+      "Relevante Vorgeschichte"
+    ],
+    "pathText": "Behandlungsziel → Gesundheitsverlauf → Aktuelle Warnsignale → Gemeinsame Entscheidung. Nur erforderliche Daten DSGVO-konform erfassen.",
+    "steps": [
+      "Heutiges Ziel & Hauptwunsch erfragen",
+      "Beschwerden, Beginn & Auslöser anhören",
+      "Vorerkrankungen & Medikamente abklären",
+      "Allergien, Hautempfindlichkeit & Druckwunsch prüfen",
+      "Erlaubte & ausgeschlossene Zonen festlegen",
+      "Informierte Einwilligung einholen"
+    ],
+    "alert": "Gezielt nach Unfällen, Operationen, Blutverdünnern, Thrombose-Risiken und Schwangerschaft fragen. Im Zweifel Behandlung verschieben und ärztlich abklären lassen.",
+    "ergo": "Auf Augenhöhe sitzen, ruhige Atmosphäre schaffen und offene Fragen stellen.",
+    "base": "H1 · P1, P2 · S1, S2"
+  },
+  {
+    "num": 4,
+    "chapter": "01 · Vorbereitung der Behandlung",
+    "title": "Erste Sichtbeobachtung",
+    "goal": "Komfort, Haltung und sichtbare Hautzeichen wertfrei und ohne Diagnose wahrnehmen.",
+    "position": "Sitzend",
+    "posKey": "seated",
+    "pressure": "0",
+    "pressureLabel": "Kein Kontakt",
+    "time": "1–3 Min.",
+    "svg": "observe",
+    "labels": [
+      "Sichtbare, freigegebene Haut",
+      "Bequeme Lagerungspunkte",
+      "Spontane Bewegungsmuster"
+    ],
+    "pathText": "Beobachten → Nachfragen → Anpassen. Keine Schmerzprovokation und keine vaskulären Provokationstests durchführen.",
+    "steps": [
+      "Einverständnis vor dem Betrachten einholen",
+      "Allgemeines Wohlbefinden wahrnehmen",
+      "Sichtbare Hautareale auf Rötung/Wunden prüfen",
+      "Nach neuen oder ungewöhnlichen Symptomen fragen",
+      "Lagerungskissen gezielt anpassen",
+      "Entscheiden: fortfahren, anpassen oder verschieben"
+    ],
+    "alert": "Asymmetrien niemals als Diagnose deuten. Wunden, akute Entzündungen, ungeklärte Schwellungen, Fieber oder Unwohlsein führen zum Abbruch und ärztlicher Empfehlung.",
+    "ergo": "Ruhig aus komfortabler Distanz beobachten; Beobachtungen sachlich dokumentieren.",
+    "base": "H1 · P1, P2 · S1, S2"
+  },
+  {
+    "num": 5,
+    "chapter": "01 · Vorbereitung der Behandlung",
+    "title": "Auswahl des Behandlungsziels",
+    "goal": "Den Wunsch des Klienten in einen klaren, realistischen Sitzungsplan übersetzen.",
+    "position": "Sitzend",
+    "posKey": "seated",
+    "pressure": "0",
+    "pressureLabel": "Kein Kontakt",
+    "time": "1–2 Min.",
+    "svg": "goal_select",
+    "labels": [
+      "Prioritätsregion",
+      "Ausgeschlossene Zonen",
+      "Gesamtkomfort als Maßstab"
+    ],
+    "pathText": "Entspannung | Wohlbefinden | Subjektive Muskelspannung | Regeneration nach Belastung (ohne akute Verletzung).",
+    "steps": [
+      "Wichtigste Priorität des Klienten klären",
+      "Ein klares Hauptziel definieren",
+      "Maximal 2–3 Fokusregionen festlegen",
+      "Zeitbudget realistisch aufteilen",
+      "Sanften Einstiegsdruck vereinbaren",
+      "Erwartungen transparent abgleichen"
+    ],
+    "alert": "Keine Heilung von Krankheiten oder Korrektur von Verletzungen versprechen (HWG-/HPG-konform). Akuter Schmerz nach Sport oder Trauma erfordert Abklärung statt Entspannungsroutine.",
+    "ergo": "Klare Zeitstruktur spart Hektik und schützt vor Überlastung in den letzten Minuten.",
+    "base": "H1 · P1, P2 · S1, S2"
+  },
+  {
+    "num": 6,
+    "chapter": "01 · Vorbereitung der Behandlung",
+    "title": "Lagerung des Klienten",
+    "goal": "Die entspannteste und atemfreundlichste Liegeposition mit gezielter Polsterung wählen.",
+    "position": "Seitenlage / Rücken / Bauch",
+    "posKey": "side",
+    "pressure": "0",
+    "pressureLabel": "Kein Kontakt",
+    "time": "1–3 Min.",
+    "svg": "positioning",
+    "labels": [
+      "Kopf- & Nackenstütze",
+      "Knie- & Sprunggelenkrolle",
+      "Schulter- & Beckenausgleich"
+    ],
+    "pathText": "Rückenlage: Rolle unter den Knien. Bauchlage: Gesichtskissen & Knöchelrolle. Seitenlage: Kopfstütze & Kissen zwischen den Knien.",
+    "steps": [
+      "Positionierung ruhig vorab erklären",
+      "Privatsphäre beim Auflegen ermöglichen",
+      "Kopf und Nacken neutral lagern",
+      "Knie, Knöchel und Arme druckfrei polstern",
+      "Freie Atmung und Liegekomfort abfragen",
+      "Während der Sitzung bei Bedarf nachjustieren"
+    ],
+    "alert": "Niemals eine Position erzwingen. Schwangerschaft, frische Operationen, Atemnot oder Schwindel im Liegen erfordern Seitenlage/Sitzposition und spezielle Fachkompetenz.",
+    "ergo": "Beim Umlagern das Tuch ruhig sichern; den Klienten aktiv und ohne Hektik drehen lassen.",
+    "base": "H1 · P1, P2 · S1, S2"
+  },
+  {
+    "num": 7,
+    "chapter": "01 · Vorbereitung der Behandlung",
+    "title": "Abdeckung & Draping (Privatsphäre)",
+    "goal": "Professionelle Grenzen wahren und ausschließlich die vereinbarte Körperregion freilegen.",
+    "position": "Bauchlage",
+    "posKey": "prone",
+    "pressure": "0",
+    "pressureLabel": "Kein Kontakt",
+    "time": "1–2 Min. + Anpassungen",
+    "svg": "draping",
+    "labels": [
+      "Aktive Behandlungszone",
+      "Klare Abdeckgrenze",
+      "Geschützte Intimbereiche"
+    ],
+    "pathText": "Vollständig abdecken → Zone exakt abgrenzen → Bestätigen → Behandeln → Sofort wieder zudecken. Arbeit über Kleidung ist jederzeit möglich.",
+    "steps": [
+      "Abdeckung vorab transparent erklären",
+      "Wärme- und Komfortwunsch bestätigen",
+      "Privatsphäre beim Hinlegen gewährleisten",
+      "Nur die vereinbarte Teilzone freilegen",
+      "Vor jedem Zonenwechsel vollständig zudecken",
+      "Temperatur & Sicherheitsgefühl laufend prüfen"
+    ],
+    "alert": "Genitalbereich und Gesäßfalte niemals freilegen. Nicht unter Handtücher greifen. Bei versehentlichem Verrutschen sofort pausieren und ordentlich abdecken.",
+    "ergo": "Saubere Tuchführung vermittelt sofort höchste Professionalität und Vertrauen.",
+    "base": "H1 · P1, P2 · S1, S2"
+  },
+  {
+    "num": 8,
+    "chapter": "01 · Vorbereitung der Behandlung",
+    "title": "Auswahl von Öl oder Lotion",
+    "goal": "Hautverträgliches Gleitmittel auswählen und kontrolliert sowie hygienisch dosieren.",
+    "position": "Rückenlage",
+    "posKey": "supine",
+    "pressure": "0",
+    "pressureLabel": "Kein Kontakt",
+    "time": "1–2 Min.",
+    "svg": "oil",
+    "labels": [
+      "Intakte Hautoberfläche",
+      "Vorwärmen in den Händen",
+      "Kontrollierte Auftragszone"
+    ],
+    "pathText": "Kleine Menge entnehmen → in den Händen anwärmen → großflächig auftragen. Niemals auf Wunden oder Schleimhäute geben.",
+    "steps": [
+      "Allergien (z. B. Nussöle, ätherische Öle) & Etikett prüfen",
+      "Haltbarkeit & Frische kontrollieren",
+      "Hygienisch per Pumpspender entnehmen",
+      "Öl kurz zwischen den Handflächen anwärmen",
+      "Sparsam auf die Haut auftragen",
+      "Nur bei spürbarer Reibung nachdosieren"
+    ],
+    "alert": "Bei Brennen, Juckreiz oder neuer Rötung sofort abbrechen, Öl sanft entfernen und Haut beobachten. Atemnot oder Schwellung ist ein akuter Notfall (112).",
+    "ergo": "Pumpspender mit dem Unterarm oder Handballen bedienen, um Flaschen sauber zu halten.",
+    "base": "H1 · P1, P2 · S1, S2"
+  },
+  {
+    "num": 9,
+    "chapter": "02 · Kopf & Halswirbelsäule",
+    "title": "Kopfhaut",
+    "goal": "Beruhigenden, lösenden Kontakt ohne Zug an den Haarwurzeln ermöglichen.",
+    "position": "Rückenlage",
+    "posKey": "supine",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "2–4 Min.",
+    "svg": "scalp",
+    "labels": [
+      "Kopfhaut (Galea aponeurotica)",
+      "Schädeldach (Kalotte)",
+      "Ohr: seitliche Grenze"
+    ],
+    "pathText": "Kleine, ruhige Kreisbewegungen auf der Kopfhaut (Haut verschieben, nicht über Haare reiben).",
+    "steps": [
+      "Kopf sicher und druckfrei lagern",
+      "Haare sanft scheiteln, nicht ziehen",
+      "Fingerkuppen großflächig auflegen",
+      "Langsame kleine Kreise ausführen",
+      "Komfort und Druck erfragen",
+      "Kontakt langsam und weich lösen"
+    ],
+    "alert": "Hautwunden, Entzündungen oder frische Narben meiden. Plötzlicher vernichtender Kopfschmerz oder neurologische Ausfälle: sofort stoppen und Notarzt (112) rufen.",
+    "ergo": "Am Kopfende sitzen; Unterarme bequem abstützen und Kopf nicht dauerhaft frei halten.",
+    "base": "A1 · S1, S2, S4"
+  },
+  {
+    "num": 10,
+    "chapter": "02 · Kopf & Halswirbelsäule",
+    "title": "Schläfen- & Kieferregion",
+    "goal": "Oberflächliche Entspannung im Gesicht ausschließlich nach ausdrücklicher Zustimmung fördern.",
+    "position": "Rückenlage",
+    "posKey": "supine",
+    "pressure": "1",
+    "pressureLabel": "1 · sehr leicht",
+    "time": "2–3 Min.",
+    "svg": "jaw",
+    "labels": [
+      "M. temporalis (Schläfenmuskel)",
+      "M. masseter (Kaumuskel)",
+      "Kiefergelenk (TMG): schonen"
+    ],
+    "pathText": "Feine, langsame Kreise über Schläfe und Muskelbauch des Masseters — ausschließlich von außen.",
+    "steps": [
+      "Ausdrückliche Zustimmung für Gesicht einholen",
+      "Kopf stabil und weich lagern",
+      "Klienten bitten, Kiefer locker zu lassen",
+      "Sanfte äußere Kreise auf Schläfe & Wange",
+      "Kiefergelenk und vorderen Hals aussparen",
+      "Ohne Zug ruhig ausklingen lassen"
+    ],
+    "alert": "Keine intraoralen Techniken. Kiefersperre, Zahnschmerzen, Schwellung oder akuter Kauschmerz: Region auslassen und zahnärztlich/ärztlich abklären lassen.",
+    "ergo": "Am Kopfende sitzen, Finger entspannt halten; Gesicht ohne schweres Aufstützen berühren.",
+    "base": "A1 · S1, S2, S4"
+  },
+  {
+    "num": 11,
+    "chapter": "02 · Kopf & Halswirbelsäule",
+    "title": "Schädelbasis (Okziput)",
+    "goal": "Stabilisierendes, ruhendes Halten der Schädelbasis für tiefe Entlastung.",
+    "position": "Rückenlage",
+    "posKey": "supine",
+    "pressure": "1",
+    "pressureLabel": "1 · sehr leicht",
+    "time": "1–3 Min.",
+    "svg": "occiput",
+    "labels": [
+      "Hinterhauptbein (Os occipitale)",
+      "Tiefe Subokzipital-Ebene",
+      "Zentrale Halswirbellinie (meiden)"
+    ],
+    "pathText": "Breiter, statischer Kontakt unterhalb des Hinterhaupts; nicht bohren, nicht ziehen, keinen Tiefendruck erzwingen.",
+    "steps": [
+      "Kopf symmetrisch ausrichten",
+      "Offene Hände schalenförmig unterlegen",
+      "Sanften, ruhigen Haltekontakt halten",
+      "Rückmeldung zu Druck & Wohlbefinden einholen",
+      "Spannung behutsam abbauen",
+      "Kopf langsam zurück auf die Unterlage legen"
+    ],
+    "alert": "Keine Traktion oder erzwungene Rotation. Schwindel, Sehstörungen, Übelkeit oder ausstrahlender Schmerz: sofort abbrechen; akute schwere Symptome sind ein Notfall.",
+    "ergo": "Ellenbogen auf der Liege abstützen, damit Handgelenke völlig entspannt bleiben.",
+    "base": "A1 · S1, S2, S4"
+  },
+  {
+    "num": 12,
+    "chapter": "02 · Kopf & Halswirbelsäule",
+    "title": "Hinterer Nacken (Zervikal)",
+    "goal": "Sanfte Entlastung der hinteren Nackenmuskulatur neben der Wirbelsäule.",
+    "position": "Bauchlage",
+    "posKey": "prone",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "2–4 Min.",
+    "svg": "neck_back",
+    "labels": [
+      "Oberer M. trapezius",
+      "Nackenstrecker (Zervikalextensoren)",
+      "Knöcherne Dornfortsatzlinie (meiden)"
+    ],
+    "pathText": "Kurze, ruhige Streichungen von oben nach unten, seitlich der Mittellinie in Richtung Schulter.",
+    "steps": [
+      "Gesichtskissen & Atemfreiheit prüfen",
+      "Neutrale Halswirbelposition sichern",
+      "Weichgewebe seitlich der Mitte ertasten",
+      "Langsam schulterwärts ausstreichen",
+      "Ohne Druck zurückgleiten",
+      "Kontakt weich ausklingen lassen"
+    ],
+    "alert": "Niemals direkt auf Wirbel drücken oder Kopf überstrecken. Schmerzen nach Unfall/Schleudertrauma, Kraftverlust oder Taubheit: nicht behandeln, ärztlich abklären.",
+    "ergo": "Am Kopfende sitzen oder seitlich stabil stehen; weiche Handballen statt steifer Daumen.",
+    "base": "A1 · S1, S2, S4"
+  },
+  {
+    "num": 13,
+    "chapter": "02 · Kopf & Halswirbelsäule",
+    "title": "Seitlicher Hals (Sicherheitszone)",
+    "goal": "Gefährdete Strukturen klar erkennen und seitlichen Druck durch hinteren Kontakt ersetzen.",
+    "position": "Seitenlage",
+    "posKey": "side",
+    "pressure": "1",
+    "pressureLabel": "1 · sehr leicht",
+    "time": "1–2 Min.",
+    "svg": "neck_side",
+    "labels": [
+      "M. sternocleidomastoideus (Referenz)",
+      "Vorderes Halsdreieck: AUSSCHLIESSEN",
+      "Hinterer Trapezius: sichere Alternative"
+    ],
+    "pathText": "Keine Streichung über Vorder- oder vordere Seitenfläche des Halses. Sichere Alternative: statischer Kontakt am hinteren Trapezius.",
+    "steps": [
+      "Sicherheitsgrenzen kurz erklären",
+      "Kopf auf stabilem Kissen lagern",
+      "Ausschlusszone (Karotis/Kehle) klar identifizieren",
+      "Hinteren Trapezius als sichere Zone wählen",
+      "Weich auflegen ohne zu komprimieren",
+      "Bei geringstem Unbehagen sofort lösen"
+    ],
+    "alert": "Niemals Halsschlagader (Karotis), Kehlkopf oder Schlüsselbeingrube komprimieren; M. sternocleidomastoideus nicht einklemmen. Schwindel oder Kribbeln: sofort stoppen.",
+    "ergo": "Hände absolut entspannt lassen; Sicherheit geht immer vor Intensität.",
+    "base": "A1 · S1, S2, S4"
+  },
+  {
+    "num": 14,
+    "chapter": "02 · Kopf & Halswirbelsäule",
+    "title": "Übergang Nacken & Schulter",
+    "goal": "Den hinteren Nacken fließend mit dem Schultergürtel verbinden.",
+    "position": "Bauchlage",
+    "posKey": "prone",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "2–4 Min.",
+    "svg": "neck_shoulder",
+    "labels": [
+      "Oberer M. trapezius",
+      "Schulterdach (Akromion)",
+      "Zentrale Halslinie"
+    ],
+    "pathText": "Von der hinteren Nackenbasis nach außen über Muskelgewebe streichen — vor dem Akromion stoppen.",
+    "steps": [
+      "Kopf neutral & entspannt ausrichten",
+      "Handflächen weich anlegen",
+      "Fließend nach außen zur Schulter streichen",
+      "Mit minimalem Kontakt zurückführen",
+      "Beide Seiten harmonisch abwechseln",
+      "Schulterübergang sanft abrunden"
+    ],
+    "alert": "Nicht nach vorne an Hals oder Schlüsselbein abgleiten. Kribbeln oder Ausstrahlung in Arm/Hand erfordert sofortige Unterbrechung.",
+    "ergo": "Aus dem eigenen Körperzentrum heraus gleiten; Schultern entspannt tief halten.",
+    "base": "A1 · S1, S2, S4"
+  },
+  {
+    "num": 15,
+    "chapter": "03 · Schultern & Schultergürtel",
+    "title": "Oberer Trapezius",
+    "goal": "Großflächigen, lösenden Kontakt auf dem oberen Schulterkamm gestalten.",
+    "position": "Sitzend",
+    "posKey": "seated",
+    "pressure": "1-3",
+    "pressureLabel": "1–3 · moderat",
+    "time": "3–5 Min.",
+    "svg": "trapezius",
+    "labels": [
+      "Oberer M. trapezius",
+      "Akromion (knöcherne Grenze)",
+      "Hintere Halswirbelsäule"
+    ],
+    "pathText": "Vom hinteren medialen Muskelbauch nach lateral streichen, ohne den Hals einzuengen.",
+    "steps": [
+      "Arme des Klienten entspannt abstützen",
+      "Weichen Muskelbauch lokalisieren",
+      "Offene Handfläche auflegen",
+      "Langsam nach außen ausstreichen",
+      "Druck zum Gelenk hin reduzieren",
+      "Beide Seiten im Komfort vergleichen"
+    ],
+    "alert": "Keine Halsstrukturen einklemmen. Druck auf Akromion und Schlüsselbein vermeiden; bei Ausstrahlung in den Arm sofort stoppen.",
+    "ergo": "Schrittstellung wählen und Gewicht sanft durch die Beine nach vorne übertragen.",
+    "base": "A1 · S1, S2, S4"
+  },
+  {
+    "num": 16,
+    "chapter": "03 · Schultern & Schultergürtel",
+    "title": "Schulterblattregion (Skapula)",
+    "goal": "Oberflächliche Muskulatur über dem Schulterblatt kontrolliert lockern.",
+    "position": "Bauchlage",
+    "posKey": "prone",
+    "pressure": "1-3",
+    "pressureLabel": "1–3 · moderat",
+    "time": "3–5 Min.",
+    "svg": "scapula",
+    "labels": [
+      "M. trapezius",
+      "M. infraspinatus",
+      "Schulterblattrand (Grenze)"
+    ],
+    "pathText": "Kurze, kontrollierte Züge auf dem Muskelbauch unterhalb der Schulterblattgräte nach außen.",
+    "steps": [
+      "Arm bequem neben dem Körper lagern",
+      "Knöcherne Ränder sanft ertasten",
+      "Großflächigen Handkontakt aufbauen",
+      "Nach lateral über das Muskelgewebe gleiten",
+      "Rückmeldung zum Druck einholen",
+      "Region mit weiter Streichung verbinden"
+    ],
+    "alert": "Keine Finger unter das Schulterblatt schieben und den Knochenrand nicht als Druckpunkt nutzen. Gelenkschmerz oder frisches Trauma: aussparen und abklären.",
+    "ergo": "Auf der gegenüberliegenden Seite der Liege stehen erleichtert den ergonomischen Winkel.",
+    "base": "A1 · S1, S2, S4"
+  },
+  {
+    "num": 17,
+    "chapter": "03 · Schultern & Schultergürtel",
+    "title": "Zwischen Schulterblatt & Wirbelsäule",
+    "goal": "Oberflächlichen, präzisen Kontakt im Muskelkorridor neben der Brustwirbelsäule geben.",
+    "position": "Bauchlage",
+    "posKey": "prone",
+    "pressure": "1-3",
+    "pressureLabel": "1–3 · moderat",
+    "time": "2–4 Min.",
+    "svg": "rhomboids",
+    "labels": [
+      "Rhomboiden (tiefe Schicht)",
+      "Oberflächlicher Trapezius",
+      "Brustwirbelsäule (meiden)"
+    ],
+    "pathText": "Kurze Züge von unten nach oben parallel zur Wirbelsäule — niemals die Knochenlinie überqueren.",
+    "steps": [
+      "Schultern entspannt auf der Liege lagern",
+      "Korridor zwischen Dornfortsatz & Skapula ertasten",
+      "Kleinen Handballen sanft aufsetzen",
+      "Langsam kranialwärts streichen",
+      "Druckfrei zurückgleiten",
+      "Mit leichter Streichung abschließen"
+    ],
+    "alert": "Rhomboiden liegen unter dem Trapezius; kein aggressives Tiefenbohren. Wirbelsäule und Schulterblattkante stets aussparen.",
+    "ergo": "Handgelenk gerade in Verlängerung des Unterarms führen.",
+    "base": "A1 · S1, S2, S4"
+  },
+  {
+    "num": 18,
+    "chapter": "03 · Schultern & Schultergürtel",
+    "title": "Deltamuskel (M. deltoideus)",
+    "goal": "Das kräftige Muskelvolumen der Schulterkappe gleichmäßig und sicher entspannen.",
+    "position": "Rückenlage",
+    "posKey": "supine",
+    "pressure": "1-3",
+    "pressureLabel": "1–3 · moderat",
+    "time": "2–4 Min.",
+    "svg": "deltoid",
+    "labels": [
+      "M. deltoideus",
+      "Akromion (Grenze)",
+      "Oberarmknochen (Humerus)"
+    ],
+    "pathText": "Kurze Streichung von unten nach oben über den Deltamuskel — vor dem Akromion beenden.",
+    "steps": [
+      "Arm entspannt auf der Liege ablegen",
+      "Schulter in schmerzfreier Neutralstellung",
+      "Handfläche weich am Muskelansatz auflegen",
+      "Langsam über den Muskelbauch hochgleiten",
+      "Sanft zurückführen",
+      "Region wieder warm abdecken"
+    ],
+    "alert": "Kein Bewegungsumfang erzwingen und keinen Druck auf die Gelenkkapsel geben. Akuter Schulterschmerz, Luxation oder Trauma: Zone komplett auslassen.",
+    "ergo": "Nahe an der Liege stehen; Oberarm nicht nach außen überstrecken.",
+    "base": "A1 · S1, S2, S4"
+  },
+  {
+    "num": 19,
+    "chapter": "03 · Schultern & Schultergürtel",
+    "title": "Hintere Schulterregion",
+    "goal": "Behutsamen Kontakt auf der Rückseite der Schulter ohne Reizung der Achselhöhle aufbauen.",
+    "position": "Seitenlage",
+    "posKey": "side",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "2–4 Min.",
+    "svg": "posterior_shoulder",
+    "labels": [
+      "Hinterer M. deltoideus",
+      "M. infraspinatus",
+      "Akromion"
+    ],
+    "pathText": "Kurze Streichungen nach außen über das Muskelgewebe — deutlich außerhalb der Achselhöhle.",
+    "steps": [
+      "Oberen Arm vorne auf Kissen abstützen",
+      "Hintere Schulterfläche sicher lokalisieren",
+      "Mit offener Hand sanft ansetzen",
+      "Nach lateral weich ausstreichen",
+      "Wohlbefinden & Druck abfragen",
+      "Mit ruhigem Kontakt beenden"
+    ],
+    "alert": "Achselhöhle (Nerven-/Gefäßgeflecht) und tiefen Gelenkdruck strikt vermeiden. Neue Schwäche oder Ausstrahlung ärztlich abklären lassen.",
+    "ergo": "Seitenlage erlaubt entspannte Arbeit ohne Verdrehung der eigenen Schulter.",
+    "base": "A1 · S1, S2, S4"
+  },
+  {
+    "num": 20,
+    "chapter": "03 · Schultern & Schultergürtel",
+    "title": "Integrierte Sequenz Nacken + Schultern",
+    "goal": "Benachbarte Zonen harmonisch verbinden, ohne die Druckintensität zu steigern.",
+    "position": "Bauchlage",
+    "posKey": "prone",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "6–8 Min.",
+    "svg": "neck_shoulder",
+    "labels": [
+      "Oberer M. trapezius",
+      "Schulterblätter",
+      "Hintere Halswirbelsäule"
+    ],
+    "pathText": "Hinterer Nacken → Trapezius → Schulterdach-Übergang mit weichem Fluss nach außen.",
+    "steps": [
+      "Gesichtskissen & Atmung überprüfen",
+      "Sanft im Schulterbereich beginnen",
+      "Elemente aus Karte 12 (Nacken) integrieren",
+      "Übergang nach Karte 14 fließend anschließen",
+      "Rechts und links gleichmäßig wechseln",
+      "Ruhig auf beiden Schultern ausklingen lassen"
+    ],
+    "alert": "Vorderseite des Halses niemals einbeziehen. Übergänge erlauben keine Halskompression; Schwindel oder Kribbeln sofort ernst nehmen und abbrechen.",
+    "ergo": "Fließender Schrittwechsel um das Kopfende herum hält die Bewegung ruhig.",
+    "base": "A1 · S1, S2, S4"
+  },
+  {
+    "num": 21,
+    "chapter": "04 · Rücken",
+    "title": "Oberer Rücken",
+    "goal": "Großflächigen, vertrauensvollen Kontakt im oberen Rückenbereich etablieren.",
+    "position": "Bauchlage",
+    "posKey": "prone",
+    "pressure": "1-3",
+    "pressureLabel": "1–3 · moderat",
+    "time": "3–5 Min.",
+    "svg": "upper_back",
+    "labels": [
+      "M. trapezius",
+      "Schulterblätter",
+      "Brustwirbelsäule (meiden)"
+    ],
+    "pathText": "Aufsteigende Streichungen neben der Wirbelsäule bis zur Schulterblattregion; leichter Rückweg.",
+    "steps": [
+      "Tuchabdeckung bis Becken prüfen",
+      "Offene Hände parallel auflegen",
+      "Langsam entlang der Muskeln aufwärts gleiten",
+      "Schulterblätter weich umfahren",
+      "Seiten gleichmäßig wechseln",
+      "Druck sanft auslaufen lassen"
+    ],
+    "alert": "Kein direkter Druck auf Dornfortsätze oder Schulterblattkanten. Brust-/Rückenschmerz mit Atemnot erfordert sofortigen Notruf (112).",
+    "ergo": "Gewichtsverlagerung aus den Beinen erzeugt ruhigen, gleichmäßigen Druck.",
+    "base": "A1 · S1, S2, S4"
+  },
+  {
+    "num": 22,
+    "chapter": "04 · Rücken",
+    "title": "Brustwirbelregion (Thorakal)",
+    "goal": "Oberflächliche Entlastung des mittleren Rückens bei völlig freier Atmung fördern.",
+    "position": "Bauchlage",
+    "posKey": "prone",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "3–5 Min.",
+    "svg": "thoracic",
+    "labels": [
+      "Hintere Brustkorbmuskulatur",
+      "Rippenbögen (schonen)",
+      "Brustwirbelsäule"
+    ],
+    "pathText": "Kurze aufsteigende Züge über den Muskelbahnen — den Brustkorb niemals einengen.",
+    "steps": [
+      "Freie, tiefe Atmung prüfen",
+      "Mit leichtem Hautkontakt starten",
+      "Parallel zur Wirbelsäule ausstreichen",
+      "Über knöchernen Rippen Druck senken",
+      "Feedback zum Atemkomfort einholen",
+      "Sanft beenden"
+    ],
+    "alert": "Keine kräftigen Klopfungen über den Rippen. Schmerzen beim Atmen, frisches Trauma oder Luftnot: sofort stoppen und ärztlich abklären lassen.",
+    "ergo": "Mit dem Atemrhythmus des Klienten arbeiten — Ausatmung für sanftes Gleiten nutzen.",
+    "base": "A1 · S1, S2, S4"
+  },
+  {
+    "num": 23,
+    "chapter": "04 · Rücken",
+    "title": "Paravertebrale Muskulatur",
+    "goal": "Den muskulären Strang präzise von der zentralen knöchernen Wirbelsäulenlinie trennen.",
+    "position": "Bauchlage",
+    "posKey": "prone",
+    "pressure": "1-3",
+    "pressureLabel": "1–3 · moderat",
+    "time": "3–5 Min.",
+    "svg": "paravertebral",
+    "labels": [
+      "M. erector spinae (Rückenstrecker)",
+      "Knöcherne Mittellinie (meiden)",
+      "Thorakaler Übergang"
+    ],
+    "pathText": "Längsstreichung von unten nach oben in einer klaren Bahn links und rechts der Wirbelsäule.",
+    "steps": [
+      "Knöcherne Dornfortsatzlinie klar orten",
+      "Handfläche 2–3 cm seitlich positionieren",
+      "Langsam und gleichmäßig aufwärts führen",
+      "Ohne Belastung zurückgleiten",
+      "Gegenseite symmetrisch ausführen",
+      "Beide Bahnen ohne Knochenkreuzung verbinden"
+    ],
+    "alert": "In dieser Routine keinen Ellenbogen und keinen tiefen Punktdruck verwenden. Elektrisierender Schmerz, Kraftverlust oder Taubheit: sofort abbrechen.",
+    "ergo": "Ausfallschritt parallel zur Liege schützt den eigenen unteren Rücken.",
+    "base": "A1 · S1, S2, S4"
+  },
+  {
+    "num": 24,
+    "chapter": "04 · Rücken",
+    "title": "Lendenregion (Lumbal)",
+    "goal": "Wärmenden, großflächigen und sicheren Kontakt im unteren Rücken ermöglichen.",
+    "position": "Bauchlage",
+    "posKey": "prone",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "2–4 Min.",
+    "svg": "lumbar",
+    "labels": [
+      "Lumbale Rückenstrecker",
+      "Beckenkamm (Crista iliaca)",
+      "Lendenwirbelsäule"
+    ],
+    "pathText": "Kurze aufsteigende Streichungen über die Lendenmuskulatur — Flanken und Wirbelsäule nicht komprimieren.",
+    "steps": [
+      "Bei Bedarf flaches Kissen unter den Bauch legen",
+      "Beckenbereich sauber abdecken",
+      "Breite Handfläche weich auflegen",
+      "Kurze, ruhige Streichungen ausführen",
+      "Reaktion und Komfort nachfragen",
+      "Druck sanft verringern und ausklingen"
+    ],
+    "alert": "RED FLAG (NOTFALL): Rückenschmerz mit neuem Blasen-/Darmkontrollverlust, Taubheit im Schritt (Reithosenanästhesie) oder beidseitiger Beinschwäche → sofort 112!",
+    "ergo": "Druck immer sanft dosieren; die Lendenregion reagiert empfindlich auf Überlastung.",
+    "base": "A1 · S1, S2, S4"
+  },
+  {
+    "num": 25,
+    "chapter": "04 · Rücken",
+    "title": "M. quadratus lumborum (Tiefenreferenz)",
+    "goal": "Die Region anatomisch einordnen und bewusst respektieren, dass der Muskel tief liegt.",
+    "position": "Seitenlage",
+    "posKey": "side",
+    "pressure": "1",
+    "pressureLabel": "1 · sehr leicht",
+    "time": "1–3 Min.",
+    "svg": "ql",
+    "labels": [
+      "M. quadratus lumborum (tiefe Lage)",
+      "12. Rippe (schwebend, meiden)",
+      "Beckenkamm (Crista iliaca)"
+    ],
+    "pathText": "Statischer, oberflächlicher Kontakt am seitlichen Rücken — niemals mit Tiefendruck in die Flanke bohren.",
+    "steps": [
+      "Kopf & Knie in Seitenlage stabil polstern",
+      "12. Rippe und Beckenkamm tastend abgrenzen",
+      "Oberflächlichen Kontakt kurz ankündigen",
+      "Breite Hand ruhig auflegen",
+      "Ruhige Bauchatmung beobachten",
+      "Hand behutsam abheben"
+    ],
+    "alert": "Nicht unter die 12. Rippe bohren und Nieren-/Flankenbereich niemals komprimieren. Ungeklärter Flankenschmerz, Fieber oder Harnwegsbeschwerden: nicht behandeln, ärztlich abklären.",
+    "ergo": "Wärme und ruhiges Halten der Hand wirken hier oft effektiver als mechanischer Druck.",
+    "base": "A1 · S1, S2, S4"
+  },
+  {
+    "num": 26,
+    "chapter": "04 · Rücken",
+    "title": "Komplette Rücken-Sequenz",
+    "goal": "Oberen, mittleren und unteren Rücken in einem ruhigen, geschlossenen Ablauf verbinden.",
+    "position": "Bauchlage",
+    "posKey": "prone",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "10–15 Min.",
+    "svg": "full_back",
+    "labels": [
+      "M. trapezius",
+      "M. erector spinae",
+      "Schulterblätter & Becken"
+    ],
+    "pathText": "Aufsteigende Bahnen neben der Wirbelsäule; Schultergürtel weich einbinden ohne Knochendruck.",
+    "steps": [
+      "Lagerung & Abdeckung final prüfen",
+      "Oberen Rücken nach Karte 21 beginnen",
+      "Brustwirbelregion nach Karte 22 anschließen",
+      "Lendenregion nach Karte 24 sanft anpassen",
+      "Beide Seiten mit langen Streichungen verbinden",
+      "Ruhig und leicht ausklingen lassen"
+    ],
+    "alert": "Druck nicht mit jeder Wiederholung unbewusst steigern. Alle Grenzen der Einzelkarten beachten; zunehmender Schmerz oder Unwohlsein beenden die Sequenz.",
+    "ergo": "Lange, rhythmische Übergänge geben dem Nervensystem sofortige Entspannungssignale.",
+    "base": "A1 · S1, S2, S4"
+  },
+  {
+    "num": 27,
+    "chapter": "05 · Arme & Hände",
+    "title": "Oberarm Vorderseite",
+    "goal": "Sicheren, flächigen Kontakt auf der Vorderseite des Oberarms gestalten.",
+    "position": "Rückenlage",
+    "posKey": "supine",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "2–4 Min. / Seite",
+    "svg": "arm_ant",
+    "labels": [
+      "M. biceps brachii",
+      "Ellenbeuge (AUSSCHLIESSEN)",
+      "Achselhöhle (AUSSCHLIESSEN)"
+    ],
+    "pathText": "Vom distalen zum proximalen Muskelbauch streichen — deutlich vor der Achselhöhle stoppen.",
+    "steps": [
+      "Ellenbogen weich abstützen",
+      "Handfläche nach oben ausrichten",
+      "Muskelbauch großflächig umfassen",
+      "Sanft schulterwärts ausstreichen",
+      "Achsel & Ellenbeuge konsequent meiden",
+      "Arm ruhig wieder ablegen"
+    ],
+    "alert": "Kein Druck in Achselhöhle, Ellenbeuge oder tiefe mediale Nerven-/Gefäßrinne. Neue Schwellung, Wärme oder unerklärter Schmerz: Behandlung aussetzen.",
+    "ergo": "Arm nahe am eigenen Körper halten statt sich weit über die Liege zu beugen.",
+    "base": "A2 · S1, S2"
+  },
+  {
+    "num": 28,
+    "chapter": "05 · Arme & Hände",
+    "title": "Oberarm Rückseite",
+    "goal": "Breiten, angenehmen Kontakt über die Rückseite des Oberarms (Trizeps) geben.",
+    "position": "Seitenlage",
+    "posKey": "side",
+    "pressure": "1-3",
+    "pressureLabel": "1–3 · moderat",
+    "time": "2–4 Min. / Seite",
+    "svg": "arm_post",
+    "labels": [
+      "M. triceps brachii",
+      "Ellenbogenspitze (Olekranon)",
+      "Hintere Achselfalte"
+    ],
+    "pathText": "Von der Oberarmmitte Richtung Schulter streichen, ohne die Achselhöhle zu erreichen.",
+    "steps": [
+      "Arm entspannt nach vorne lagern",
+      "Ellenbogen locker und leicht gebeugt",
+      "Handfläche weich anlegen",
+      "Langsam Richtung Schulter streichen",
+      "Ohne Druck zurückführen",
+      "Komfort abfragen"
+    ],
+    "alert": "Ellenbogenspitze (Ulnaris-Rinne) und Punktdruck vermeiden, der Kribbeln oder Stromgefühl auslöst. Frisches Trauma erfordert ärztliche Abklärung.",
+    "ergo": "Mit der freien Hand den Arm ruhig stabilisieren.",
+    "base": "A2 · S1, S2"
+  },
+  {
+    "num": 29,
+    "chapter": "05 · Arme & Hände",
+    "title": "Unterarm Vorderseite",
+    "goal": "Oberflächliche Beugemuskulatur (z. B. nach Bildschirmarbeit) sanft entlasten.",
+    "position": "Rückenlage",
+    "posKey": "supine",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "2–4 Min. / Seite",
+    "svg": "forearm_ant",
+    "labels": [
+      "Beugergruppe (Flexoren)",
+      "Beugeseite Handgelenk (meiden)",
+      "Ellenbeuge (meiden)"
+    ],
+    "pathText": "Vom distalen zum proximalen Unterarm streichen — Gelenkbeugen niemals überfahren.",
+    "steps": [
+      "Hand und Ellenbogen bequem abstützen",
+      "Handfläche nach oben drehen",
+      "Muskelbauch sanft berühren",
+      "Richtung Ellenbogen weich hochgleiten",
+      "Druckfrei zurückführen",
+      "Kontakt ruhig lösen"
+    ],
+    "alert": "Karpaltunnel (Handgelenk-Innenseite) und Ellenbeuge niemals komprimieren. Kribbeln, Einschlafen oder Taubheit der Finger: stoppen und abklären lassen.",
+    "ergo": "Im Sitzen auf Arbeitshöhe arbeiten entlastet Daumen und eigenen Rücken.",
+    "base": "A2 · S1, S2"
+  },
+  {
+    "num": 30,
+    "chapter": "05 · Arme & Hände",
+    "title": "Unterarm Rückseite",
+    "goal": "Die Streckmuskulatur des Unterarms flächig und ohne Sehnenreizung beruhigen.",
+    "position": "Rückenlage",
+    "posKey": "supine",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "2–4 Min. / Seite",
+    "svg": "forearm_post",
+    "labels": [
+      "Streckergruppe (Extensoren)",
+      "Handgelenkrücken",
+      "Ellenbogen (Grenze)"
+    ],
+    "pathText": "Aufsteigende Streichungen über den Muskelbauch bei ruhig abgestütztem Handgelenk.",
+    "steps": [
+      "Unterarm sicher lagern",
+      "Handfläche nach unten drehen",
+      "Offene Hand auflegen",
+      "Sanft aufwärts streichen",
+      "Knöcherne Vorsprünge aussparen",
+      "Leicht ausklingen lassen"
+    ],
+    "alert": "Lokalisierter Sehnenschmerz (z. B. nach Überlastung/Trauma) darf nicht mit Druck „weggedrückt“ werden. Bei Zunahme sofort abbrechen.",
+    "ergo": "Flächigen Handballen statt punktuellem Daumendruck einsetzen.",
+    "base": "A2 · S1, S2"
+  },
+  {
+    "num": 31,
+    "chapter": "05 · Arme & Hände",
+    "title": "Handgelenk",
+    "goal": "Das Gelenk sanft umschließen und stützen, ohne Druck auf Nerven oder Sehnen auszuüben.",
+    "position": "Rückenlage",
+    "posKey": "supine",
+    "pressure": "1",
+    "pressureLabel": "1 · sehr leicht",
+    "time": "1–2 Min. / Seite",
+    "svg": "wrist",
+    "labels": [
+      "Handgelenksfalten",
+      "Oberflächliche Sehnen",
+      "Karpaltunnel-Zone (schonen)"
+    ],
+    "pathText": "Leichter statischer Rundum-Kontakt am Handgelenk — kein Druck quer über den Karpaltunnel.",
+    "steps": [
+      "Unterarm vollständig abstützen",
+      "Handgelenk in neutraler Linie halten",
+      "Sanft rundherum berühren",
+      "Zentralen Druck auf Innenseite vermeiden",
+      "Gefühl in den Fingern abfragen",
+      "Kontakt langsam lösen"
+    ],
+    "alert": "Kein Ziehen, kein Gelenkknacken, keine erzwungene Beugung. Schwellung, Trauma, Taubheit oder anhaltender Schmerz gehören in fachärztliche Hände.",
+    "ergo": "Neben der Liege sitzen und Arm des Klienten entspannt auf Arbeitshöhe bringen.",
+    "base": "A2 · S1, S2"
+  },
+  {
+    "num": 32,
+    "chapter": "05 · Arme & Hände",
+    "title": "Handfläche (Palmar)",
+    "goal": "Die muskulären Ballen der Handfläche behutsam und wohltuend öffnen.",
+    "position": "Rückenlage",
+    "posKey": "supine",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "2–3 Min. / Seite",
+    "svg": "palm",
+    "labels": [
+      "Daumenballen (Thenar)",
+      "Kleinfingerballen (Hypothenar)",
+      "Handflächenfalten"
+    ],
+    "pathText": "Kurze Züge von der Handmitte nach außen zu den muskulären Rändern, ohne tief einzubohren.",
+    "steps": [
+      "Handrücken weich stützen",
+      "Hand locker öffnen ohne zu dehnen",
+      "Breite Fingerkuppen anlegen",
+      "Von innen nach außen streichen",
+      "Hand- und Fingerkontakte abwechseln",
+      "Sanft abschließen"
+    ],
+    "alert": "Hautverletzungen und spitzen Druck auf empfindliche Stellen meiden. Ermüdet der eigene Daumen, sofort auf breiteren Handkontakt wechseln.",
+    "ergo": "Eigene Daumengelenke durch wechselnde Griffe dauerhaft schonen.",
+    "base": "A2 · S1, S2"
+  },
+  {
+    "num": 33,
+    "chapter": "05 · Arme & Hände",
+    "title": "Finger",
+    "goal": "Jeden Finger einzeln mit ruhigem, leichtem Kontakt entspannen.",
+    "position": "Rückenlage",
+    "posKey": "supine",
+    "pressure": "1",
+    "pressureLabel": "1 · sehr leicht",
+    "time": "1–3 Min. / Hand",
+    "svg": "fingers",
+    "labels": [
+      "Fingerknochen (Phalangen)",
+      "Fingergelenke (nicht ziehen)",
+      "Oberflächliches Gewebe"
+    ],
+    "pathText": "Von der Fingerbasis sanft zur Fingerspitze ausstreichen — völlig ohne Gelenkzug.",
+    "steps": [
+      "Hand stabil ablegen",
+      "Einen Finger nach dem anderen wählen",
+      "Weich umschließen ohne zu pressen",
+      "Langsam bis zur Spitze ausstreichen",
+      "Bei Wohlgefühl wiederholen",
+      "Weich zur Handfläche zurückkehren"
+    ],
+    "alert": "Niemals an Fingern ziehen oder Gelenke knacken lassen. Wärme, Schwellung oder Gelenkschmerz: Finger aussparen und Abklärung empfehlen.",
+    "ergo": "Langsames Tempo verstärkt die parasympathische Wirkung deutlich.",
+    "base": "A2 · S1, S2"
+  },
+  {
+    "num": 34,
+    "chapter": "05 · Arme & Hände",
+    "title": "Komplette Sequenz Obere Extremität",
+    "goal": "Schulter, Oberarm, Unterarm und Hand fließend und sicher integrieren.",
+    "position": "Rückenlage",
+    "posKey": "supine",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "8–12 Min. beide",
+    "svg": "arm_full",
+    "labels": [
+      "M. deltoideus",
+      "Ober- & Unterarm",
+      "Hand"
+    ],
+    "pathText": "In jedem Abschnitt kurze aufsteigende Züge; Finger sanft von der Basis zur Spitze.",
+    "steps": [
+      "Gesamten Arm druckfrei lagern",
+      "Schulter nach Karte 18 einleiten",
+      "Oberarm nach Karte 27 oder 28 wählen",
+      "Unterarm nach Karte 29 oder 30 anschließen",
+      "Hand & Finger (Karten 32–33) integrieren",
+      "Abdecken und Seite wechseln"
+    ],
+    "alert": "Achselhöhle und Gelenkbeugen niemals unter Druck kreuzen. Zeit individuell anpassen ohne Symmetrie im Empfinden zu erzwingen.",
+    "ergo": "Ruhe in den Übergängen schafft ein stimmiges Gesamterlebnis.",
+    "base": "A2 · S1, S2"
+  },
+  {
+    "num": 35,
+    "chapter": "06 · Hüfte & Gesäßregion",
+    "title": "Seitliche Hüftregion",
+    "goal": "Sicheren Kontakt im oberen seitlichen Hüftbereich ausschließlich nach klarer Zustimmung gestalten.",
+    "position": "Seitenlage",
+    "posKey": "side",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "2–4 Min. / Seite",
+    "svg": "hip_lat",
+    "labels": [
+      "M. gluteus medius",
+      "Beckenkamm (Crista iliaca)",
+      "Großer Rollhügel (Trochanter major)"
+    ],
+    "pathText": "Kurze Züge aufwärts über das Muskelgewebe — vor dem Beckenkamm anhalten.",
+    "steps": [
+      "Exakte Zone vorab klar benennen",
+      "Ausdrückliche Zustimmung einholen",
+      "Knie mit Kissen abstützen",
+      "Sichere Tuchabdeckung fixieren",
+      "Über das Muskelgewebe streichen",
+      "Zone unmittelbar wieder abdecken"
+    ],
+    "alert": "Druckempfindlichen Rollhügel (Schleimbeutel!) niemals pressen und nicht Richtung Leiste abgleiten. Akuter seitlicher Hüftschmerz: Region aussparen.",
+    "ergo": "Stabile Seitenlage schützt die Privatsphäre und bietet optimale Ergonomie.",
+    "base": "A3 · S1, S2, S3 · P1, P2"
+  },
+  {
+    "num": 36,
+    "chapter": "06 · Hüfte & Gesäßregion",
+    "title": "Gesäßmuskulatur (Gluteal)",
+    "goal": "Breiten, respektvollen Kontakt auf der äußeren Gesäßfläche unter strengem Schutz persönlicher Grenzen.",
+    "position": "Bauchlage",
+    "posKey": "prone",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "3–5 Min. / Seite",
+    "svg": "glutes",
+    "labels": [
+      "M. gluteus maximus",
+      "M. gluteus medius",
+      "Kreuzbein (Os sacrum: Referenz)"
+    ],
+    "pathText": "Kurze Züge nach außen auf der Muskelmasse — bevorzugt über das Abdecktuch.",
+    "steps": [
+      "Kontakt & Tuchabdeckung vorab erklären",
+      "Spezifische Einwilligung bestätigen",
+      "Gesäßfalte & Intimbereich absolut bedeckt halten",
+      "Breite Handfläche ruhig auflegen",
+      "Nach lateral weich ausstreichen",
+      "Vollständig abdecken & dokumentieren"
+    ],
+    "alert": "Niemals Gesäßfalte, Genitalien oder Analbereich berühren. Kein Tiefendruck auf der Suche nach dem Ischiasnerv. Einwilligung kann jederzeit widerrufen werden.",
+    "ergo": "Arbeit über dem Handtuch ist in Deutschland Standard für maximale Sicherheit und Komfort.",
+    "base": "A3 · S1, S2, S3 · P1, P2"
+  },
+  {
+    "num": 37,
+    "chapter": "06 · Hüfte & Gesäßregion",
+    "title": "Hintere Hüftregion",
+    "goal": "Oberflächlichen Kontakt klar abgrenzen, ohne tiefe Nervenstrukturen zu suchen.",
+    "position": "Seitenlage",
+    "posKey": "side",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "2–4 Min. / Seite",
+    "svg": "hip_post",
+    "labels": [
+      "M. gluteus maximus",
+      "Kreuzbein (Os sacrum)",
+      "Gesäßfalte (Grenze)"
+    ],
+    "pathText": "Kurze seitliche Züge im abgedeckten Bereich; Kreuzbein und untere Gesäßfalte aussparen.",
+    "steps": [
+      "Knie sauber polstern",
+      "Zustimmung erneut bestätigen",
+      "Klare äußere Grenzen einhalten",
+      "Großflächig und ruhig ansetzen",
+      "Weich nach außen streichen",
+      "Reaktion prüfen & abdecken"
+    ],
+    "alert": "Piriformis oder Ischiasnerv nicht mit aggressivem Tiefendruck bearbeiten. Ins Bein ausstrahlender Schmerz oder Taubheit: sofort abbrechen.",
+    "ergo": "Handballen weich halten; langsames Tempo beruhigt das Gewebe.",
+    "base": "A3 · S1, S2, S3 · P1, P2"
+  },
+  {
+    "num": 38,
+    "chapter": "06 · Hüfte & Gesäßregion",
+    "title": "Integrierte Sequenz Hüfte + Gesäß",
+    "goal": "Freigegebene Regionen harmonisch verbinden, ohne die Freilegung auszuweiten.",
+    "position": "Seitenlage",
+    "posKey": "side",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "6–8 Min. beide",
+    "svg": "hip_int",
+    "labels": [
+      "M. gluteus medius",
+      "M. gluteus maximus",
+      "Abdeckgrenzen"
+    ],
+    "pathText": "Seitliche Hüfte: aufwärts. Gesäß: nach außen. Übergang ohne Druckbelastung.",
+    "steps": [
+      "Erlaubte Zonen kurz bestätigen",
+      "Tuchführung sicher feststecken",
+      "Seitliche Hüfte nach Karte 35 ausführen",
+      "Gesäß nach Karte 36 anschließen",
+      "Wohlbefinden zwischendurch abfragen",
+      "Vor dem Umlagern komplett abdecken"
+    ],
+    "alert": "Die Zustimmung für eine Region gilt niemals automatisch für benachbarte Zonen. Bei kleinstem Zögern Kontakt weglassen und Alternative anbieten.",
+    "ergo": "Klare Kommunikation macht diese sensible Region für Klienten völlig entspannt.",
+    "base": "A3 · S1, S2, S3 · P1, P2"
+  },
+  {
+    "num": 39,
+    "chapter": "07 · Beine",
+    "title": "Oberschenkel Vorderseite",
+    "goal": "Großflächigen, fließenden Kontakt über der Oberschenkel-Vorderseite aufbauen.",
+    "position": "Rückenlage",
+    "posKey": "supine",
+    "pressure": "1-3",
+    "pressureLabel": "1–3 · moderat",
+    "time": "3–5 Min. / Seite",
+    "svg": "thigh_ant",
+    "labels": [
+      "M. quadriceps femoris",
+      "Kniescheibe (Patella: meiden)",
+      "Leiste: AUSSCHLIESSEN"
+    ],
+    "pathText": "Vom unteren Oberschenkel aufwärts streichen — mit großem Abstand vor der Leiste stoppen.",
+    "steps": [
+      "Knie bequem mit Rolle unterlagern",
+      "Abdeckung sicher an der Hüfte fixieren",
+      "Quadrizeps breit umfassen",
+      "Langsam hüftwärts ausstreichen",
+      "Ohne Belastung zurückgleiten",
+      "Bein direkt wieder warm zudecken"
+    ],
+    "alert": "Leiste und Kniescheibe niemals drücken. Einseitige neue Beinschwellung mit Schmerz/Wärme: NICHT massieren — Verdacht auf Thrombose (TVT), sofort ärztlich abklären!",
+    "ergo": "Aus der Schrittstellung fließend mit geradem Rücken arbeiten.",
+    "base": "A3 · S1, S2, S3 · P1, P2"
+  },
+  {
+    "num": 40,
+    "chapter": "07 · Beine",
+    "title": "Oberschenkel Außenseite",
+    "goal": "Oberflächlichen seitlichen Kontakt ermöglichen, ohne die Faszie schmerzhaft zu malträtieren.",
+    "position": "Seitenlage",
+    "posKey": "side",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "2–4 Min. / Seite",
+    "svg": "thigh_lat",
+    "labels": [
+      "M. vastus lateralis",
+      "Tractus iliotibialis (Faszie)",
+      "Großer Rollhügel (Trochanter)"
+    ],
+    "pathText": "Kurze aufsteigende Züge über die Außenseite ohne aggressiven Druck auf den Tractus.",
+    "steps": [
+      "Oberes Bein auf Kissen abstützen",
+      "Seitliche Muskelbahn tastend finden",
+      "Offene Handfläche weich auflegen",
+      "Langsam aufwärts gleiten",
+      "Über empfindlichen Zonen Druck senken",
+      "Region wieder abdecken"
+    ],
+    "alert": "Keine harten Ellenbogen oder Fäuste über den Tractus iliotibialis rollen. Schmerzen an Hüft- oder Kniegelenk: auslassen und abklären.",
+    "ergo": "Sanftes, breites Gleiten wird deutlich besser toleriert als schmerzhaftes Ausrollen.",
+    "base": "A3 · S1, S2, S3 · P1, P2"
+  },
+  {
+    "num": 41,
+    "chapter": "07 · Beine",
+    "title": "Oberschenkel Rückseite",
+    "goal": "Die hintere Oberschenkelmuskulatur rhythmisch und sicher entspannen.",
+    "position": "Bauchlage",
+    "posKey": "prone",
+    "pressure": "1-3",
+    "pressureLabel": "1–3 · moderat",
+    "time": "3–5 Min. / Seite",
+    "svg": "thigh_post",
+    "labels": [
+      "Ischiokrurale Muskulatur",
+      "Gesäßfalte (Grenze)",
+      "Kniekehle: AUSSCHLIESSEN"
+    ],
+    "pathText": "Oberhalb der Kniekehle aufwärts streichen — vor der Gesäßfalte weich auslaufen lassen.",
+    "steps": [
+      "Knöchel mit weicher Rolle unterlagern",
+      "Hohe Abdeckung am Gesäß sichern",
+      "Breite Hand oberhalb der Kniekehle ansetzen",
+      "Langsam aufwärts streichen",
+      "Leicht zurückgleiten",
+      "Bein direkt wieder zudecken"
+    ],
+    "alert": "Niemals in die Kniekehle drücken (Gefäße/Nerven). Frische Muskelverletzung, Bluterguss oder plötzlicher Schmerz: Region strikt meiden.",
+    "ergo": "Handführung klar oberhalb der Kniekehle beginnen.",
+    "base": "A3 · S1, S2, S3 · P1, P2"
+  },
+  {
+    "num": 42,
+    "chapter": "07 · Beine",
+    "title": "Oberschenkel Innenseite (Sensible Zone)",
+    "goal": "Strenge Grenzen für oberflächlichen Kontakt im mittleren Drittel nur bei klarer Zustimmung einhalten.",
+    "position": "Rückenlage",
+    "posKey": "supine",
+    "pressure": "1",
+    "pressureLabel": "1 · sehr leicht",
+    "time": "1–3 Min. / Seite",
+    "svg": "thigh_med",
+    "labels": [
+      "Adduktoren",
+      "Leiste & Femoraldreieck: AUSSCHLIESSEN",
+      "Knie-Innenseite"
+    ],
+    "pathText": "Statischer, breiter Kontakt ausschließlich im mittleren Drittel; keine Bewegung Richtung Leiste.",
+    "steps": [
+      "Sensible Zone sachlich erklären",
+      "Ausdrückliche Zustimmung einholen",
+      "Abdeckung absolut sicher fixieren",
+      "Bein locker lagern ohne gewaltsam zu öffnen",
+      "Nur das mittlere Drittel leicht berühren",
+      "Sofort wieder abdecken"
+    ],
+    "alert": "Niemals das obere Drittel oder das Femoraldreieck (Gefäße/Nerven) berühren. Ohne klares Einverständnis komplett weglassen. Schwellung/Schmerz: nicht arbeiten.",
+    "ergo": "Transparenz und Tuchsicherheit stehen an allererster Stelle.",
+    "base": "A3 · S1, S2, S3 · P1, P2"
+  },
+  {
+    "num": 43,
+    "chapter": "07 · Beine",
+    "title": "Knie & angrenzendes Gewebe",
+    "goal": "Das Kniegelenk entlastend lagern und ausschließlich das umliegende Weichgewebe sanft ansprechen.",
+    "position": "Rückenlage",
+    "posKey": "supine",
+    "pressure": "1",
+    "pressureLabel": "1 · sehr leicht",
+    "time": "1–3 Min. / Seite",
+    "svg": "knee",
+    "labels": [
+      "Kniescheibe (Patella: druckfrei)",
+      "Weichgewebe oberhalb des Knies",
+      "Kniekehle: AUSSCHLIESSEN"
+    ],
+    "pathText": "Kurze Streichungen oberhalb der Kniescheibe aufwärts — null Druck auf das Gelenk selbst.",
+    "steps": [
+      "Weiche Knie-Rolle positionieren",
+      "Schmerzfreie Gelenkstellung prüfen",
+      "Muskelansatz oberhalb des Knies sanft berühren",
+      "Kurze, leichte Züge aufwärts",
+      "Patella und Kniekehle strikt aussparen",
+      "Bein ruhig ablegen"
+    ],
+    "alert": "Keine erzwungene Gelenkmobilisation. Überwärmtes, geschwollenes, blockiertes oder verletztes Knie: strikt meiden und ärztlich abklären lassen.",
+    "ergo": "Kniegelenk nur als Orientierung nutzen, niemals als Druckfläche.",
+    "base": "A3 · S1, S2, S3 · P1, P2"
+  },
+  {
+    "num": 44,
+    "chapter": "07 · Beine",
+    "title": "Wade (Gastrocnemius / Soleus)",
+    "goal": "Großflächige Entlastung der Wade ausschließlich nach negativem Thrombose-Screening.",
+    "position": "Bauchlage",
+    "posKey": "prone",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "2–4 Min. / Seite",
+    "svg": "calf",
+    "labels": [
+      "M. gastrocnemius",
+      "M. soleus (tiefe Schicht)",
+      "Kniekehle: AUSSCHLIESSEN"
+    ],
+    "pathText": "Vom unteren zum oberen Wadenbauch streichen — deutlich vor der Kniekehle stoppen.",
+    "steps": [
+      "Aktiv nach neuen Beinsymptomen fragen",
+      "Sichtprüfung ohne Provokationstests",
+      "Sprunggelenk weich auf Rolle lagern",
+      "Mit offener Handfläche aufwärts gleiten",
+      "Leicht zurückführen",
+      "Reaktion und Komfort erfragen"
+    ],
+    "alert": "RED FLAG (TVT-VERDACHT): Neuer einseitiger Wadenschmerz, Schwellung, Überwärmung oder Verfärbung → NIEMALS massieren! Sofort ärztlich abklären. Bei Atemnot/Brustschmerz → 112!",
+    "ergo": "Ruhige, aufsteigende Streichungen entlasten schwere Beine besonders sanft.",
+    "base": "A3 · S1, S2, S3 · P1, P2"
+  },
+  {
+    "num": 45,
+    "chapter": "07 · Beine",
+    "title": "Unterschenkel Vorderseite",
+    "goal": "Die seitliche Schienbeinmuskulatur klar von der scharfen Schienbeinkante unterscheiden.",
+    "position": "Rückenlage",
+    "posKey": "supine",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "2–3 Min. / Seite",
+    "svg": "shin",
+    "labels": [
+      "M. tibialis anterior",
+      "Schienbeinkante (Tibia: meiden)",
+      "Sprunggelenk (Grenze)"
+    ],
+    "pathText": "Aufsteigende Streichungen seitlich neben der Schienbeinkante — niemals auf den Knochen drücken.",
+    "steps": [
+      "Bein bequem unterlagern",
+      "Schienbeinkante behutsam ertasten",
+      "Muskelgewebe lateral neben dem Knochen berühren",
+      "Langsam Richtung Knie ausstreichen",
+      "Knöchel und Knochenkante aussparen",
+      "Warm abdecken"
+    ],
+    "alert": "Starker Schmerz nach Sport/Trauma, ungewöhnliches Spannungsgefühl, Taubheit oder Schwäche (Kompartment-Verdacht!): sofort stoppen und dringend ärztlich abklären.",
+    "ergo": "Mit flachen Fingerkuppen oder weichem Handballen exakt neben dem Knochen arbeiten.",
+    "base": "A3 · S1, S2, S3 · P1, P2"
+  },
+  {
+    "num": 46,
+    "chapter": "07 · Beine",
+    "title": "Komplette Sequenz Untere Extremität",
+    "goal": "Oberschenkel, Unterschenkel und Fuß harmonisch verbinden, ohne Risikozonen zu überfahren.",
+    "position": "Rückenlage",
+    "posKey": "supine",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "12–16 Min. beide",
+    "svg": "leg_full",
+    "labels": [
+      "Oberschenkel",
+      "Unterschenkel",
+      "Knie: klare Grenze"
+    ],
+    "pathText": "Getrennte aufsteigende Züge an Oberschenkel und Unterschenkel; kein Druck über das Kniegelenk.",
+    "steps": [
+      "Aktuelle Warnsignale kurz prüfen",
+      "Oberschenkel nach Karte 39 behandeln",
+      "Knie druckfrei umfahren",
+      "Unterschenkel nach Karte 45 anschließen",
+      "Fuß über Karte 52 harmonisch einbinden",
+      "Zudecken und Seite wechseln"
+    ],
+    "alert": "Beispiel gilt für Vorderseite; für Rückseite umlagern (Karten 41 & 44) und neu prüfen. Ungeklärte Ödeme niemals ohne ärztliche Verordnung behandeln.",
+    "ergo": "Beide Beine stets warm abgedeckt halten, sobald sie nicht aktiv behandelt werden.",
+    "base": "A3 · S1, S2, S3 · P1, P2"
+  },
+  {
+    "num": 47,
+    "chapter": "08 · Füße",
+    "title": "Fußrücken",
+    "goal": "Feinen, beruhigenden Kontakt über den empfindlichen Fußrücken gestalten.",
+    "position": "Rückenlage",
+    "posKey": "supine",
+    "pressure": "1",
+    "pressureLabel": "1 · sehr leicht",
+    "time": "1–2 Min. / Fuß",
+    "svg": "foot_dorsum",
+    "labels": [
+      "Mittelfußknochen (Metatarsalia)",
+      "Strecksehnen",
+      "Knöchel (Malleolen)"
+    ],
+    "pathText": "Kurze, weiche Züge von der Zehenbasis Richtung Sprunggelenk — vor dem Gelenk stoppen.",
+    "steps": [
+      "Ferse ruhig in einer Hand halten",
+      "Haut und Temperatur inspizieren",
+      "Oberflächlich und sanft ansetzen",
+      "Weich über den Fußrücken streichen",
+      "Knochenvorsprünge und Sehnen schonen",
+      "Sanft ausklingen lassen"
+    ],
+    "alert": "Keine Sehnen oder Schwellungen komprimieren. Wunden, überwärmte Haut, Pilzinfektion oder frischer Schmerz: Zone auslassen und Abklärung empfehlen.",
+    "ergo": "Am Fußende der Liege sitzen hält den eigenen Rücken entspannt aufrecht.",
+    "base": "A3 · S1, S2, S3 · P1, P2"
+  },
+  {
+    "num": 48,
+    "chapter": "08 · Füße",
+    "title": "Fußsohle (Plantar)",
+    "goal": "Gleichmäßigen, erdenden Kontakt auf der gesamten Fußsohle anbieten.",
+    "position": "Rückenlage",
+    "posKey": "supine",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "2–4 Min. / Fuß",
+    "svg": "foot_sole",
+    "labels": [
+      "Plantares Weichgewebe",
+      "Mittelfußköpfchen (Ballen)",
+      "Fersenbein (Kalkaneus)"
+    ],
+    "pathText": "Von der Ferse Richtung Vorfuß in kurzen, ruhigen Zügen — ohne ins Gewebe zu bohren.",
+    "steps": [
+      "Sprunggelenk sicher abstützen",
+      "Sensibilität (z. B. bei Diabetes!) abklären",
+      "Handfläche oder breite Daumenballen anlegen",
+      "Ruhig bis zum Vorfuß streichen",
+      "Nahe Knochenpunkten Druck mindern",
+      "Warm umschließend beenden"
+    ],
+    "alert": "Keine Organdiagnosen aus Fußpunkten ableiten. Verminderte Sensibilität (Polyneuropathie/Diabetes!) oder Wunden: strikt meiden und ärztlich begleiten lassen.",
+    "ergo": "Weiche, volle Umfassung verhindert Kitzelreflex und schenkt tiefe Ruhe.",
+    "base": "A3 · S1, S2, S3 · P1, P2"
+  },
+  {
+    "num": 49,
+    "chapter": "08 · Füße",
+    "title": "Fußgewölbe (Plantarfaszie)",
+    "goal": "Oberflächliche Entlastung des medialen Fußgewölbes ohne aggressive Reibung.",
+    "position": "Rückenlage",
+    "posKey": "supine",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "1–3 Min. / Fuß",
+    "svg": "foot_arch",
+    "labels": [
+      "Mediales Längsgewölbe",
+      "Plantarfaszie",
+      "Fersenbein"
+    ],
+    "pathText": "Kurze Züge vom hinteren Gewölbe nach vorne ohne schmerzhafte Friktion.",
+    "steps": [
+      "Ferse stabil stützen",
+      "Längsgewölbe sanft ertasten",
+      "Großflächigen Kontakt herstellen",
+      "Langsam nach vorne ausstreichen",
+      "Komfort-Rückmeldung einholen",
+      "Kontakt weich abbauen"
+    ],
+    "alert": "Keine „Verklebungen gewaltsam aufbrechen“. Anhaltender Belastungs- oder stechender Fersenschmerz: keinen Druck ausüben, ärztlich/orthopädisch abklären.",
+    "ergo": "Handballen schont die eigenen Daumen bei kräftigeren Füßen.",
+    "base": "A3 · S1, S2, S3 · P1, P2"
+  },
+  {
+    "num": 50,
+    "chapter": "08 · Füße",
+    "title": "Ferse",
+    "goal": "Die Ferse weich einbetten und ohne Druck auf Knochen oder Achillessehne beruhigen.",
+    "position": "Rückenlage",
+    "posKey": "supine",
+    "pressure": "1",
+    "pressureLabel": "1 · sehr leicht",
+    "time": "1–2 Min. / Fuß",
+    "svg": "heel",
+    "labels": [
+      "Fersenbein (Kalkaneus)",
+      "Fersenfettpolster",
+      "Achillessehne (schonen)"
+    ],
+    "pathText": "Breiter statischer Kontakt am Fersenpolster; kein Punktdruck auf Knochen oder Achillessehne.",
+    "steps": [
+      "Unterschenkel entspannt lagern",
+      "Ferse schalenförmig umfassen",
+      "Sanften, wärmenden Kontakt halten",
+      "Achillessehne druckfrei lassen",
+      "Wohlbefinden prüfen",
+      "Langsam lösen"
+    ],
+    "alert": "Schmerz nach Sturz, Belastungsunfähigkeit oder ein „Knall“ an der Achillessehne: NIEMALS massieren, sofort ärztlich abklären!",
+    "ergo": "Ruhiges Halten der Ferse wirkt erdend am Ende einer Sitzung.",
+    "base": "A3 · S1, S2, S3 · P1, P2"
+  },
+  {
+    "num": 51,
+    "chapter": "08 · Füße",
+    "title": "Zehen",
+    "goal": "Jeden Zeh behutsam und ohne Gelenkzug ausstreichen.",
+    "position": "Rückenlage",
+    "posKey": "supine",
+    "pressure": "1",
+    "pressureLabel": "1 · sehr leicht",
+    "time": "1–2 Min. / Fuß",
+    "svg": "toes",
+    "labels": [
+      "Zehenknochen (Phalangen)",
+      "Zehengelenke (nicht ziehen)",
+      "Zehenzwischenräume"
+    ],
+    "pathText": "Von der Basis zur Zehenspitze mit sanfter, oberflächlicher Streichung.",
+    "steps": [
+      "Vorfuß stabil halten",
+      "Haut zwischen den Zehen kurz prüfen",
+      "Zehen einzeln nacheinander wählen",
+      "Weich bis zur Spitze streichen",
+      "Bei Wohlgefühl wiederholen",
+      "Ruhig abschließen"
+    ],
+    "alert": "Kein Ziehen oder Knacken der Gelenke. Offene Stellen, Pilz-/Hautinfektion oder überwärmtes geschwollenes Gelenk (z. B. Gicht): Kontakt auslassen und abklären.",
+    "ergo": "Nach der Fußarbeit Hände reinigen, bevor es ggf. an andere Körperregionen geht.",
+    "base": "A3 · S1, S2, S3 · P1, P2"
+  },
+  {
+    "num": 52,
+    "chapter": "08 · Füße",
+    "title": "Komplette Fuß-Sequenz",
+    "goal": "Den gesamten Fuß ruhig und geerdet integrieren, ohne den Druck in Übergängen zu erhöhen.",
+    "position": "Rückenlage",
+    "posKey": "supine",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "6–8 Min. beide",
+    "svg": "foot_full",
+    "labels": [
+      "Äußerer Fußrand",
+      "Sohle & Gewölbe",
+      "Ferse"
+    ],
+    "pathText": "Fußrücken Richtung Knöchel → Sohle Richtung Zehen → ruhender Abschluss an der Ferse.",
+    "steps": [
+      "Fuß bequem lagern",
+      "Fußrücken nach Karte 47 beginnen",
+      "Fußsohle nach Karte 48 anschließen",
+      "Gewölbe nach Karte 49 sanft anpassen",
+      "Ferse & Zehen (Karten 50–51) integrieren",
+      "Warm zudecken & Seite wechseln"
+    ],
+    "alert": "Haut und Sensibilität an beiden Füßen prüfen. Verminderte Sensibilität berechtigt niemals zu höherem Druck!",
+    "ergo": "Abgeschlossener Fußkontakt signalisiert dem Körper ein klares, wohltuendes Ende.",
+    "base": "A3 · S1, S2, S3 · P1, P2"
+  },
+  {
+    "num": 53,
+    "chapter": "09 · Integrierte Ablauf-Karten",
+    "title": "Visueller 30-Minuten-Ablauf",
+    "goal": "Eine kompakte Kurzbehandlung klar takten mit wenigen, wirkungsvollen Prioritäten.",
+    "position": "Bauchlage",
+    "posKey": "prone",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "30 Min. gesamt",
+    "svg": "flow_30",
+    "labels": [
+      "Gespräch & Lagerung (6 Min.)",
+      "Rücken & Schultern (16 Min.)",
+      "Hände & Abschluss (8 Min.)"
+    ],
+    "pathText": "Beispiel: Bauchlage oder Seitenlage je nach Komfort. Übergänge sind in den Blöcken eingerechnet; bei längerem Gespräch Regionen kürzen.",
+    "steps": [
+      "Ziel & Ablauf abstimmen: 4 Min.",
+      "Lagern & abdecken: 2 Min.",
+      "Rücken (Karten 21–24): 10 Min.",
+      "Schultern (Karten 15/20): 6 Min.",
+      "Hände/Unterarme: 4 Min.",
+      "Abschließen & dokumentieren: 4 Min."
+    ],
+    "alert": "Zunehmender Schmerz, Schwindel oder Unwohlsein: sofort unterbrechen und sicher lagern. Brustschmerz, Atemnot oder neurologische Ausfälle → Notruf 112.",
+    "ergo": "Klare Zeitblöcke verhindern Hektik in der letzten Phase.",
+    "base": "S1–S4 · P1, P2"
+  },
+  {
+    "num": 54,
+    "chapter": "09 · Integrierte Ablauf-Karten",
+    "title": "Visueller 60-Minuten-Ablauf",
+    "goal": "Eine Ganzkörper-Sitzung entspannt strukturieren ohne Hektik beim Umlagern.",
+    "position": "Bauch- → Rückenlage",
+    "posKey": "prone",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "60 Min. gesamt",
+    "svg": "flow_60",
+    "labels": [
+      "Vorbereitung (7 Min.)",
+      "Rücken & Beine hinten (28 Min.)",
+      "Umlagern, Arme, Füße & Ende (25 Min.)"
+    ],
+    "pathText": "Beispiel: Start in Bauchlage, nach Einverständnis ruhiger Wechsel in Rückenlage. Zeitangaben gelten für beide Seiten zusammen.",
+    "steps": [
+      "Gespräch & Lagerung: 7 Min.",
+      "Rücken & Schultern: 16 Min.",
+      "Beinrückseiten: 12 Min.",
+      "Umlagern & abdecken: 3 Min.",
+      "Arme & Hände: 10 Min.",
+      "Füße (7 Min.) + Abschluss & Doku (5 Min.)"
+    ],
+    "alert": "Zunehmender Schmerz, Schwindel oder Unwohlsein: sofort unterbrechen. Brustschmerz, Atemnot oder plötzliche Ausfälle → Notruf 112.",
+    "ergo": "Beim Umlagern das Tuch wie ein Zelt halten — maximale Diskretion und Ruhe.",
+    "base": "S1–S4 · P1, P2"
+  },
+  {
+    "num": 55,
+    "chapter": "09 · Integrierte Ablauf-Karten",
+    "title": "Ganzkörper-Entspannungs-Sequenz",
+    "goal": "Eine harmonische Reihenfolge der Regionen nutzen, die konsequent vom Komfort geleitet wird.",
+    "position": "Bauchlage → Rückenlage",
+    "posKey": "prone",
+    "pressure": "1-2",
+    "pressureLabel": "1–2 · leicht",
+    "time": "35–50 Min. flexibel",
+    "svg": "flow_relax",
+    "labels": [
+      "Rücken → Schultern",
+      "Umlagerungspause",
+      "Arme/Hände → Füße → Abschluss"
+    ],
+    "pathText": "Rücken → Schultern → ruhige Pause & Umlagerung → Arme/Hände → Füße → Ausklang. Reihenfolge flexibel anpassbar.",
+    "steps": [
+      "Erlaubte Regionen & Lagerung klären",
+      "Rücken & Schultern ruhig beginnen",
+      "Befinden prüfen & entspannt umlagern",
+      "Arme & Hände fließend behandeln",
+      "Füße bei Zustimmung integrieren",
+      "Tempo senken & sanft ausklingen"
+    ],
+    "alert": "Kein starres klinisches Protokoll — Komfort und Zustimmung entscheiden jederzeit. Bei Warnsignalen sofort stoppen.",
+    "ergo": "Gleichmäßiges, langsames Tempo ist der wichtigste Faktor für echte Tiefenentspannung.",
+    "base": "S1–S4 · P1, P2"
+  },
+  {
+    "num": 56,
+    "chapter": "09 · Integrierte Ablauf-Karten",
+    "title": "Abschluss der Behandlung",
+    "goal": "Die Sitzung sicher, geerdet und mit klarer Nachsorge-Kommunikation beenden.",
+    "position": "Rückenlage",
+    "posKey": "supine",
+    "pressure": "1",
+    "pressureLabel": "1 · sehr leicht",
+    "time": "3–5 Min. flexibel",
+    "svg": "flow_end",
+    "labels": [
+      "Intensität reduzieren & ausklingen",
+      "Warm abdecken & nachruhen",
+      "Langsam aufsetzen & dokumentieren"
+    ],
+    "pathText": "Breiter Kontakt → leichter werden → stille Pause → Klient bewegt sich langsam selbst → über die Seite aufsetzen → erst bei stabilem Kreislauf aufstehen.",
+    "steps": [
+      "Druck und Tempo spürbar reduzieren",
+      "Bewegungen ruhig ausschleichen lassen",
+      "Vollständig zudecken & Kontakt sanft lösen",
+      "Anleiten: erst tief atmen, langsam aufsetzen",
+      "Befinden & eventuelle Reaktionen abfragen",
+      "Sitzung dokumentieren & ggf. Arzt empfehlen"
+    ],
+    "alert": "Bei Schwindel beim Aufsetzen sofort wieder hinlegen oder sitzen bleiben und Wasser anbieten. Anhaltende Beschwerden ärztlich abklären; akute Notfälle → 112.",
+    "ergo": "Ein ruhiger, unaufgeregter Abschluss prägt den bleibenden Eindruck der gesamten Behandlung.",
+    "base": "S1–S4 · P1, P2"
+  }
+]
