@@ -28,6 +28,8 @@ interface MassoProContextValue {
   setSearch: (val: string) => void;
   theme: "dark" | "light";
   toggleTheme: () => void;
+  recoveryMode: boolean;
+  clearRecoveryMode: () => void;
 }
 
 const MassoProContext = createContext<MassoProContextValue | null>(null);
@@ -37,6 +39,7 @@ export function MassoProProvider({ children }: { children: ReactNode }) {
   const [ready, setReady] = useState(false);
   const [session, setSession] = useState<Session | null>(null);
   const [search, setSearch] = useState("");
+  const [recoveryMode, setRecoveryMode] = useState(false);
   const [theme, setTheme] = useState<"dark" | "light">(() => {
     if (typeof window === "undefined") return "dark";
     return localStorage.getItem("massopro_theme") === "light" ? "light" : "dark";
@@ -52,6 +55,7 @@ export function MassoProProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     const { data: listener } = supabase.auth.onAuthStateChange((event, s) => {
       setSession(s);
+      if (event === "PASSWORD_RECOVERY") setRecoveryMode(true);
       if (event === "SIGNED_IN" || event === "SIGNED_OUT" || event === "USER_UPDATED") {
         qc.invalidateQueries();
       }
@@ -156,8 +160,10 @@ export function MassoProProvider({ children }: { children: ReactNode }) {
       setSearch,
       theme,
       toggleTheme: () => setTheme((t) => (t === "dark" ? "light" : "dark")),
+      recoveryMode,
+      clearRecoveryMode: () => setRecoveryMode(false),
     }),
-    [ready, session, userId, accessQuery.isLoading, accessQuery.data, favorites, toggleFavorite, search, theme],
+    [ready, session, userId, accessQuery.isLoading, accessQuery.data, favorites, toggleFavorite, search, theme, recoveryMode],
   );
 
   return (

@@ -51,6 +51,8 @@ export function App() {
     setSearch,
     theme,
     toggleTheme,
+    recoveryMode,
+    clearRecoveryMode,
   } = useMassoPro();
 
   const [nav, setNav] = useState<NavKey>("start");
@@ -96,8 +98,15 @@ export function App() {
     );
   }
 
-  if (setPasswordMode && session) {
-    return <SetPasswordScreen onDone={() => setSetPasswordMode(false)} />;
+  if ((setPasswordMode || recoveryMode) && session) {
+    return (
+      <SetPasswordScreen
+        onDone={() => {
+          setSetPasswordMode(false);
+          clearRecoveryMode();
+        }}
+      />
+    );
   }
 
   if (!session) {
