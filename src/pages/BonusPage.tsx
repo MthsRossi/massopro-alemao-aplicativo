@@ -14,6 +14,7 @@ import { toast } from "sonner";
 import { supabase } from "../lib/supabase";
 import { useMassoPro, useSequences } from "../hooks/useMassoPro";
 import { getCachedPt } from "../lib/adminI18n";
+import { printAnamnesisSheet } from "../lib/printSheet";
 import type { AnamnesisRecord, ClientSession } from "../lib/types";
 import { CatalogView } from "../components/CatalogView";
 
@@ -209,7 +210,22 @@ function AnamneseTool() {
           </div>
           <button
             type="button"
-            onClick={() => window.print()}
+            onClick={() =>
+              printAnamnesisSheet(
+                {
+                  clientName,
+                  age,
+                  occupation,
+                  mainComplaint,
+                  painLevel,
+                  medicalHistory,
+                  medications,
+                  allergies,
+                  goal,
+                },
+                isPt,
+              )
+            }
             className="inline-flex h-9 cursor-pointer items-center gap-1.5 rounded-xl border border-border bg-surface px-3 text-xs font-semibold hover:border-gold"
           >
             <Printer className="size-3.5" />

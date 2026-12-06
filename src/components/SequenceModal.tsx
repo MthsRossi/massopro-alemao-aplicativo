@@ -17,6 +17,7 @@ import {
   type Sequencia,
 } from "../lib/types";
 import { useAdminTranslatedSequence } from "../lib/adminI18n";
+import { printProtocolSheet } from "../lib/printSheet";
 import { useMassoPro } from "../hooks/useMassoPro";
 
 interface SequenceModalProps {
@@ -238,7 +239,7 @@ export function SequenceModal({ sequence, onClose }: SequenceModalProps) {
             </button>
             <button
               type="button"
-              onClick={() => window.print()}
+              onClick={() => printProtocolSheet(translated, isPt)}
               className="inline-flex h-10 cursor-pointer items-center gap-2 rounded-xl border border-border bg-card px-3.5 text-xs font-semibold text-foreground hover:border-gold"
             >
               <Printer className="size-4" />
