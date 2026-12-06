@@ -5,6 +5,7 @@ import {
   Gift,
   Heart,
   Home,
+  Languages,
   LayoutGrid,
   LogOut,
   Menu,
@@ -51,9 +52,12 @@ export function App() {
     setSearch,
     theme,
     toggleTheme,
+    lang,
+    toggleLang,
     recoveryMode,
     clearRecoveryMode,
   } = useMassoPro();
+  const isPt = admin && lang === "pt";
 
   const [nav, setNav] = useState<NavKey>("start");
   const [selectedCategory, setSelectedCategory] = useState("");
@@ -118,13 +122,17 @@ export function App() {
   }
 
   const navItems: Array<{ key: NavKey; label: string; icon: typeof Home }> = [
-    { key: "start", label: "Übersicht", icon: Home },
-    { key: "sitzungen", label: "Massageabläufe", icon: BookOpen },
-    { key: "kategorien", label: "Kategorien", icon: LayoutGrid },
-    { key: "favoriten", label: `Favoriten (${favorites.length})`, icon: Heart },
-    { key: "videos", label: "Videokurse", icon: PlayCircle },
-    { key: "boni", label: "Praxis-Boni", icon: Gift },
-    { key: "abo", label: "Mein Abo", icon: CreditCard },
+    { key: "start", label: isPt ? "Visão Geral" : "Übersicht", icon: Home },
+    { key: "sitzungen", label: isPt ? "Sequências" : "Massageabläufe", icon: BookOpen },
+    { key: "kategorien", label: isPt ? "Categorias" : "Kategorien", icon: LayoutGrid },
+    {
+      key: "favoriten",
+      label: isPt ? `Favoritos (${favorites.length})` : `Favoriten (${favorites.length})`,
+      icon: Heart,
+    },
+    { key: "videos", label: isPt ? "Videoaulas" : "Videokurse", icon: PlayCircle },
+    { key: "boni", label: isPt ? "Bônus Práticos" : "Praxis-Boni", icon: Gift },
+    { key: "abo", label: isPt ? "Meu Acesso" : "Mein Abo", icon: CreditCard },
     ...(admin ? [{ key: "admin" as NavKey, label: "Admin", icon: Shield }] : []),
   ];
 
@@ -240,10 +248,26 @@ export function App() {
                   setSearch(e.target.value);
                   if (nav === "start" && e.target.value.trim()) setNav("sitzungen");
                 }}
-                placeholder="Suche nach Ablauf, Körperregion, Ziel oder Technik..."
+                placeholder={
+                  isPt
+                    ? "Buscar por título, região, objetivo ou técnica..."
+                    : "Suche nach Ablauf, Körperregion, Ziel oder Technik..."
+                }
                 className="h-10 w-full rounded-xl border border-border bg-surface pr-3.5 pl-10 text-sm text-foreground outline-none focus:border-gold"
               />
             </div>
+
+            {admin ? (
+              <button
+                type="button"
+                onClick={toggleLang}
+                title="Traduzir interface (somente Admin)"
+                className="inline-flex h-10 shrink-0 cursor-pointer items-center gap-1.5 rounded-xl border border-gold/50 bg-gold/15 px-3 text-xs font-bold text-gold hover:bg-gold/25"
+              >
+                <Languages className="size-4" />
+                <span>{isPt ? "PT" : "DE"}</span>
+              </button>
+            ) : null}
 
             <button
               type="button"
@@ -260,7 +284,7 @@ export function App() {
               className="inline-flex h-10 shrink-0 cursor-pointer items-center gap-2 rounded-xl border border-border bg-surface px-3 text-xs font-semibold text-muted-foreground hover:border-gold hover:text-foreground"
             >
               <LogOut className="size-4" />
-              <span className="hidden sm:inline">Abmelden</span>
+              <span className="hidden sm:inline">{isPt ? "Sair" : "Abmelden"}</span>
             </button>
           </div>
         </header>
@@ -270,14 +294,17 @@ export function App() {
             <div className="space-y-8">
               <section className="rounded-2xl border border-gold/25 bg-gradient-to-br from-surface via-card to-surface p-6 sm:p-8">
                 <p className="text-xs font-bold tracking-widest text-gold uppercase">
-                  Willkommen bei MassoPro
+                  {isPt ? "Bem-vindo ao MassoPro (Modo Admin PT)" : "Willkommen bei MassoPro"}
                 </p>
                 <h1 className="mt-2 text-2xl font-bold sm:text-3xl">
-                  Deine digitale Massage-Bibliothek ist einsatzbereit.
+                  {isPt
+                    ? "Sua biblioteca digital de massagem está pronta."
+                    : "Deine digitale Massage-Bibliothek ist einsatzbereit."}
                 </h1>
                 <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
-                  Greife sofort auf alle {allSequences.length} professionellen Massageabläufe,{" "}
-                  {videos.length} Technik-Videokurse sowie deine interaktiven Praxis-Boni zu.
+                  {isPt
+                    ? `Acesse todos os ${allSequences.length} protocolos em alemão, ${videos.length} videoaulas alemãs e os 4 bônus interativos.`
+                    : `Greife sofort auf alle ${allSequences.length} professionellen Massageabläufe, ${videos.length} Technik-Videokurse sowie deine interaktiven Praxis-Boni zu.`}
                 </p>
 
                 <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
@@ -289,7 +316,9 @@ export function App() {
                     <p className="font-display text-2xl font-extrabold text-gold">
                       {allSequences.length}
                     </p>
-                    <p className="text-xs text-muted-foreground">Massageabläufe</p>
+                    <p className="text-xs text-muted-foreground">
+                      {isPt ? "Protocolos" : "Massageabläufe"}
+                    </p>
                   </button>
                   <button
                     type="button"
@@ -299,7 +328,9 @@ export function App() {
                     <p className="font-display text-2xl font-extrabold text-therapy">
                       {categorySummary.length}
                     </p>
-                    <p className="text-xs text-muted-foreground">Fachkategorien</p>
+                    <p className="text-xs text-muted-foreground">
+                      {isPt ? "Categorias" : "Fachkategorien"}
+                    </p>
                   </button>
                   <button
                     type="button"
@@ -309,7 +340,9 @@ export function App() {
                     <p className="font-display text-2xl font-extrabold text-foreground">
                       {videos.length}
                     </p>
-                    <p className="text-xs text-muted-foreground">Videokurse</p>
+                    <p className="text-xs text-muted-foreground">
+                      {isPt ? "Videoaulas (DE)" : "Videokurse"}
+                    </p>
                   </button>
                   <button
                     type="button"
@@ -319,7 +352,9 @@ export function App() {
                     <p className="font-display text-2xl font-extrabold text-gold">
                       {favorites.length}
                     </p>
-                    <p className="text-xs text-muted-foreground">Favoriten</p>
+                    <p className="text-xs text-muted-foreground">
+                      {isPt ? "Favoritos" : "Favoriten"}
+                    </p>
                   </button>
                 </div>
               </section>

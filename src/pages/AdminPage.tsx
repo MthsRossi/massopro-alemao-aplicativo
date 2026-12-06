@@ -1,6 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
-import { Activity, Shield, Users } from "lucide-react";
-import { supabase } from "../lib/supabase";
+import { Activity, ExternalLink, Languages, Shield, Users } from "lucide-react";
+import { SALES_PAGE_URL, supabase } from "../lib/supabase";
 
 export function AdminPage() {
   const { data: subs = [] } = useQuery({
@@ -31,12 +31,24 @@ export function AdminPage() {
 
   return (
     <div className="space-y-6">
-      <header className="space-y-1.5">
-        <div className="inline-flex items-center gap-1.5 text-xs font-bold text-gold uppercase">
-          <Shield className="size-4" />
-          Administration
+      <header className="flex flex-wrap items-center justify-between gap-4">
+        <div className="space-y-1.5">
+          <div className="inline-flex items-center gap-1.5 text-xs font-bold text-gold uppercase">
+            <Shield className="size-4" />
+            Administration
+          </div>
+          <h1 className="text-2xl font-bold sm:text-3xl">Cakto & Mitglieder-Übersicht</h1>
         </div>
-        <h1 className="text-2xl font-bold sm:text-3xl">Cakto & Mitglieder-Übersicht</h1>
+        <a
+          href={`${SALES_PAGE_URL}?admin=pt`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex h-10 items-center gap-2 rounded-xl border border-gold/50 bg-gold/15 px-4 text-xs font-bold text-gold hover:bg-gold/25"
+        >
+          <Languages className="size-4" />
+          <span>Abrir Página de Vendas em PT (Admin)</span>
+          <ExternalLink className="size-3.5" />
+        </a>
       </header>
 
       <div className="grid gap-6 lg:grid-cols-2">

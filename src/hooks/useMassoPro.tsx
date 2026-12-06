@@ -28,6 +28,8 @@ interface MassoProContextValue {
   setSearch: (val: string) => void;
   theme: "dark" | "light";
   toggleTheme: () => void;
+  lang: "de" | "pt";
+  toggleLang: () => void;
   recoveryMode: boolean;
   clearRecoveryMode: () => void;
 }
@@ -40,6 +42,10 @@ export function MassoProProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<Session | null>(null);
   const [search, setSearch] = useState("");
   const [recoveryMode, setRecoveryMode] = useState(false);
+  const [adminLang, setAdminLang] = useState<"de" | "pt">(() => {
+    if (typeof window === "undefined") return "de";
+    return localStorage.getItem("massopro_admin_lang") === "pt" ? "pt" : "de";
+  });
   const [theme, setTheme] = useState<"dark" | "light">(() => {
     if (typeof window === "undefined") return "dark";
     return localStorage.getItem("massopro_theme") === "light" ? "light" : "dark";
@@ -160,10 +166,17 @@ export function MassoProProvider({ children }: { children: ReactNode }) {
       setSearch,
       theme,
       toggleTheme: () => setTheme((t) => (t === "dark" ? "light" : "dark")),
+      lang: accessQuery.data?.admin ? adminLang : "de",
+      toggleLang: () =>
+        setAdminLang((prev) => {
+          const next = prev === "de" ? "pt" : "de";
+          localStorage.setItem("massopro_admin_lang", next);
+          return next;
+        }),
       recoveryMode,
       clearRecoveryMode: () => setRecoveryMode(false),
     }),
-    [ready, session, userId, accessQuery.isLoading, accessQuery.data, favorites, toggleFavorite, search, theme, recoveryMode],
+    [ready, session, userId, accessQuery.isLoading, accessQuery.data, favorites, toggleFavorite, search, theme, adminLang, recoveryMode],
   );
 
   return (
