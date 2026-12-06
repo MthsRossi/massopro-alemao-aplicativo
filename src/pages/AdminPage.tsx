@@ -1,0 +1,108 @@
+import { useQuery } from "@tanstack/react-query";
+import { Activity, Shield, Users } from "lucide-react";
+import { supabase } from "../lib/supabase";
+
+export function AdminPage() {
+  const { data: subs = [] } = useQuery({
+    queryKey: ["admin_subs"],
+    queryFn: async () => {
+      const { data, error } = await supabase
+        .from("subscriptions")
+        .select("*")
+        .order("updated_at", { ascending: false })
+        .limit(50);
+      if (error) throw error;
+      return data ?? [];
+    },
+  });
+
+  const { data: events = [] } = useQuery({
+    queryKey: ["admin_events"],
+    queryFn: async () => {
+      const { data, error } = await supabase
+        .from("cakto_events")
+        .select("id,event_type,buyer_email,status,error,received_at")
+        .order("received_at", { ascending: false })
+        .limit(30);
+      if (error) throw error;
+      return data ?? [];
+    },
+  });
+
+  return (
+    <div className="space-y-6">
+      <header className="space-y-1.5">
+        <div className="inline-flex items-center gap-1.5 text-xs font-bold text-gold uppercase">
+          <Shield className="size-4" />
+          Administration
+        </div>
+        <h1 className="text-2xl font-bold sm:text-3xl">Cakto & Mitglieder-Übersicht</h1>
+      </header>
+
+      <div className="grid gap-6 lg:grid-cols-2">
+        <section className="rounded-2xl border border-border bg-card p-5">
+          <h2 className="flex items-center gap-2 text-base font-bold">
+            <Users className="size-4 text-gold" />
+            Abonnements ({subs.length})
+          </h2>
+          <div className="mt-4 space-y-2.5 text-xs">
+            {subs.length === 0 ? (
+              <p className="text-muted-foreground">Noch keine Abonnements vorhanden.</p>
+            ) : (
+              subs.map((s) => (
+                <div
+                  key={s.id}
+                  className="flex items-center justify-between gap-2 rounded-xl border border-border bg-surface p-3"
+                >
+                  <div className="min-w-0">
+                    <p className="truncate font-bold text-foreground">{s.buyer_email}</p>
+                    <p className="text-muted-foreground">
+                      Gültig bis:{" "}
+                      {s.access_until
+                        ? new Date(s.access_until).toLocaleDateString("de-DE")
+                        : "—"}
+                    </p>
+                  </div>
+                  <span className="shrink-0 rounded-full bg-therapy/20 px-2.5 py-0.5 font-semibold text-therapy">
+                    {s.status}
+                  </span>
+                </div>
+              ))
+            )}
+          </div>
+        </section>
+
+        <section className="rounded-2xl border border-border bg-card p-5">
+          <h2 className="flex items-center gap-2 text-base font-bold">
+            <Activity className="size-4 text-gold" />
+            Letzte Cakto-Webhooks ({events.length})
+          </h2>
+          <div className="mt-4 space-y-2.5 text-xs">
+            {events.length === 0 ? (
+              <p className="text-muted-foreground">Noch keine Cakto-Events empfangen.</p>
+            ) : (
+              events.map((ev) => (
+                <div
+                  key={ev.id}
+                  className="rounded-xl border border-border bg-surface p-3"
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-bold text-gold">{ev.event_type}</span>
+                    <span className="rounded-full bg-card px-2 py-0.5 text-[11px]">
+                      {ev.status}
+                    </span>
+                  </div>
+                  <p className="mt-1 text-muted-foreground">
+                    {ev.buyer_email ?? "ohne E-Mail"} ·{" "}
+                    {new Date(ev.received_at).toLocaleString("de-DE")}
+                  </p>
+                  {ev.error ? <p className="mt-1 text-danger">{ev.error}</p> : null}
+                </div>
+              ))
+            )}
+          </div>
+        </section>
+      </div>
+    </div>
+  );
+}
