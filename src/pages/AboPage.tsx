@@ -33,7 +33,7 @@ export function AboPage() {
               <CreditCard className="size-5" />
             </span>
             <div>
-              <h2 className="text-base font-bold">MassoPro Monatsabo</h2>
+              <h2 className="text-base font-bold">MassoPro Vollzugang</h2>
               <p className="text-xs text-muted-foreground">{session?.user.email}</p>
             </div>
           </div>
@@ -50,7 +50,11 @@ export function AboPage() {
           </div>
           <div className="rounded-xl border border-border bg-surface p-3.5">
             <dt className="text-xs text-muted-foreground">Zugang gültig bis</dt>
-            <dd className="mt-1 font-semibold text-gold">{fmtDate(abo?.access_until)}</dd>
+            <dd className="mt-1 font-semibold text-gold">
+              {abo?.access_until && abo.access_until.startsWith("2099")
+                ? "Lebenslanger Zugriff"
+                : fmtDate(abo?.access_until)}
+            </dd>
           </div>
           <div className="rounded-xl border border-border bg-surface p-3.5">
             <dt className="text-xs text-muted-foreground">Letzte Zahlung</dt>
@@ -58,7 +62,7 @@ export function AboPage() {
           </div>
           <div className="rounded-xl border border-border bg-surface p-3.5">
             <dt className="text-xs text-muted-foreground">Tarif</dt>
-            <dd className="mt-1 font-semibold">9,90 € / Monat (jederzeit kündbar)</dd>
+            <dd className="mt-1 font-semibold">Einmalzahlung · Lebenslanger Zugriff</dd>
           </div>
         </dl>
 
